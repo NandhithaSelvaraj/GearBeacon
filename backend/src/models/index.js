@@ -1,0 +1,26 @@
+'use strict';
+
+module.exports = {
+  Customer: require('./Customer'),
+  Workshop: require('./Workshop'),
+  Admin: require('./Admin'),
+  Vehicle: require('./Vehicle'),
+  Service: require('./Service'),
+  ServicePackage: require('./ServicePackage'),
+  Booking: require('./Booking'),
+  WorkshopCapacity: require('./WorkshopCapacity'),
+  Mechanic: require('./Mechanic'),
+  MechanicAssignment: require('./MechanicAssignment'),
+  AvailabilitySlot: require('./AvailabilitySlot'),
+  CustomerRequest: require('./CustomerRequest'),
+  RoadsideAssistance: require('./RoadsideAssistance'),
+  ServiceHistory: require('./ServiceHistory'),
+  Insurance: require('./Insurance'),
+  Warranty: require('./Warranty'),
+  InsuranceClaim: require('./InsuranceClaim'),
+  ResaleRequest: require('./ResaleRequest'),
+  Notification: require('./Notification'),
+  Feedback: require('./Feedback'),
+  PaymentRecord: require('./PaymentRecord'),
+  OtpToken: require('./OtpToken'),
+};
