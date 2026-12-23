@@ -17,13 +17,13 @@ REST API backend for the **GearBeacon** multi-vehicle service management platfor
 - [Architecture Overview](docs/ARCHITECTURE.md)
 - [Database Schema Documentation](docs/DATABASE_SCHEMA.md)
 - [AI/ML Service Integration Contracts](docs/AI_ML_INTEGRATION.md)
-- [MongoDB Atlas Setup Guide](docs/MONGODB_ATLAS_SETUP.md) *(live cluster setup pending)*
+- [MongoDB Atlas Setup Guide](docs/MONGODB_ATLAS_SETUP.md)
 - [Setup & Testing Guide](docs/SETUP_AND_TESTING.md)
 
 ## Status
 
 - **Backend code, schemas, validation, auth, RBAC, docs, and mocked API tests:** Ready.
-- **Live MongoDB Atlas integration:** Pending cluster configuration in local `backend/.env` (see [MONGODB_ATLAS_SETUP.md](docs/MONGODB_ATLAS_SETUP.md)).
+- **Live MongoDB Atlas integration:** Configured and verified successfully with live database tests.
 
 ## Quick Start
 
