@@ -189,24 +189,38 @@ async function getCapacityHistory(workshopId, { vehicleCategory, limit = 60 }) {
 }
 
 async function getAiCapacityPrediction(workshopId, { vehicleCategory, horizonDays = 7 }) {
+  const ApiError = require('../utils/ApiError');
+  const category = vehicleCategory && vehicleCategory !== 'all' ? vehicleCategory : null;
+  if (category === 'ev') {
+    throw ApiError.badRequest('AI capacity prediction does not support EV yet');
+  }
+  const workshop = await WorkshopCapacity.db.model('Workshop').findById(workshopId);
+  if (!workshop) throw ApiError.notFound('Workshop not found');
+  const defaults = workshop.defaultCapacityByCategory || {};
+  const keys = category ? [category] : ['two_wheeler', 'car', 'commercial', 'ev', 'other'];
+  const capacity = keys.reduce((sum, key) => sum + (defaults[key] || 0), 0);
+  if (!Number.isInteger(capacity) || capacity < 1 || capacity > 500) {
+    throw ApiError.badRequest('Set a workshop capacity between 1 and 500 first');
+  }
   const historical = await WorkshopCapacity.find({
     workshop: workshopId,
-    ...(vehicleCategory ? { vehicleCategory } : {}),
+    ...(category ? { vehicleCategory: category } : {}),
   })
-    .select('date vehicleCategory totalCapacity bookedCount utilizationPercent')
+    .select('date bookedCount')
     .sort({ date: -1 })
-    .limit(90);
-
+    .limit(1000);
+  const today = new Date().toISOString().slice(0, 10);
+  const daily = {};
+  for (const h of historical) {
+    const day = new Date(h.date).toISOString().slice(0, 10);
+    if (day < today) daily[day] = (daily[day] || 0) + (h.bookedCount || 0);
+  }
+  const bookings = Object.keys(daily).sort().slice(-90).map((day) => daily[day]);
   return predictWorkshopCapacity({
-    workshopId: String(workshopId),
-    vehicleCategory: vehicleCategory || 'all',
-    horizonDays,
-    historicalUsage: historical.map((h) => ({
-      date: h.date,
-      vehicleCategory: h.vehicleCategory,
-      totalCapacity: h.totalCapacity,
-      bookedCount: h.bookedCount,
-    })),
+    workshop_id: String(workshopId),
+    workshop_capacity: capacity,
+    horizon_days: Number(horizonDays),
+    ...(bookings.length ? { recent_daily_bookings: bookings } : {}),
   });
 }
 

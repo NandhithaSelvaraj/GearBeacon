@@ -604,33 +604,33 @@ async function requestAiResaleEstimate(customerId, resaleId) {
 
   const serviceHistoryCount = await ServiceHistory.countDocuments({ vehicle: resale.vehicle._id });
   // Strictly delegates to external AI/ML service; throws 503 if not configured
-  const aiResult = await estimateResaleValue({
-    vehicle: {
-      category: resale.vehicle.category,
-      make: resale.vehicle.make,
-      model: resale.vehicle.model,
-      variant: resale.vehicle.variant,
-      year: resale.vehicle.year,
-      fuelType: resale.vehicle.fuelType,
-      transmission: resale.vehicle.transmission,
-    },
-    currentOdometerKm: resale.currentOdometerKm,
-    ownersCount: resale.ownersCount,
-    conditionSelfReport: resale.conditionSelfReport,
-    accidentHistory: resale.accidentHistory,
-    serviceHistoryCount,
-    inspectionReport: resale.inspectionReport || null,
-  });
+ const aiResult = await estimateResaleValue({
+  vehicle_type: resale.vehicle.category,
+  brand: resale.vehicle.make,
+  model: resale.vehicle.model,
+  manufacturing_year: resale.vehicle.year,
+  km_driven: resale.currentOdometerKm,
+  condition: resale.conditionSelfReport,
+  owner_count: resale.ownersCount,
+  accident_history: resale.accidentHistory,
+  verified_service_count: serviceHistoryCount,
+  fuel_type: resale.vehicle.fuelType,
+});
+ const interval = aiResult.uncertainty_interval_80;
 
-  if (typeof aiResult.min === 'number' && typeof aiResult.max === 'number') {
-    resale.aiEstimatedValueRange = {
-      min: aiResult.min,
-      max: aiResult.max,
-      source: aiResult.modelVersion || 'gearbeacon-ai-ml',
-      evaluatedAt: new Date(),
-    };
-    await resale.save();
-  }
+if (
+  aiResult.estimate_supported &&
+  Array.isArray(interval) &&
+  interval.length >= 2
+) {
+  resale.aiEstimatedValueRange = {
+    min: interval[0],
+    max: interval[1],
+    source: aiResult.model_version || 'gearbeacon-ai-ml',
+    evaluatedAt: new Date(),
+  };
+  await resale.save();
+}
 
   return aiResult;
 }

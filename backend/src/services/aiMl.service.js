@@ -88,13 +88,12 @@ async function callAiService(endpoint, payload, { timeoutMs = config.aiMl.timeou
 }
 
 /**
- * Contract: POST /api/v1/predict/capacity
- * Request: { workshopId, vehicleCategory, horizonDays, historicalUsage }
+ * Contract: POST /api/v1/capacity/predict
+ * Request: { workshop_id, workshop_capacity, horizon_days, recent_daily_bookings }
  */
 async function predictWorkshopCapacity(payload) {
-  return callAiService('/api/v1/predict/capacity', payload);
+  return callAiService('/api/v1/capacity/predict', payload);
 }
-
 /**
  * Contract: POST /api/v1/chatbot/query
  * Request: { customerId, sessionId, message, context }
@@ -108,7 +107,7 @@ async function querySupportChatbot(payload) {
  * Request: { vehicle, currentOdometerKm, ownersCount, conditionSelfReport, accidentHistory, serviceHistoryCount, inspectionReport }
  */
 async function estimateResaleValue(payload) {
-  return callAiService('/api/v1/resale/estimate', payload);
+  return callAiService('/api/v1/resale/predict', payload);
 }
 
 /**
@@ -120,14 +119,21 @@ async function tryRerankWorkshops(payload) {
   if (!isAiServiceConfigured()) {
     return { applied: false, reason: 'ai_service_not_configured' };
   }
+
   try {
-    const result = await callAiService('/api/v1/matching/rank', payload);
+    const result = await callAiService(
+      '/api/v1/matching/workshops',
+      payload
+    );
+
     return { applied: true, result };
   } catch (err) {
-    return { applied: false, reason: err.code || 'ai_service_unavailable' };
+    return {
+      applied: false,
+      reason: err.code || 'ai_service_unavailable',
+    };
   }
 }
-
 module.exports = {
   isAiServiceConfigured,
   callAiService,

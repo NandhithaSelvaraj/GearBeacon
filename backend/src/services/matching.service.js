@@ -342,35 +342,115 @@ async function discoverAndMatchWorkshops({
   let aiRankingApplied = false;
   let aiRankingReason = 'not_requested';
 
-  if (useAiRerank && scored.length > 0) {
-    const aiResponse = await tryRerankWorkshops({
-      vehicleCategory,
-      preferredDate,
-      servicePreference,
-      candidates: scored.map((item) => ({
-        workshopId: String(item.workshop._id),
-        totalScore: item.totalScore,
-        scoreBreakdown: item.scoreBreakdown,
-        distanceKm: item.distanceKm,
-        estimatedTotalPrice: item.estimatedTotalPrice,
-        availableSlotsCount: item.availableSlotsCount,
-      })),
-    });
+   if (useAiRerank && scored.length > 0) {
+    const eligible = scored.filter(
+      (item) => item.isBookable && item.isCompatible
+    );
 
-    if (aiResponse.applied && Array.isArray(aiResponse.result?.rankedWorkshopIds)) {
-      const rankOrder = new Map(
-        aiResponse.result.rankedWorkshopIds.map((id, idx) => [String(id), idx])
-      );
-      scored = scored.sort((a, b) => {
-        const ra = rankOrder.has(String(a.workshop._id)) ? rankOrder.get(String(a.workshop._id)) : 9999;
-        const rb = rankOrder.has(String(b.workshop._id)) ? rankOrder.get(String(b.workshop._id)) : 9999;
-        return ra - rb;
-      });
-      rankingSource = 'ai_ml_reranked';
-      aiRankingApplied = true;
-      aiRankingReason = null;
+    const requestedServices =
+      requestedServiceCategories.length > 0
+        ? requestedServiceCategories
+        : [];
+
+    if (eligible.length > 0 && requestedServices.length > 0) {
+      const aiCandidates = eligible
+        .map((item) => {
+          const supportedServices = [
+            ...new Set(
+              item.matchedServices
+                .map((service) => service.category)
+                .filter(
+                  (category) =>
+                    typeof category === 'string' && category.trim().length > 0
+                )
+            ),
+          ];
+
+          if (supportedServices.length === 0) return null;
+
+          const workshop = item.workshop;
+          const workshopCoordinates = workshop.location?.coordinates;
+
+          return {
+            workshop_id: String(workshop._id),
+            name: workshop.businessName,
+            is_active: Boolean(workshop.isActive),
+            is_approved: workshop.approvalStatus === 'approved',
+            supported_vehicle_categories: [vehicleCategory],
+            supported_services: supportedServices,
+            specialized_brands: workshop.supportedBrands || [],
+            distance_km: item.distanceKm,
+            latitude: workshopCoordinates?.[1],
+            longitude: workshopCoordinates?.[0],
+            available_slots: item.availableSlotsCount,
+            current_load: Math.max(
+              0,
+              item.capacity.totalCapacity - item.capacity.availableCapacity
+            ),
+            max_capacity: Math.max(1, item.capacity.totalCapacity),
+            estimated_price: item.estimatedTotalPrice ?? undefined,
+            rating: workshop.ratingAverage || undefined,
+            pickup_available:
+              (workshop.serviceModes || []).includes('pickup_drop'),
+            doorstep_available:
+              (workshop.serviceModes || []).includes('doorstep'),
+          };
+        })
+        .filter(Boolean);
+
+      if (aiCandidates.length > 0) {
+        const aiResponse = await tryRerankWorkshops({
+          request: {
+            vehicle_category: vehicleCategory,
+            vehicle_brand: vehicleMake || null,
+            requested_services: requestedServices,
+            latitude: coordinates ? coordinates[1] : null,
+            longitude: coordinates ? coordinates[0] : null,
+            max_distance_km: maxDistanceKm,
+            budget: maxBudget || null,
+            pickup_required: servicePreference === 'pickup_drop',
+            doorstep_required: servicePreference === 'doorstep',
+            allow_partial_service_match: false,
+            include_full_workshops: false,
+          },
+          workshops: aiCandidates,
+          top_n: Math.min(15, aiCandidates.length),
+          include_alternatives: true,
+        });
+
+        if (
+          aiResponse.applied &&
+          Array.isArray(aiResponse.result?.recommendations)
+        ) {
+          const rankOrder = new Map(
+            aiResponse.result.recommendations.map((item, index) => [
+              String(item.workshop_id),
+              index,
+            ])
+          );
+
+          scored.sort((a, b) => {
+            const ra = rankOrder.has(String(a.workshop._id))
+              ? rankOrder.get(String(a.workshop._id))
+              : 9999;
+            const rb = rankOrder.has(String(b.workshop._id))
+              ? rankOrder.get(String(b.workshop._id))
+              : 9999;
+            return ra - rb;
+          });
+
+          rankingSource = 'ai_ml_reranked';
+          aiRankingApplied = true;
+          aiRankingReason = null;
+        } else {
+          aiRankingReason =
+            aiResponse.reason || 'ai_no_recommendations';
+        }
+      } else {
+        aiRankingReason = 'no_valid_ai_candidates';
+      }
     } else {
-      aiRankingReason = aiResponse.reason;
+      aiRankingReason = 'service_categories_required_for_ai_matching';
     }
   }
 

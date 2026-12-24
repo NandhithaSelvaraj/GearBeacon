@@ -1,0 +1,35 @@
+{
+  "data_source": "synthetic_benchmark",
+  "capacity": {
+    "selected_model": "ridge_regression",
+    "holdout": {
+      "mae": 3.255,
+      "rmse": 4.2185,
+      "r2": 0.5239,
+      "mape_pct": 26.75
+    },
+    "is_production_ready": false
+  },
+  "resale": {
+    "selected_model": "ridge_log_target",
+    "holdout": {
+      "mae": 26711.01,
+      "rmse": 44307.09,
+      "r2": 0.9773,
+      "mape_pct": 11.95
+    },
+    "is_production_ready": false
+  },
+  "maintenance": {
+    "selected_model": "logistic_regression",
+    "holdout": {
+      "roc_auc": 0.8073,
+      "pr_auc": 0.7291,
+      "f1": 0.6457,
+      "precision": 0.6508,
+      "recall": 0.6406,
+      "brier_score": 0.1744
+    },
+    "is_production_ready": false
+  }
+}

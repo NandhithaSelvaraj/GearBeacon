@@ -1,0 +1,186 @@
+{
+  "feature": "workshop_capacity_prediction",
+  "model_version": "capacity-ml-1.0.0",
+  "data_source": "synthetic_benchmark",
+  "is_production_ready": false,
+  "trained_at": "2026-12-22T13:49:14.269410+00:00",
+  "dataset_path": "C:\\Users\\nandh\\Documents\\GitHub\\GearBeacon\\ai_ml\\data\\synthetic\\capacity_synthetic_benchmark.csv",
+  "split_strategy": "chronological_time_split_no_leakage",
+  "train_rows": 1296,
+  "test_rows": 328,
+  "train_date_range": [
+    "2025-10-15",
+    "2026-09-03"
+  ],
+  "test_date_range": [
+    "2026-09-04",
+    "2026-11-24"
+  ],
+  "selected_model": "ridge_regression",
+  "model_comparison": {
+    "rolling_7d_baseline": {
+      "metrics": {
+        "mae": 3.8476,
+        "rmse": 4.8892,
+        "r2": 0.3605,
+        "mape_pct": 33.9
+      },
+      "notes": "Naive heuristic using prior 7-day workshop mean bookings."
+    },
+    "ridge_regression": {
+      "ts_cv_5fold_mae_mean": 4.4177,
+      "ts_cv_5fold_mae_std": 1.2818,
+      "metrics": {
+        "mae": 3.255,
+        "rmse": 4.2185,
+        "r2": 0.5239,
+        "mape_pct": 26.75
+      }
+    },
+    "random_forest": {
+      "ts_cv_5fold_mae_mean": 3.5293,
+      "ts_cv_5fold_mae_std": 0.3964,
+      "metrics": {
+        "mae": 3.497,
+        "rmse": 4.4153,
+        "r2": 0.4785,
+        "mape_pct": 30.54
+      }
+    },
+    "hist_gradient_boosting": {
+      "ts_cv_5fold_mae_mean": 3.7191,
+      "ts_cv_5fold_mae_std": 0.3855,
+      "metrics": {
+        "mae": 3.5382,
+        "rmse": 4.6404,
+        "r2": 0.424,
+        "mape_pct": 29.85
+      }
+    }
+  },
+  "residual_intervals": {
+    "p80_lower_offset": -4.085,
+    "p80_upper_offset": 6.486,
+    "p95_lower_offset": -6.775,
+    "p95_upper_offset": 9.433,
+    "residual_std": 4.074
+  },
+  "feature_importance": {
+    "workshop_capacity": 0.2557,
+    "is_weekend": 0.1142,
+    "month_cos": 0.1111,
+    "dow_sin": 0.0846,
+    "dow_cos": 0.0846,
+    "is_holiday": 0.0522,
+    "rolling_mean_14": 0.05,
+    "promotion_active": 0.0474,
+    "day_of_week": 0.0429,
+    "month": 0.0355,
+    "rolling_mean_7": 0.0275,
+    "lag_1": 0.0234,
+    "month_sin": 0.0234,
+    "lag_14": 0.0144,
+    "rolling_std_7": 0.0128,
+    "week_of_year": 0.0116,
+    "lag_7": 0.0046,
+    "day_of_month": 0.0041
+  },
+  "model_coefficients_standardized": {
+    "workshop_capacity": 3.056,
+    "is_weekend": 1.3652,
+    "month_cos": -1.3274,
+    "dow_sin": -1.0115,
+    "dow_cos": -1.0113,
+    "is_holiday": -0.6237,
+    "rolling_mean_14": 0.5976,
+    "promotion_active": 0.5665,
+    "day_of_week": -0.5122,
+    "month": -0.4244,
+    "rolling_mean_7": 0.3289,
+    "lag_1": 0.2798,
+    "month_sin": -0.2795,
+    "lag_14": -0.172,
+    "rolling_std_7": -0.153,
+    "week_of_year": 0.1387,
+    "lag_7": -0.0556,
+    "day_of_month": -0.0488
+  },
+  "selection_criterion": "chronological_holdout_mae",
+  "data_quality": {
+    "dataset_name": "capacity_synthetic_benchmark.csv",
+    "data_source": "synthetic_benchmark",
+    "row_count": 1680,
+    "column_count": 11,
+    "columns": [
+      "date",
+      "workshop_id",
+      "workshop_capacity",
+      "is_holiday",
+      "promotion_active",
+      "two_wheeler_bookings",
+      "car_bookings",
+      "commercial_bookings",
+      "other_bookings",
+      "total_bookings",
+      "utilization_pct"
+    ],
+    "duplicate_rows": 0,
+    "detected_pii_columns": [],
+    "missing_values": {},
+    "numeric_outliers_iqr": {
+      "two_wheeler_bookings": {
+        "iqr_outlier_count": 50,
+        "iqr_outlier_pct": 2.98,
+        "min": 0.0,
+        "max": 17.0,
+        "median": 6.0
+      },
+      "car_bookings": {
+        "iqr_outlier_count": 35,
+        "iqr_outlier_pct": 2.08,
+        "min": 0.0,
+        "max": 22.0,
+        "median": 4.0
+      },
+      "commercial_bookings": {
+        "iqr_outlier_count": 25,
+        "iqr_outlier_pct": 1.49,
+        "min": 0.0,
+        "max": 11.0,
+        "median": 1.0
+      },
+      "other_bookings": {
+        "iqr_outlier_count": 66,
+        "iqr_outlier_pct": 3.93,
+        "min": 0.0,
+        "max": 5.0,
+        "median": 0.0
+      },
+      "total_bookings": {
+        "iqr_outlier_count": 32,
+        "iqr_outlier_pct": 1.9,
+        "min": 1.0,
+        "max": 34.0,
+        "median": 13.0
+      }
+    },
+    "negative_value_violations": {},
+    "target_summary": {
+      "present": true,
+      "type": "continuous",
+      "missing_count": 0,
+      "min": 1.0,
+      "max": 34.0,
+      "mean": 13.58,
+      "std": 6.15
+    },
+    "quality_issues": [],
+    "passed_privacy_check": true
+  },
+  "model_artifact_path": "C:\\Users\\nandh\\Documents\\GitHub\\GearBeacon\\ai_ml\\artifacts\\models\\capacity_predictor.joblib",
+  "limitations": [
+    "Trained on synthetic benchmark data for pipeline validation.",
+    "Accuracy may degrade on brand-new workshops with fewer than 14 days of history.",
+    "External events not encoded in features (strikes, extreme weather, sudden closures) cannot be anticipated."
+  ]
+}

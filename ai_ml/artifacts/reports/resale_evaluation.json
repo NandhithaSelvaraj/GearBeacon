@@ -1,0 +1,142 @@
+{
+  "feature": "vehicle_resale_value_prediction",
+  "model_version": "resale-ml-1.0.0",
+  "data_source": "synthetic_benchmark",
+  "is_production_ready": false,
+  "reference_year": 2026,
+  "currency": "INR",
+  "trained_at": "2026-12-22T13:49:16.420474+00:00",
+  "dataset_path": "C:\\Users\\nandh\\Documents\\GitHub\\GearBeacon\\ai_ml\\data\\synthetic\\resale_synthetic_benchmark.csv",
+  "split_strategy": "random_80_20_holdout_plus_5fold_cv",
+  "selection_criterion": "cv_5fold_mae_mean",
+  "train_rows": 960,
+  "test_rows": 240,
+  "selected_model": "ridge_log_target",
+  "model_comparison": {
+    "dummy_median_baseline": {
+      "cv_5fold_mae_mean": 219530.78,
+      "cv_5fold_mae_std": 18191.76,
+      "holdout_metrics": {
+        "mae": 211998.64,
+        "rmse": 311071.55,
+        "r2": -0.1209,
+        "mape_pct": 232.21
+      }
+    },
+    "ridge_log_target": {
+      "cv_5fold_mae_mean": 25028.27,
+      "cv_5fold_mae_std": 3164.53,
+      "holdout_metrics": {
+        "mae": 26711.01,
+        "rmse": 44307.09,
+        "r2": 0.9773,
+        "mape_pct": 11.95
+      }
+    },
+    "random_forest_log_target": {
+      "cv_5fold_mae_mean": 42370.0,
+      "cv_5fold_mae_std": 5809.85,
+      "holdout_metrics": {
+        "mae": 41034.54,
+        "rmse": 76623.83,
+        "r2": 0.932,
+        "mape_pct": 14.53
+      }
+    },
+    "gradient_boosting_log_target": {
+      "cv_5fold_mae_mean": 25293.63,
+      "cv_5fold_mae_std": 2872.03,
+      "holdout_metrics": {
+        "mae": 21785.21,
+        "rmse": 39590.02,
+        "r2": 0.9818,
+        "mape_pct": 9.25
+      }
+    }
+  },
+  "relative_error_p80_band": {
+    "lower_rel_offset": -0.1715,
+    "upper_rel_offset": 0.1926
+  },
+  "data_quality": {
+    "dataset_name": "resale_synthetic_benchmark.csv",
+    "data_source": "synthetic_benchmark",
+    "row_count": 1200,
+    "column_count": 13,
+    "columns": [
+      "vehicle_type",
+      "brand",
+      "model",
+      "manufacturing_year",
+      "km_driven",
+      "condition",
+      "owner_count",
+      "service_history_score",
+      "verified_service_count",
+      "accident_history",
+      "fuel_type",
+      "market_reference_price",
+      "resale_price"
+    ],
+    "duplicate_rows": 0,
+    "detected_pii_columns": [],
+    "missing_values": {
+      "service_history_score": {
+        "missing_count": 31,
+        "missing_pct": 2.58
+      },
+      "fuel_type": {
+        "missing_count": 29,
+        "missing_pct": 2.42
+      }
+    },
+    "numeric_outliers_iqr": {
+      "km_driven": {
+        "iqr_outlier_count": 66,
+        "iqr_outlier_pct": 5.5,
+        "min": 4475.0,
+        "max": 528541.0,
+        "median": 72282.0
+      },
+      "owner_count": {
+        "iqr_outlier_count": 53,
+        "iqr_outlier_pct": 4.42,
+        "min": 1.0,
+        "max": 4.0,
+        "median": 1.0
+      },
+      "service_history_score": {
+        "iqr_outlier_count": 7,
+        "iqr_outlier_pct": 0.6,
+        "min": 0.15,
+        "max": 1.0,
+        "median": 0.76
+      },
+      "resale_price": {
+        "iqr_outlier_count": 55,
+        "iqr_outlier_pct": 4.58,
+        "min": 10560.0,
+        "max": 1863320.51,
+        "median": 170400.0
+      }
+    },
+    "negative_value_violations": {},
+    "target_summary": {
+      "present": true,
+      "type": "continuous",
+      "missing_count": 0,
+      "min": 10560.0,
+      "max": 1863320.51,
+      "mean": 286575.16,
+      "std": 312417.87
+    },
+    "quality_issues": [],
+    "passed_privacy_check": true
+  },
+  "model_artifact_path": "C:\\Users\\nandh\\Documents\\GitHub\\GearBeacon\\ai_ml\\artifacts\\models\\resale_predictor.joblib",
+  "limitations": [
+    "CRITICAL: Current artifact is trained on SYNTHETIC BENCHMARK data only; API blocks real resale estimates by default until verified market data is supplied.",
+    "Does not account for undocumented body damage, local demand spikes, or custom modifications.",
+    "Requires re-training periodically to reflect vehicle market inflation/depreciation shifts."
+  ]
+}
