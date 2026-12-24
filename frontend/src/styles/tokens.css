@@ -1,0 +1,110 @@
+/* ==========================================================================
+   GearBeacon Design System — Centralized CSS Variables (Royal Purple & Champagne Gold)
+   ========================================================================== */
+
+:root {
+  /* Primary Brand — Royal Purple */
+  --color-purple-950: #1f0d33;
+  --color-purple-900: #2e124b;
+  --color-purple-800: #3e1a66;
+  --color-purple-700: #4e2280;
+  --color-purple-600: #5f2d96;
+  --color-purple-500: #7340ad;
+  --color-purple-400: #9165c4;
+  --color-purple-200: #d8c6ed;
+  --color-purple-100: #eee5f8;
+  --color-purple-50: #f7f3fc;
+
+  /* Accent Brand — Champagne Gold */
+  --color-gold-700: #8f6b24;
+  --color-gold-600: #ad8333;
+  --color-gold-500: #c9a24b;
+  --color-gold-400: #d9b86c;
+  --color-gold-300: #e7cf96;
+  --color-gold-200: #f2e4c2;
+  --color-gold-100: #f8f1e0;
+  --color-gold-50: #fcf8ef;
+
+  /* Neutrals — White, Off-white, Dark Charcoal */
+  --color-white: #ffffff;
+  --color-offwhite: #f7f6f9;
+  --color-surface-alt: #f0edf4;
+  --color-border: #e3dde9;
+  --color-border-strong: #cec4d8;
+  --color-text-muted: #6c6478;
+  --color-text-secondary: #4a4356;
+  --color-charcoal: #1e1a26;
+  --color-charcoal-soft: #2c2638;
+
+  /* Semantic Status Colors */
+  --color-success-bg: #e7f6ee;
+  --color-success-text: #15623b;
+  --color-success-border: #b6e3ca;
+
+  --color-warning-bg: #fef6e4;
+  --color-warning-text: #8a5b0a;
+  --color-warning-border: #f3d89b;
+
+  --color-danger-bg: #fdecec;
+  --color-danger-text: #9b2226;
+  --color-danger-border: #f5c2c4;
+
+  --color-info-bg: #eaf1fc;
+  --color-info-text: #1d4e89;
+  --color-info-border: #bdd4f6;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.625rem;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(30, 26, 38, 0.05);
+  --shadow-sm: 0 2px 8px rgba(46, 18, 75, 0.06);
+  --shadow-md: 0 8px 24px rgba(46, 18, 75, 0.09);
+  --shadow-lg: 0 16px 40px rgba(31, 13, 51, 0.14);
+  --shadow-gold: 0 4px 16px rgba(201, 162, 75, 0.24);
+
+  /* Layout Dimensions */
+  --sidebar-width: 264px;
+  --topbar-height: 64px;
+  --container-max: 1280px;
+
+  /* Transitions */
+  --ease-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-base: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-sidebar: 40;
+  --z-backdrop: 50;
+  --z-modal: 60;
+  --z-toast: 80;
+}
