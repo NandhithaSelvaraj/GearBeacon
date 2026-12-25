@@ -34,19 +34,21 @@ export function RegisterPage() {
     preferredServiceMode: 'walk_in',
   });
 
-  const [workshopForm, setWorkshopForm] = useState({
-    businessName: '',
-    ownerName: '',
-    email: '',
-    phone: '',
-    password: '',
-    registrationNumber: '',
-    city: '',
-    state: '',
-    line1: '',
-    postalCode: '',
-    supportedVehicleCategories: ['car'],
-  });
+ const [workshopForm, setWorkshopForm] = useState({
+  businessName: '',
+  ownerName: '',
+  email: '',
+  phone: '',
+  password: '',
+  registrationNumber: '',
+  city: '',
+  state: '',
+  line1: '',
+  postalCode: '',
+  latitude: '',
+  longitude: '',
+  supportedVehicleCategories: ['car'],
+});
 
   const activeEmail = role === ROLES.CUSTOMER ? customerForm.email : workshopForm.email;
 
@@ -94,7 +96,37 @@ export function RegisterPage() {
       if (!isValidPhone(workshopForm.phone)) return setErrorMsg('Enter a valid phone number.');
       const pwErr = validatePasswordMessage(workshopForm.password);
       if (pwErr) return setErrorMsg(pwErr);
+      if (workshopForm.line1.trim().length < 2) {
+  return setErrorMsg('Enter a valid street address.');
+}
 
+if (workshopForm.city.trim().length < 2) {
+  return setErrorMsg('Enter a valid city.');
+}
+
+if (workshopForm.state.trim().length < 2) {
+  return setErrorMsg('Enter a valid state.');
+}
+
+if (workshopForm.postalCode.trim().length < 3) {
+  return setErrorMsg('Enter a valid postal PIN code.');
+}
+
+const latitude = Number(workshopForm.latitude);
+const longitude = Number(workshopForm.longitude);
+
+if (
+  !workshopForm.latitude.trim() ||
+  !workshopForm.longitude.trim() ||
+  !Number.isFinite(latitude) ||
+  !Number.isFinite(longitude) ||
+  latitude < -90 ||
+  latitude > 90 ||
+  longitude < -180 ||
+  longitude > 180
+) {
+  return setErrorMsg('Enter valid workshop coordinates.');
+}
       setSubmitting(true);
       try {
         await authService.registerWorkshop({
@@ -110,6 +142,13 @@ export function RegisterPage() {
             city: workshopForm.city.trim(),
             state: workshopForm.state.trim(),
             postalCode: workshopForm.postalCode.trim(),
+          },
+          location: {
+            type: 'Point',
+            coordinates: [
+            Number(workshopForm.longitude),
+            Number(workshopForm.latitude),
+            ],
           },
         });
         toast.success('Workshop registration submitted! Verify your email OTP to continue.');
@@ -357,6 +396,74 @@ export function RegisterPage() {
                   />
                 </div>
               </div>
+              <div className="form-group">
+  <label className="form-label">Street Address *</label>
+  <input
+    className="form-control"
+    value={workshopForm.line1}
+    onChange={(e) =>
+      setWorkshopForm({ ...workshopForm, line1: e.target.value })
+    }
+    placeholder="Workshop street address"
+    required
+  />
+</div>
+
+<div className="form-group">
+  <label className="form-label">State *</label>
+  <input
+    className="form-control"
+    value={workshopForm.state}
+    onChange={(e) =>
+      setWorkshopForm({ ...workshopForm, state: e.target.value })
+    }
+    placeholder="Tamil Nadu"
+    required
+  />
+</div>
+
+<div className="form-group">
+  <label className="form-label">Postal PIN Code *</label>
+  <input
+    className="form-control"
+    value={workshopForm.postalCode}
+    onChange={(e) =>
+      setWorkshopForm({ ...workshopForm, postalCode: e.target.value })
+    }
+    placeholder="PIN code"
+    required
+  />
+</div>
+
+<div className="form-group">
+  <label className="form-label">Latitude *</label>
+  <input
+    type="number"
+    step="any"
+    className="form-control"
+    value={workshopForm.latitude}
+    onChange={(e) =>
+      setWorkshopForm({ ...workshopForm, latitude: e.target.value })
+    }
+    placeholder="Workshop latitude"
+    required
+  />
+</div>
+
+<div className="form-group">
+  <label className="form-label">Longitude *</label>
+  <input
+    type="number"
+    step="any"
+    className="form-control"
+    value={workshopForm.longitude}
+    onChange={(e) =>
+      setWorkshopForm({ ...workshopForm, longitude: e.target.value })
+    }
+    placeholder="Workshop longitude"
+    required
+  />
+</div>
               <div className="form-group">
                 <label className="form-label">Supported Vehicle Categories</label>
                 <div className="chip-group">
