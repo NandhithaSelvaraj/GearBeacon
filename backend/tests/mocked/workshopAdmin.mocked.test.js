@@ -40,14 +40,17 @@ test('[MOCKED DB] Workshop Admin module: approval gating, dashboard, capacity gu
   });
 
   const approvedWs = makeDoc({
-    _id: APPROVED_WS_ID,
-    businessName: 'Apex AutoCare',
-    email: 'apex@example.com',
-    role: 'workshop',
-    approvalStatus: 'approved',
-    isActive: true,
-    tokenVersion: 0,
-  });
+  _id: APPROVED_WS_ID,
+  businessName: 'Apex AutoCare',
+  email: 'apex@example.com',
+  role: 'workshop',
+  approvalStatus: 'approved',
+  isActive: true,
+  tokenVersion: 0,
+  defaultCapacityByCategory: {
+    car: 10,
+  },
+});
 
   const restore = stubModels([
     [
