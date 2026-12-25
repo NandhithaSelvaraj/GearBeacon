@@ -4,7 +4,7 @@
 
 - **Node.js** >= 18.0.0 (tested on Node v24.13.0)
 - **npm** >= 9.0.0
-- **MongoDB Atlas Free (M0) Cluster** (or local MongoDB >= 6.0) — *not yet configured; see [MONGODB_ATLAS_SETUP.md](./MONGODB_ATLAS_SETUP.md)*
+- **MongoDB Atlas Free (M0) Cluster** (or local MongoDB >= 6.0) — *configured and verified locally; see [MONGODB_ATLAS_SETUP.md](./MONGODB_ATLAS_SETUP.md) for teammate setup instructions*
 
 > Note for Windows PowerShell: If script execution policy blocks `npm`, use `npm.cmd`.
 
@@ -58,5 +58,5 @@ npm run seed   # Idempotent dev seed (refuses to run in production)
 npm run dev    # Start API with nodemon
 npm start      # Start API in production mode
 ```
-
+> **Important:** Run `npm run seed` only in a development database. It creates sample admin, workshop, customer, vehicle, service, capacity, slot, and mechanic records. Coordinate with the team before running it on a shared database. Never run it in production.
 Health check: `GET http://localhost:5000/api/v1/health`

@@ -1,7 +1,6 @@
 # MongoDB Atlas Free (M0) Cluster Setup Guide
 
-**Current Status:** Live MongoDB Atlas integration is **pending** cluster configuration. Backend routes, middleware, validation, and business logic are tested against mocked database data (`npm run test:mocked`) and are ready to connect once `.env` is configured.
-
+**Current Status:** MongoDB Atlas integration has been configured and verified locally. The backend successfully connected to Atlas, required indexes were verified, and live database read/write/cleanup tests passed (3/3). Each teammate must configure their own local `.env` and obtain authorized database access before running the backend.
 ---
 
 ## Remaining Setup Steps
@@ -19,7 +18,9 @@
 
 ### 3. Configure Network Access (IP Allowlist)
 1. Open **Security → Network Access → Add IP Address**.
-2. Add each backend developer's current IP address (avoid `0.0.0.0/0` in production; use it only briefly if teammates are on dynamic networks during class demos).
+2. Add each authorized developer's current public IP address.
+3. Do not use `0.0.0.0/0` for team or production access.
+4. Remove outdated IP entries when access is no longer required.
 
 ### 4. Copy the Connection String into Local `backend/.env`
 1. Click **Database → Connect → Drivers → Node.js**.
