@@ -1,5 +1,7 @@
 'use strict';
 
+require('dns').setServers(['8.8.8.8', '1.1.1.1']);
+
 const { config, validateRequiredConfig } = require('./config/env');
 const { connectDatabase, disconnectDatabase } = require('./config/database');
 const createApp = require('./app');
