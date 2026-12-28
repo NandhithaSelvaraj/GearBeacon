@@ -1,0 +1,1201 @@
+vehicle_type,brand,model,manufacturing_year,km_driven,condition,owner_count,service_history_score,verified_service_count,accident_history,fuel_type,market_reference_price,resale_price
+car,Honda,City,2025,15668,fair,2,0.75,1,0,petrol,1344733.0,913544.6
+two_wheeler,Royal Enfield,Classic 350,2022,14434,poor,2,0.63,4,0,petrol,199605.0,75543.04
+two_wheeler,TVS,Apache RTR,2020,57868,good,1,0.8,7,0,diesel,145798.0,44509.9
+car,Hyundai,i20,2018,92462,fair,2,0.89,10,1,petrol,925236.0,147437.25
+car,Maruti Suzuki,Swift,2014,135701,excellent,1,0.52,9,0,petrol,763655.0,123469.92
+commercial,Ashok Leyland,Dost,2024,62278,fair,1,0.61,2,1,petrol,774838.0,360097.98
+car,Hyundai,i20,2019,118253,good,1,0.85,8,0,diesel,901653.0,259063.23
+two_wheeler,TVS,Apache RTR,2015,102118,fair,1,0.83,13,1,electric,142747.0,16800.0
+commercial,Mahindra,Bolero Pik-Up,2014,445344,good,1,0.81,14,0,diesel,946805.0,117600.0
+two_wheeler,TVS,Apache RTR,2024,7933,good,1,0.69,2,0,petrol,134627.0,92595.91
+two_wheeler,Royal Enfield,Classic 350,2016,65745,good,2,0.94,13,0,petrol,205974.0,31380.5
+car,Hyundai,i20,2014,266764,good,1,1.0,17,0,diesel,988961.0,110400.0
+two_wheeler,Honda,Activa,2015,96759,good,1,0.57,9,0,diesel,86641.0,10560.0
+car,Tata,Nexon,2025,20418,poor,4,0.64,1,0,diesel,1128493.0,506684.7
+two_wheeler,Honda,Activa,2022,38601,good,1,1.0,6,1,diesel,88126.0,35152.38
+car,Honda,City,2019,86692,excellent,3,0.82,8,0,diesel,1535274.0,552044.76
+car,Toyota,Innova Crysta,2016,152642,good,1,0.93,13,0,diesel,2311881.0,385934.4
+two_wheeler,TVS,Apache RTR,2016,93743,fair,1,0.46,6,0,electric,127107.0,16800.0
+car,Maruti Suzuki,Swift,2025,18654,excellent,1,0.82,1,0,petrol,769106.0,803196.54
+car,Tata,Nexon,2025,21601,excellent,2,0.79,1,0,petrol,1188581.0,1024359.18
+car,Toyota,Innova Crysta,2018,149854,poor,1,0.69,8,1,petrol,2232298.0,287808.9
+car,Hyundai,i20,2015,129849,good,1,0.67,10,0,cng,948144.0,150250.61
+two_wheeler,Yamaha,FZ-S,2023,21671,excellent,1,0.91,4,0,diesel,127493.0,88530.72
+car,Honda,City,2015,142560,poor,1,0.7,11,0,electric,1352410.0,170400.0
+two_wheeler,Honda,Activa,2020,33507,good,2,0.87,7,0,petrol,92757.0,33455.39
+two_wheeler,Royal Enfield,Classic 350,2025,10548,good,3,0.51,1,0,diesel,208467.0,146650.4
+two_wheeler,Honda,Activa,2017,103857,fair,1,0.5,6,0,petrol,84044.0,10560.0
+car,Honda,City,2018,61476,good,1,0.96,11,0,electric,1460542.0,484789.16
+car,Toyota,Innova Crysta,2014,159270,fair,1,0.68,11,0,petrol,2203187.0,270000.0
+commercial,Tata,Ace Gold,2016,217766,excellent,4,0.64,9,0,petrol,618108.0,82506.4
+car,Maruti Suzuki,Swift,2024,27263,good,1,0.72,2,0,petrol,714055.0,475003.96
+car,Tata,Nexon,2023,34487,good,1,0.81,3,0,electric,1111585.0,706855.19
+two_wheeler,Royal Enfield,Classic 350,2025,9276,good,1,0.61,1,0,petrol,212512.0,191271.08
+two_wheeler,TVS,Apache RTR,2022,41723,excellent,1,0.57,3,0,petrol,140783.0,71151.86
+two_wheeler,Yamaha,FZ-S,2015,84750,poor,3,0.96,15,0,cng,131238.0,16200.0
+two_wheeler,Yamaha,FZ-S,2018,87342,excellent,2,0.57,6,0,diesel,121608.0,19482.71
+two_wheeler,Yamaha,FZ-S,2024,24092,good,2,0.64,2,0,petrol,133619.0,90002.1
+commercial,Ashok Leyland,Dost,2021,171139,good,1,0.84,6,0,diesel,845939.0,273873.77
+two_wheeler,Royal Enfield,Classic 350,2018,73266,excellent,1,0.69,8,0,petrol,224477.0,46563.1
+car,Maruti Suzuki,Swift,2015,127135,fair,1,1.0,15,0,petrol,732786.0,119421.14
+car,Hyundai,i20,2022,52418,excellent,1,0.53,3,0,electric,920929.0,519420.98
+car,Honda,City,2020,48006,excellent,1,0.59,5,0,electric,1360487.0,633359.51
+commercial,Tata,Ace Gold,2017,269149,excellent,1,0.53,7,0,diesel,664738.0,121877.34
+car,Maruti Suzuki,Swift,2017,135857,good,2,0.92,12,0,diesel,852292.0,162257.41
+car,Hyundai,i20,2015,191591,excellent,1,0.62,10,0,cng,979975.0,122944.29
+commercial,Mahindra,Bolero Pik-Up,2024,70440,fair,2,0.75,2,0,petrol,962555.0,469842.65
+two_wheeler,Yamaha,FZ-S,2018,42085,fair,1,0.91,10,1,petrol,130788.0,22017.2
+commercial,Tata,Ace Gold,2014,405451,good,2,0.6,10,0,diesel,604940.0,74400.0
+car,Hyundai,i20,2022,45317,fair,2,0.76,4,0,electric,942050.0,375660.78
+car,Maruti Suzuki,Swift,2021,33402,good,3,0.99,7,0,diesel,777423.0,394036.22
+other,Generic EV,Utility Cart,2024,9318,good,3,0.77,2,0,electric,439128.0,313164.65
+two_wheeler,TVS,Apache RTR,2025,10810,poor,1,0.77,1,0,petrol,140636.0,71135.08
+commercial,Tata,Ace Gold,2018,309269,good,2,,11,0,diesel,597455.0,95548.39
+car,Maruti Suzuki,Swift,2024,34937,excellent,1,0.9,3,0,petrol,876785.0,692078.8
+two_wheeler,Yamaha,FZ-S,2023,19844,poor,2,,4,0,petrol,142182.0,62616.39
+car,Maruti Suzuki,Swift,2016,153659,good,1,0.52,7,0,petrol,734404.0,111633.31
+commercial,Tata,Ace Gold,2016,286731,good,2,0.94,13,1,petrol,574089.0,74400.0
+car,Honda,City,2021,107364,fair,2,0.81,6,0,petrol,1442194.0,434813.25
+car,Hyundai,i20,2025,18200,fair,1,0.71,1,0,diesel,948355.0,642940.99
+car,Maruti Suzuki,Swift,2015,129832,good,1,0.73,11,0,petrol,787890.0,133871.94
+two_wheeler,Bajaj,Pulsar 150,2021,44150,poor,3,0.94,7,0,electric,123819.0,26580.32
+car,Honda,City,2020,42120,good,2,0.56,5,1,petrol,1496926.0,465759.92
+other,Force,Traveller,2022,62125,fair,3,0.81,5,0,,1733089.0,639126.43
+car,Hyundai,i20,2022,32209,excellent,3,0.9,5,0,petrol,973554.0,574937.66
+two_wheeler,Honda,Activa,2023,10034,good,3,0.49,2,1,petrol,88513.0,36310.12
+two_wheeler,Honda,Activa,2021,28917,good,1,0.65,5,0,diesel,93051.0,39220.01
+car,Honda,City,2025,18752,excellent,2,0.62,1,0,diesel,1362444.0,1078344.65
+car,Toyota,Innova Crysta,2021,86897,good,1,0.67,5,0,petrol,2267430.0,845289.93
+car,Toyota,Innova Crysta,2025,18771,poor,1,0.56,1,0,petrol,2340423.0,1563207.44
+two_wheeler,Bajaj,Pulsar 150,2019,43476,excellent,2,0.75,7,0,petrol,123216.0,42188.23
+commercial,Ashok Leyland,Dost,2014,329884,good,1,0.63,11,0,cng,873496.0,100800.0
+car,Hyundai,i20,2020,75351,poor,1,0.7,6,1,petrol,957635.0,192059.16
+car,Tata,Nexon,2014,121812,good,2,0.86,14,1,electric,1054818.0,134400.0
+car,Honda,City,2023,42920,excellent,1,0.57,2,0,petrol,1323729.0,917073.7
+car,Tata,Nexon,2023,54683,fair,1,1.0,4,1,petrol,1141356.0,530296.37
+car,Maruti Suzuki,Swift,2025,20551,good,2,0.65,1,0,petrol,707382.0,505715.99
+two_wheeler,Honda,Activa,2019,58417,excellent,1,0.94,9,0,diesel,90043.0,24873.98
+two_wheeler,Royal Enfield,Classic 350,2023,18189,good,2,0.72,3,0,electric,217182.0,131837.5
+two_wheeler,Bajaj,Pulsar 150,2018,71042,fair,2,0.63,7,0,electric,131512.0,18112.86
+two_wheeler,Bajaj,Pulsar 150,2021,42673,excellent,2,0.84,6,0,petrol,111287.0,44860.73
+two_wheeler,Bajaj,Pulsar 150,2016,89676,poor,2,0.47,7,0,diesel,122319.0,14640.0
+car,Maruti Suzuki,Swift,2018,64262,poor,3,0.92,10,0,diesel,808918.0,150724.72
+car,Tata,Nexon,2023,45103,fair,1,0.74,3,1,petrol,1034570.0,450968.23
+car,Toyota,Innova Crysta,2018,78718,excellent,1,0.71,8,0,diesel,2182215.0,805117.76
+two_wheeler,Yamaha,FZ-S,2020,33944,excellent,2,0.61,5,0,diesel,129281.0,45740.53
+other,Force,Traveller,2014,151013,fair,3,0.74,12,0,electric,1616794.0,198000.0
+car,Tata,Nexon,2023,56625,good,2,0.78,3,0,petrol,1084892.0,629968.47
+car,Honda,City,2015,94480,good,3,0.79,12,0,petrol,1518630.0,265259.85
+two_wheeler,Royal Enfield,Classic 350,2015,103069,good,1,1.0,15,0,petrol,204122.0,25800.0
+car,Honda,City,2017,136099,good,1,1.0,13,0,diesel,1356505.0,296380.52
+car,Honda,City,2023,43423,poor,1,0.88,4,0,diesel,1404124.0,633821.44
+commercial,Tata,Ace Gold,2020,207213,good,1,1.0,8,0,diesel,632203.0,195067.08
+car,Toyota,Innova Crysta,2023,57215,good,1,0.59,2,0,petrol,2352797.0,1273882.78
+car,Tata,Nexon,2019,104620,good,2,0.8,8,0,petrol,1156967.0,313505.74
+two_wheeler,TVS,Apache RTR,2022,33856,good,4,0.82,5,1,petrol,151789.0,46859.43
+two_wheeler,Bajaj,Pulsar 150,2021,52011,good,3,0.69,5,0,petrol,118273.0,39545.6
+two_wheeler,Honda,Activa,2014,83319,excellent,1,1.0,17,0,petrol,85882.0,10560.0
+two_wheeler,Honda,Activa,2018,33886,fair,1,0.64,7,1,diesel,89482.0,17951.61
+car,Hyundai,i20,2024,33266,good,3,0.68,2,0,diesel,951042.0,625937.13
+car,Toyota,Innova Crysta,2014,200852,poor,3,0.81,14,0,diesel,2207570.0,270000.0
+commercial,Mahindra,Bolero Pik-Up,2021,155023,excellent,1,1.0,7,0,petrol,1007421.0,440250.23
+car,Maruti Suzuki,Swift,2015,156965,good,2,0.89,14,0,diesel,800096.0,119287.45
+car,Maruti Suzuki,Swift,2022,46982,fair,1,,4,0,electric,827687.0,380838.27
+two_wheeler,Honda,Activa,2017,82023,good,1,0.46,6,1,petrol,87204.0,10560.0
+car,Tata,Nexon,2018,76019,excellent,1,1.0,11,1,electric,1169386.0,323600.58
+car,Toyota,Innova Crysta,2015,176997,good,2,0.91,14,0,petrol,2275813.0,270000.0
+car,Tata,Nexon,2022,48097,fair,2,1.0,6,0,diesel,1162826.0,554440.32
+two_wheeler,Honda,Activa,2020,49213,fair,1,0.77,6,0,petrol,84404.0,20114.93
+two_wheeler,Honda,Activa,2025,10614,poor,4,0.86,1,0,diesel,86633.0,42395.87
+two_wheeler,TVS,Apache RTR,2020,30818,fair,1,0.64,5,0,diesel,147618.0,39492.4
+two_wheeler,Bajaj,Pulsar 150,2020,49474,good,2,0.6,5,0,petrol,125668.0,38527.06
+car,Toyota,Innova Crysta,2021,68416,poor,2,0.89,6,1,electric,2217268.0,468761.07
+two_wheeler,Yamaha,FZ-S,2021,47505,good,2,0.81,6,0,petrol,128125.0,40334.84
+car,Toyota,Innova Crysta,2025,15266,poor,3,0.84,1,0,,2116087.0,990980.16
+commercial,Ashok Leyland,Dost,2015,260199,excellent,4,0.88,14,0,,832244.0,100800.0
+two_wheeler,Royal Enfield,Classic 350,2021,41223,fair,4,0.81,6,0,cng,212000.0,54833.36
+other,Force,Traveller,2020,58290,excellent,1,0.57,5,0,petrol,1678680.0,611671.32
+car,Honda,City,2025,15863,good,2,0.69,1,1,petrol,1346237.0,903473.35
+car,Tata,Nexon,2023,46958,good,1,0.77,3,1,petrol,1070345.0,594061.87
+car,Maruti Suzuki,Swift,2025,13301,good,1,0.87,1,0,cng,804819.0,674513.71
+two_wheeler,Yamaha,FZ-S,2018,80621,excellent,1,0.66,7,0,diesel,137616.0,24774.97
+commercial,Mahindra,Bolero Pik-Up,2015,457004,poor,4,0.99,15,0,diesel,886872.0,117600.0
+commercial,Tata,Ace Gold,2019,227710,good,1,0.58,6,0,,591706.0,123519.63
+car,Toyota,Innova Crysta,2021,74528,good,1,0.67,5,0,electric,2321535.0,1080885.46
+commercial,Tata,Ace Gold,2015,460698,good,1,0.75,12,0,petrol,656154.0,74400.0
+two_wheeler,Honda,Activa,2015,124742,good,2,0.77,12,0,petrol,89045.0,10560.0
+car,Toyota,Innova Crysta,2024,19935,fair,2,0.71,2,1,cng,2011894.0,1022985.82
+car,Honda,City,2016,173633,good,1,0.98,14,0,petrol,1506511.0,218901.38
+car,Toyota,Innova Crysta,2014,150882,poor,1,0.82,14,0,petrol,2320432.0,270000.0
+two_wheeler,Royal Enfield,Classic 350,2018,87150,good,3,0.52,6,0,petrol,216201.0,28240.77
+two_wheeler,Yamaha,FZ-S,2022,41580,fair,1,0.88,5,0,,135697.0,52038.34
+car,Toyota,Innova Crysta,2018,99498,good,1,0.44,5,1,diesel,2334325.0,547986.4
+commercial,Ashok Leyland,Dost,2014,517008,good,1,0.71,12,0,petrol,887247.0,100800.0
+two_wheeler,Royal Enfield,Classic 350,2019,29154,good,3,0.66,6,1,diesel,218970.0,51820.84
+two_wheeler,Yamaha,FZ-S,2015,98913,poor,1,0.35,5,0,petrol,128700.0,16200.0
+commercial,Ashok Leyland,Dost,2023,67635,good,1,0.76,3,0,,856317.0,469303.41
+other,Force,Traveller,2015,120475,good,1,0.62,10,0,petrol,1628481.0,216555.77
+other,Generic EV,Utility Cart,2021,45118,fair,2,0.68,5,0,diesel,447278.0,164659.3
+car,Hyundai,i20,2019,108861,poor,2,0.58,6,0,petrol,854513.0,157631.01
+two_wheeler,Honda,Activa,2020,47739,fair,4,0.79,7,0,petrol,96034.0,21460.38
+commercial,Mahindra,Bolero Pik-Up,2017,335871,excellent,3,0.74,9,0,electric,1051465.0,120330.54
+commercial,Tata,Ace Gold,2025,37388,good,1,0.8,1,0,petrol,618526.0,494162.42
+car,Hyundai,i20,2025,13625,fair,1,1.0,1,0,petrol,908070.0,717755.29
+commercial,Ashok Leyland,Dost,2014,418345,poor,1,0.79,13,1,petrol,879535.0,100800.0
+other,Generic EV,Utility Cart,2024,24865,excellent,1,0.61,2,0,petrol,412673.0,328745.22
+car,Honda,City,2022,64809,good,1,0.7,4,0,petrol,1434024.0,822259.26
+two_wheeler,Royal Enfield,Classic 350,2022,34403,excellent,1,0.73,4,1,petrol,224788.0,93171.56
+car,Toyota,Innova Crysta,2023,22959,poor,3,0.86,4,0,petrol,2298455.0,925385.22
+two_wheeler,Yamaha,FZ-S,2015,61633,excellent,3,0.8,12,1,petrol,149236.0,18337.75
+two_wheeler,Bajaj,Pulsar 150,2019,46255,fair,1,0.56,5,0,diesel,110421.0,27037.13
+car,Honda,City,2016,143051,poor,2,0.57,8,0,diesel,1419587.0,170400.0
+car,Hyundai,i20,2025,12799,excellent,1,0.92,1,1,diesel,980544.0,825460.98
+two_wheeler,Honda,Activa,2015,69538,fair,2,0.7,11,0,petrol,89928.0,10560.0
+car,Tata,Nexon,2014,145580,good,4,0.8,13,0,petrol,1112412.0,134400.0
+commercial,Mahindra,Bolero Pik-Up,2022,70282,fair,3,0.83,5,0,diesel,1006359.0,392166.91
+car,Toyota,Innova Crysta,2024,32902,fair,1,0.97,3,1,petrol,2088434.0,962181.17
+car,Hyundai,i20,2025,21502,good,1,1.0,1,0,diesel,936404.0,838352.75
+car,Toyota,Innova Crysta,2019,79076,good,1,0.65,6,0,petrol,2529923.0,825988.47
+two_wheeler,Royal Enfield,Classic 350,2019,68728,fair,1,0.82,8,0,cng,235687.0,40151.42
+car,Toyota,Innova Crysta,2023,23218,good,2,0.83,3,0,petrol,2270859.0,1556863.67
+car,Hyundai,i20,2015,123740,fair,3,0.87,13,0,diesel,952536.0,123732.33
+car,Maruti Suzuki,Swift,2015,120965,good,1,0.64,10,0,petrol,711947.0,119942.99
+two_wheeler,Bajaj,Pulsar 150,2021,32070,good,2,0.65,5,1,petrol,110176.0,34954.35
+car,Tata,Nexon,2025,21050,good,1,0.54,1,0,petrol,1212693.0,1023145.44
+other,Force,Traveller,2014,115672,good,1,0.59,10,0,petrol,1674012.0,198000.0
+car,Maruti Suzuki,Swift,2023,30767,fair,2,0.46,2,0,,772220.0,403117.23
+car,Toyota,Innova Crysta,2017,140474,good,1,0.63,8,0,petrol,2200945.0,480558.62
+car,Honda,City,2025,17085,poor,2,0.53,1,0,petrol,1343921.0,723853.63
+two_wheeler,Yamaha,FZ-S,2023,24607,good,3,0.8,3,0,electric,130544.0,67484.35
+other,Generic EV,Utility Cart,2016,115016,fair,1,0.61,9,0,electric,405147.0,54000.0
+two_wheeler,TVS,Apache RTR,2025,10572,fair,2,1.0,1,0,petrol,135938.0,85886.35
+car,Toyota,Innova Crysta,2024,27509,good,2,0.81,2,0,petrol,2288613.0,1552527.19
+car,Maruti Suzuki,Swift,2015,149488,fair,1,0.7,11,0,diesel,819216.0,93600.0
+commercial,Tata,Ace Gold,2020,199550,poor,4,0.82,7,0,petrol,632835.0,99797.39
+other,Force,Traveller,2014,111511,fair,1,0.74,12,0,petrol,1461115.0,198000.0
+two_wheeler,Honda,Activa,2021,41661,poor,2,0.85,6,0,petrol,85482.0,19090.73
+car,Honda,City,2021,48841,fair,2,0.54,4,0,petrol,1373788.0,509013.12
+car,Tata,Nexon,2015,164720,poor,3,1.0,15,0,petrol,1229471.0,134400.0
+two_wheeler,Honda,Activa,2024,24211,poor,1,0.68,2,0,cng,84816.0,36021.84
+two_wheeler,Yamaha,FZ-S,2014,96958,good,1,0.99,17,0,petrol,147022.0,16200.0
+commercial,Tata,Ace Gold,2015,216975,fair,3,0.47,7,1,petrol,628186.0,74400.0
+two_wheeler,Bajaj,Pulsar 150,2020,49750,good,1,0.32,3,1,petrol,124034.0,28415.51
+car,Hyundai,i20,2023,45289,fair,2,0.69,3,0,diesel,965646.0,497039.62
+car,Honda,City,2021,67757,fair,1,0.41,3,1,petrol,1338317.0,403073.92
+two_wheeler,Honda,Activa,2015,71676,good,4,0.77,12,1,electric,78474.0,10560.0
+car,Toyota,Innova Crysta,2023,37166,excellent,2,0.89,4,0,petrol,2197982.0,1456577.61
+car,Toyota,Innova Crysta,2014,95690,good,2,0.68,11,0,cng,2228893.0,365312.62
+two_wheeler,Bajaj,Pulsar 150,2014,77882,fair,3,0.95,16,1,petrol,112170.0,14640.0
+car,Toyota,Innova Crysta,2022,48052,fair,1,0.52,3,0,diesel,2305678.0,908440.8
+two_wheeler,TVS,Apache RTR,2024,19975,poor,1,0.86,2,0,petrol,147719.0,68712.73
+car,Toyota,Innova Crysta,2016,96913,good,2,0.93,13,1,petrol,2362032.0,421169.5
+car,Tata,Nexon,2020,85029,poor,1,0.63,5,0,electric,1162966.0,269469.31
+car,Maruti Suzuki,Swift,2020,89206,fair,3,0.76,6,0,diesel,826996.0,227547.19
+car,Hyundai,i20,2021,70829,poor,2,0.72,5,0,petrol,953073.0,272985.9
+car,Toyota,Innova Crysta,2014,192109,excellent,1,0.95,16,0,petrol,2308221.0,270000.0
+two_wheeler,Yamaha,FZ-S,2019,54224,good,1,0.95,9,1,petrol,139440.0,31973.84
+car,Hyundai,i20,2019,96381,excellent,2,0.92,9,0,diesel,898651.0,314325.24
+commercial,Tata,Ace Gold,2018,157037,good,1,0.61,7,0,petrol,544556.0,113603.75
+car,Maruti Suzuki,Swift,2020,39591,poor,1,0.79,7,0,cng,750703.0,225369.56
+other,Generic EV,Utility Cart,2018,99235,fair,1,0.73,8,1,petrol,434255.0,70856.91
+car,Tata,Nexon,2015,171361,excellent,1,0.9,14,1,petrol,1161352.0,156810.16
+two_wheeler,Royal Enfield,Classic 350,2015,84862,fair,1,0.68,10,0,diesel,205076.0,25800.0
+car,Tata,Nexon,2020,87731,excellent,3,0.49,4,0,petrol,1125119.0,349153.32
+two_wheeler,Bajaj,Pulsar 150,2017,71748,fair,1,0.78,10,1,petrol,118612.0,14640.0
+car,Honda,City,2022,81905,good,2,1.0,6,0,diesel,1501512.0,728751.66
+car,Maruti Suzuki,Swift,2016,150653,good,2,,14,0,diesel,735132.0,119974.01
+car,Toyota,Innova Crysta,2023,43903,fair,1,0.3,1,0,petrol,2222219.0,1122548.32
+two_wheeler,Yamaha,FZ-S,2017,55678,good,2,0.99,12,0,petrol,138125.0,26869.71
+car,Toyota,Innova Crysta,2022,52878,good,1,0.71,4,0,petrol,2290693.0,1140794.65
+car,Honda,City,2023,42751,good,2,0.82,3,0,petrol,1267976.0,807089.52
+two_wheeler,Bajaj,Pulsar 150,2019,48587,good,2,1.0,10,0,diesel,120911.0,30413.67
+other,Force,Traveller,2019,70132,excellent,3,0.91,9,0,petrol,1643758.0,433241.7
+two_wheeler,Yamaha,FZ-S,2015,80431,good,3,0.87,13,0,diesel,142188.0,16200.0
+two_wheeler,Royal Enfield,Classic 350,2025,4475,excellent,2,0.54,1,0,petrol,208414.0,184777.43
+two_wheeler,Yamaha,FZ-S,2024,15079,fair,1,0.67,2,1,petrol,123829.0,59821.53
+two_wheeler,Bajaj,Pulsar 150,2017,75740,good,1,0.91,11,1,petrol,119901.0,15186.15
+two_wheeler,Yamaha,FZ-S,2022,32861,good,4,0.91,5,0,petrol,133308.0,47060.2
+car,Maruti Suzuki,Swift,2015,151447,fair,2,0.36,6,0,petrol,737505.0,93600.0
+two_wheeler,Honda,Activa,2019,45606,excellent,1,0.93,9,0,petrol,94353.0,27794.07
+two_wheeler,Bajaj,Pulsar 150,2020,44692,poor,2,1.0,8,0,petrol,139096.0,32180.84
+commercial,Mahindra,Bolero Pik-Up,2023,127658,good,2,0.82,3,0,diesel,907954.0,468611.68
+other,Generic EV,Utility Cart,2019,82760,excellent,2,0.85,8,0,petrol,451214.0,135801.41
+car,Honda,City,2022,66582,good,2,,6,0,diesel,1308169.0,656895.3
+commercial,Ashok Leyland,Dost,2022,119283,fair,2,0.38,2,0,electric,823206.0,257007.95
+car,Toyota,Innova Crysta,2021,76978,poor,1,0.44,3,1,petrol,2149878.0,527630.72
+two_wheeler,TVS,Apache RTR,2018,83469,good,1,0.67,8,1,cng,148800.0,18396.7
+car,Honda,City,2025,9557,fair,3,0.96,1,0,petrol,1512511.0,1107307.36
+two_wheeler,Royal Enfield,Classic 350,2016,81176,fair,1,0.63,9,0,diesel,210124.0,25800.0
+commercial,Ashok Leyland,Dost,2020,168124,good,1,0.93,8,1,petrol,771781.0,193767.8
+commercial,Mahindra,Bolero Pik-Up,2016,322459,good,2,0.87,12,0,petrol,977216.0,117600.0
+commercial,Tata,Ace Gold,2017,439412,fair,2,0.61,8,0,petrol,590394.0,74400.0
+commercial,Mahindra,Bolero Pik-Up,2015,242655,good,1,0.46,7,1,petrol,948686.0,117600.0
+two_wheeler,Bajaj,Pulsar 150,2014,95972,fair,3,0.83,14,0,petrol,118824.0,14640.0
+other,Generic EV,Utility Cart,2020,63771,fair,1,0.43,4,0,petrol,446054.0,130806.62
+car,Hyundai,i20,2025,15696,good,2,0.52,1,0,diesel,916871.0,653307.12
+two_wheeler,TVS,Apache RTR,2018,56715,fair,2,0.7,8,0,diesel,142909.0,25738.25
+two_wheeler,Bajaj,Pulsar 150,2022,38955,excellent,2,1.0,6,0,petrol,116542.0,61626.92
+car,Toyota,Innova Crysta,2020,69236,poor,1,1.0,8,0,electric,2172191.0,630136.16
+car,Maruti Suzuki,Swift,2018,111022,excellent,3,0.56,6,0,petrol,813919.0,227547.76
+car,Honda,City,2017,100986,excellent,2,,8,0,petrol,1520083.0,352939.1
+two_wheeler,Honda,Activa,2014,111254,good,1,0.67,11,0,petrol,85147.0,10560.0
+commercial,Tata,Ace Gold,2017,346267,fair,2,0.86,11,0,petrol,585075.0,74400.0
+car,Toyota,Innova Crysta,2018,94455,good,1,0.83,9,1,petrol,2440433.0,571193.96
+car,Toyota,Innova Crysta,2018,95816,poor,4,0.84,9,0,petrol,2226358.0,361373.28
+two_wheeler,Bajaj,Pulsar 150,2014,99114,poor,1,0.89,15,0,petrol,135282.0,14640.0
+car,Toyota,Innova Crysta,2016,112626,fair,2,,13,0,diesel,2278842.0,378203.44
+car,Maruti Suzuki,Swift,2018,81860,good,2,1.0,11,0,cng,776376.0,249341.6
+car,Hyundai,i20,2020,89859,excellent,3,1.0,8,1,petrol,909080.0,302820.5
+two_wheeler,Royal Enfield,Classic 350,2020,46934,good,1,0.89,7,1,electric,223959.0,56822.19
+car,Hyundai,i20,2014,130456,good,4,0.66,11,0,petrol,882309.0,110400.0
+two_wheeler,TVS,Apache RTR,2015,65219,good,4,0.75,12,0,petrol,137153.0,16800.0
+two_wheeler,Royal Enfield,Classic 350,2024,11973,fair,1,0.73,2,0,petrol,233427.0,126017.42
+commercial,Ashok Leyland,Dost,2021,125183,good,1,1.0,7,1,electric,885022.0,312811.6
+car,Toyota,Innova Crysta,2016,111416,excellent,1,1.0,14,0,diesel,2293042.0,479309.96
+car,Maruti Suzuki,Swift,2019,79607,fair,1,0.58,6,0,diesel,743811.0,198572.61
+two_wheeler,Royal Enfield,Classic 350,2021,51083,good,1,0.92,6,0,petrol,211655.0,82893.85
+two_wheeler,Honda,Activa,2025,7790,good,2,0.82,1,0,diesel,80116.0,66041.86
+car,Tata,Nexon,2019,92280,poor,1,0.39,4,0,petrol,1158089.0,210130.44
+car,Maruti Suzuki,Swift,2022,33152,good,2,0.6,3,0,diesel,772996.0,401228.46
+car,Maruti Suzuki,Swift,2022,65007,good,2,0.73,4,0,petrol,806267.0,385219.93
+two_wheeler,Yamaha,FZ-S,2017,79116,good,1,0.9,11,1,petrol,135027.0,16393.73
+car,Tata,Nexon,2022,52399,poor,3,0.84,5,0,petrol,1119360.0,349545.31
+car,Hyundai,i20,2024,14516,poor,1,0.81,2,0,petrol,883873.0,458152.57
+two_wheeler,Bajaj,Pulsar 150,2023,35997,fair,1,0.89,4,0,diesel,125083.0,57960.77
+car,Tata,Nexon,2016,138110,good,2,0.85,12,0,diesel,1100469.0,196786.91
+two_wheeler,TVS,Apache RTR,2022,30120,poor,1,1.0,6,0,cng,146730.0,50166.49
+commercial,Ashok Leyland,Dost,2022,146131,fair,2,0.72,4,0,petrol,804801.0,294601.9
+car,Maruti Suzuki,Swift,2016,156119,good,3,0.76,11,0,electric,805960.0,104484.5
+two_wheeler,TVS,Apache RTR,2020,39911,fair,2,0.97,8,0,petrol,157216.0,46447.89
+two_wheeler,Royal Enfield,Classic 350,2016,90359,fair,4,0.91,13,0,petrol,228939.0,25800.0
+two_wheeler,Bajaj,Pulsar 150,2024,13042,good,1,0.48,1,0,petrol,125892.0,91702.66
+car,Honda,City,2015,148600,good,2,0.75,12,0,diesel,1487568.0,226864.3
+other,Generic EV,Utility Cart,2024,15075,good,1,0.65,2,0,diesel,459423.0,348728.43
+car,Maruti Suzuki,Swift,2020,100793,fair,1,0.49,4,0,electric,784306.0,230501.68
+two_wheeler,TVS,Apache RTR,2020,61214,good,2,0.87,7,0,diesel,137772.0,34339.55
+commercial,Mahindra,Bolero Pik-Up,2023,35036,fair,1,1.0,4,0,diesel,940727.0,488774.76
+commercial,Ashok Leyland,Dost,2018,175652,good,1,0.54,6,0,diesel,884582.0,174398.52
+commercial,Mahindra,Bolero Pik-Up,2016,345215,poor,1,0.83,12,0,petrol,991513.0,117600.0
+car,Maruti Suzuki,Swift,2024,31892,fair,1,0.65,2,0,petrol,828454.0,495517.02
+commercial,Ashok Leyland,Dost,2014,360079,good,1,1.0,17,0,petrol,922956.0,100800.0
+two_wheeler,Royal Enfield,Classic 350,2023,22093,fair,1,0.87,4,0,petrol,222233.0,105605.45
+car,Toyota,Innova Crysta,2019,112671,excellent,1,0.52,5,0,petrol,2160455.0,578315.13
+car,Tata,Nexon,2025,13085,good,1,0.99,1,0,cng,1171180.0,1047787.37
+car,Tata,Nexon,2016,138466,fair,2,0.68,10,0,electric,1153715.0,178935.19
+two_wheeler,Yamaha,FZ-S,2018,68443,good,2,0.87,10,1,petrol,131081.0,19237.84
+commercial,Mahindra,Bolero Pik-Up,2024,59407,excellent,2,0.76,2,1,petrol,995170.0,591132.8
+car,Tata,Nexon,2024,34330,good,1,0.57,2,1,petrol,1100189.0,682627.59
+car,Hyundai,i20,2023,45179,fair,1,0.67,3,0,diesel,899399.0,491643.91
+car,Tata,Nexon,2018,85648,good,2,0.49,5,0,diesel,1096160.0,287006.11
+two_wheeler,TVS,Apache RTR,2017,82756,good,2,0.82,10,0,petrol,131774.0,16800.0
+two_wheeler,Bajaj,Pulsar 150,2018,66720,fair,1,0.77,9,0,petrol,121181.0,22397.02
+car,Hyundai,i20,2019,75018,good,4,1.0,10,0,petrol,900324.0,264201.07
+car,Tata,Nexon,2014,165219,fair,1,0.63,11,1,electric,1149053.0,134400.0
+car,Toyota,Innova Crysta,2014,96509,fair,1,0.71,12,0,petrol,2234542.0,322739.79
+two_wheeler,Yamaha,FZ-S,2023,24519,good,1,0.7,3,0,petrol,123737.0,66281.06
+car,Toyota,Innova Crysta,2021,65613,fair,2,0.96,7,0,diesel,2377171.0,966638.97
+two_wheeler,Bajaj,Pulsar 150,2015,69380,good,1,0.92,14,0,petrol,118976.0,15948.84
+commercial,Tata,Ace Gold,2014,504767,poor,1,0.61,10,0,diesel,647609.0,74400.0
+two_wheeler,Yamaha,FZ-S,2014,61674,excellent,1,0.98,16,0,petrol,132711.0,17549.33
+other,Force,Traveller,2018,71363,good,2,0.88,10,0,cng,1705173.0,393744.3
+two_wheeler,Honda,Activa,2019,44274,fair,3,0.86,8,0,petrol,85993.0,18105.01
+two_wheeler,Yamaha,FZ-S,2017,53758,fair,3,0.74,9,0,petrol,118850.0,17328.99
+two_wheeler,TVS,Apache RTR,2019,61750,fair,1,0.74,7,0,electric,146746.0,32796.86
+car,Maruti Suzuki,Swift,2021,62555,good,1,1.0,7,0,petrol,773641.0,334070.78
+two_wheeler,Royal Enfield,Classic 350,2015,45987,good,3,0.87,13,0,petrol,219521.0,29858.38
+car,Tata,Nexon,2021,62798,good,2,1.0,7,0,petrol,1111786.0,498110.95
+car,Hyundai,i20,2016,149702,poor,2,0.77,11,0,petrol,859165.0,112240.72
+car,Tata,Nexon,2021,74531,good,2,0.68,5,0,diesel,1179272.0,446343.33
+car,Maruti Suzuki,Swift,2014,188759,good,1,,12,0,diesel,682313.0,93600.0
+car,Tata,Nexon,2017,97320,good,2,0.66,8,0,petrol,1102479.0,254253.17
+two_wheeler,Yamaha,FZ-S,2021,55924,fair,2,0.6,4,0,diesel,130237.0,33865.5
+two_wheeler,Bajaj,Pulsar 150,2023,29353,fair,1,0.32,1,0,petrol,115472.0,49886.67
+car,Hyundai,i20,2023,30340,fair,1,0.81,3,0,diesel,949867.0,567400.72
+car,Toyota,Innova Crysta,2024,17398,fair,2,0.77,2,0,petrol,2305694.0,1421226.49
+commercial,Tata,Ace Gold,2024,76812,fair,1,0.68,2,0,,545532.0,284531.57
+car,Hyundai,i20,2023,30087,good,3,0.73,3,0,petrol,904924.0,509740.07
+two_wheeler,Royal Enfield,Classic 350,2017,65780,poor,1,0.79,10,0,petrol,231862.0,29544.04
+car,Hyundai,i20,2016,90316,fair,2,0.68,10,0,petrol,934423.0,148846.21
+two_wheeler,Bajaj,Pulsar 150,2022,25625,good,1,0.84,5,1,petrol,111789.0,50910.13
+car,Toyota,Innova Crysta,2022,57891,fair,1,0.63,4,0,diesel,2177287.0,879115.7
+two_wheeler,Yamaha,FZ-S,2021,35604,good,1,1.0,7,1,petrol,137149.0,51377.43
+two_wheeler,Bajaj,Pulsar 150,2025,11208,good,2,1.0,1,0,petrol,113429.0,97100.06
+car,Maruti Suzuki,Swift,2023,50728,excellent,1,1.0,4,0,petrol,763736.0,542194.24
+commercial,Tata,Ace Gold,2021,187390,excellent,1,0.67,5,0,petrol,623347.0,247754.17
+car,Hyundai,i20,2018,141171,fair,2,0.72,8,0,diesel,903378.0,169262.54
+car,Hyundai,i20,2018,136657,good,2,0.68,8,0,petrol,1006365.0,226346.83
+other,Force,Traveller,2021,52293,excellent,1,0.62,4,0,electric,1675746.0,735114.0
+car,Maruti Suzuki,Swift,2016,125994,good,3,0.81,11,0,petrol,733567.0,121787.95
+car,Tata,Nexon,2019,104787,good,1,0.51,5,0,petrol,1173489.0,389020.83
+two_wheeler,Royal Enfield,Classic 350,2017,65214,good,1,0.9,11,1,petrol,214748.0,35487.53
+car,Hyundai,i20,2015,157936,good,1,0.64,10,1,electric,837255.0,110400.0
+commercial,Tata,Ace Gold,2017,194014,excellent,3,0.5,6,0,diesel,636801.0,102531.44
+two_wheeler,TVS,Apache RTR,2021,53740,good,1,0.46,3,0,petrol,137702.0,49600.13
+two_wheeler,Royal Enfield,Classic 350,2017,62618,good,1,0.27,3,0,petrol,228033.0,35607.9
+car,Hyundai,i20,2025,12224,good,1,0.96,1,0,petrol,953619.0,836568.82
+car,Honda,City,2019,63323,excellent,1,0.82,8,0,diesel,1353739.0,598398.99
+two_wheeler,Yamaha,FZ-S,2018,81470,good,1,0.66,7,1,cng,127803.0,18227.03
+two_wheeler,Honda,Activa,2017,76394,good,3,0.81,10,0,petrol,90530.0,12621.73
+car,Tata,Nexon,2024,30088,good,3,0.98,3,0,petrol,1049439.0,724666.1
+two_wheeler,Royal Enfield,Classic 350,2017,64537,good,1,0.54,7,1,diesel,222735.0,30585.91
+other,Generic EV,Utility Cart,2023,24939,excellent,2,0.71,3,0,diesel,450737.0,295486.68
+two_wheeler,Bajaj,Pulsar 150,2017,84752,fair,1,0.82,10,0,electric,120319.0,14640.0
+commercial,Ashok Leyland,Dost,2019,194794,poor,1,0.62,6,0,petrol,881350.0,130139.28
+car,Maruti Suzuki,Swift,2018,129921,fair,1,0.86,10,0,diesel,792555.0,185062.56
+car,Toyota,Innova Crysta,2023,58278,excellent,1,0.84,4,0,diesel,2129941.0,1554984.91
+two_wheeler,Bajaj,Pulsar 150,2015,98410,fair,2,0.88,14,0,petrol,132239.0,14640.0
+two_wheeler,Honda,Activa,2015,85356,fair,2,0.78,12,0,cng,89264.0,10560.0
+car,Toyota,Innova Crysta,2019,100991,excellent,1,0.86,8,0,electric,2285450.0,893721.74
+car,Toyota,Innova Crysta,2024,31902,poor,2,0.82,2,0,electric,2212037.0,1032416.73
+car,Toyota,Innova Crysta,2015,165589,excellent,2,0.87,13,0,electric,2263129.0,361770.07
+two_wheeler,Honda,Activa,2019,48958,good,2,0.86,8,0,petrol,95310.0,23896.9
+car,Maruti Suzuki,Swift,2019,148514,fair,1,0.97,10,0,petrol,756214.0,166104.01
+car,Tata,Nexon,2025,14109,good,1,0.83,1,0,electric,1128892.0,966678.31
+two_wheeler,TVS,Apache RTR,2016,86154,good,1,0.71,10,0,electric,131660.0,16800.0
+car,Toyota,Innova Crysta,2020,108500,fair,2,0.69,6,0,petrol,2328081.0,603285.09
+two_wheeler,Honda,Activa,2015,80879,fair,3,0.88,14,0,petrol,84780.0,10560.0
+two_wheeler,Bajaj,Pulsar 150,2014,33824,excellent,1,0.95,16,0,petrol,124503.0,24313.34
+two_wheeler,Honda,Activa,2022,41526,good,3,0.57,3,0,petrol,82480.0,33851.86
+car,Maruti Suzuki,Swift,2024,26797,good,1,0.73,2,0,cng,866308.0,669708.79
+two_wheeler,Royal Enfield,Classic 350,2023,36371,fair,3,0.93,4,0,petrol,209431.0,87578.77
+car,Toyota,Innova Crysta,2016,192907,poor,1,,13,0,petrol,2343994.0,270000.0
+other,Generic EV,Utility Cart,2018,84586,excellent,1,0.85,10,0,petrol,469429.0,114570.09
+commercial,Ashok Leyland,Dost,2022,116711,poor,1,0.94,5,0,diesel,888634.0,317473.45
+car,Honda,City,2018,152419,excellent,1,0.89,10,0,petrol,1433590.0,385598.13
+two_wheeler,TVS,Apache RTR,2016,83792,good,1,0.75,10,0,diesel,150186.0,18889.19
+car,Honda,City,2023,37283,excellent,1,0.9,4,0,petrol,1452212.0,1137686.92
+car,Tata,Nexon,2021,35869,poor,1,0.73,5,0,diesel,1057171.0,347496.78
+commercial,Ashok Leyland,Dost,2023,100755,excellent,1,0.69,3,0,,778860.0,486317.71
+commercial,Ashok Leyland,Dost,2020,136122,excellent,2,0.84,7,0,diesel,858782.0,328175.71
+two_wheeler,Royal Enfield,Classic 350,2015,72775,good,1,0.45,7,0,petrol,229930.0,28368.05
+car,Tata,Nexon,2019,85550,poor,1,0.78,8,1,cng,1075098.0,214539.65
+two_wheeler,Yamaha,FZ-S,2021,43405,poor,1,0.88,6,0,electric,136372.0,36356.2
+car,Hyundai,i20,2021,76010,good,1,0.89,6,0,petrol,923118.0,388249.55
+car,Honda,City,2015,150723,fair,2,0.84,13,0,petrol,1387944.0,178223.74
+car,Hyundai,i20,2019,116171,good,1,0.98,10,0,petrol,916639.0,282926.31
+other,Force,Traveller,2021,7832,good,1,0.72,5,0,petrol,1749180.0,781513.38
+car,Tata,Nexon,2014,181861,poor,4,1.0,17,0,diesel,1139904.0,134400.0
+car,Tata,Nexon,2015,65315,fair,1,1.0,15,1,petrol,1099721.0,198000.35
+car,Hyundai,i20,2024,24857,good,2,0.88,2,0,petrol,974794.0,641188.6
+two_wheeler,Yamaha,FZ-S,2019,43503,poor,2,0.74,7,1,electric,130280.0,20240.95
+commercial,Tata,Ace Gold,2014,517313,poor,2,0.64,11,0,petrol,616665.0,74400.0
+car,Toyota,Innova Crysta,2017,89777,good,1,0.15,2,0,diesel,2350109.0,551339.56
+car,Maruti Suzuki,Swift,2020,52135,fair,2,0.47,4,0,petrol,857291.0,328144.77
+car,Tata,Nexon,2019,70643,good,1,0.72,7,1,electric,1041130.0,309959.64
+commercial,Tata,Ace Gold,2022,112171,poor,1,0.77,4,0,cng,593926.0,185500.57
+two_wheeler,Yamaha,FZ-S,2018,39479,good,4,0.64,7,0,petrol,115873.0,23969.32
+two_wheeler,Bajaj,Pulsar 150,2023,27087,excellent,1,0.7,3,0,diesel,126220.0,81969.3
+other,Force,Traveller,2024,24957,good,1,0.9,3,0,petrol,1561335.0,1187762.39
+car,Honda,City,2022,51845,poor,1,0.65,4,0,petrol,1423372.0,500067.38
+car,Maruti Suzuki,Swift,2015,169804,excellent,3,0.84,13,0,cng,761721.0,94211.98
+car,Hyundai,i20,2024,39432,fair,1,1.0,3,0,petrol,839605.0,487936.71
+car,Tata,Nexon,2024,23657,good,1,0.65,2,0,petrol,1025553.0,774772.1
+other,Force,Traveller,2014,176978,good,1,0.98,16,0,petrol,1733599.0,198000.0
+car,Hyundai,i20,2018,116274,excellent,2,0.76,9,0,petrol,929546.0,223618.26
+car,Toyota,Innova Crysta,2020,59446,fair,1,0.92,8,0,petrol,2118179.0,710657.24
+car,Tata,Nexon,2016,115874,good,1,0.86,12,0,petrol,1124824.0,225345.28
+commercial,Ashok Leyland,Dost,2016,370454,good,1,0.52,7,0,diesel,861922.0,100800.0
+two_wheeler,Honda,Activa,2024,20327,good,1,1.0,3,0,petrol,86975.0,59637.32
+car,Toyota,Innova Crysta,2021,88495,good,1,0.7,5,0,petrol,2080713.0,928666.35
+car,Honda,City,2017,175824,fair,4,0.8,10,0,petrol,1437209.0,170400.0
+commercial,Mahindra,Bolero Pik-Up,2023,123895,fair,2,0.84,4,0,diesel,916096.0,344053.39
+car,Toyota,Innova Crysta,2023,46776,fair,2,0.68,3,0,diesel,2186111.0,1026722.02
+commercial,Mahindra,Bolero Pik-Up,2024,83535,poor,2,0.82,2,0,petrol,1024143.0,472337.1
+two_wheeler,Honda,Activa,2024,18841,poor,1,0.55,2,0,diesel,94027.0,41855.88
+car,Tata,Nexon,2023,45206,excellent,2,0.8,3,0,petrol,1040020.0,719218.28
+commercial,Tata,Ace Gold,2025,42670,fair,1,0.68,1,0,petrol,633587.0,422633.43
+commercial,Mahindra,Bolero Pik-Up,2021,150911,good,2,0.67,5,0,petrol,960631.0,295314.95
+car,Hyundai,i20,2016,138795,fair,3,0.95,13,0,petrol,889724.0,125920.45
+car,Hyundai,i20,2014,106171,fair,1,0.77,13,0,petrol,888735.0,133773.08
+commercial,Ashok Leyland,Dost,2021,198802,good,1,0.73,5,0,diesel,786225.0,249046.11
+car,Toyota,Innova Crysta,2018,111744,excellent,1,0.75,8,0,petrol,2449913.0,746742.72
+two_wheeler,Bajaj,Pulsar 150,2019,53447,good,1,0.59,6,0,electric,126877.0,28900.29
+commercial,Mahindra,Bolero Pik-Up,2016,235859,good,2,0.39,5,0,electric,1011027.0,125096.36
+two_wheeler,Honda,Activa,2022,28448,fair,2,0.63,4,0,diesel,81490.0,27141.9
+car,Toyota,Innova Crysta,2016,154935,excellent,4,0.97,14,1,diesel,2253570.0,297769.45
+car,Toyota,Innova Crysta,2020,97456,good,2,0.67,6,0,petrol,2206722.0,717248.17
+two_wheeler,Bajaj,Pulsar 150,2017,62182,fair,1,0.8,10,0,diesel,120805.0,19866.88
+two_wheeler,TVS,Apache RTR,2019,61819,excellent,2,0.64,6,0,petrol,131725.0,28758.12
+car,Toyota,Innova Crysta,2025,13392,fair,1,0.58,1,0,electric,2191566.0,1423684.13
+car,Maruti Suzuki,Swift,2023,38964,good,1,0.65,3,1,diesel,779714.0,411590.28
+two_wheeler,Yamaha,FZ-S,2014,68559,poor,2,0.54,9,1,diesel,135455.0,16200.0
+car,Tata,Nexon,2025,11663,fair,1,0.81,1,0,petrol,1192127.0,852342.53
+car,Honda,City,2019,128534,fair,1,0.83,8,0,petrol,1375013.0,345624.1
+commercial,Mahindra,Bolero Pik-Up,2024,84336,fair,1,0.53,1,0,cng,961480.0,567032.24
+two_wheeler,Royal Enfield,Classic 350,2022,40072,fair,2,0.6,3,0,petrol,221499.0,65102.83
+other,Generic EV,Utility Cart,2025,13061,good,4,0.77,1,0,petrol,453835.0,383384.87
+car,Maruti Suzuki,Swift,2023,60280,good,2,0.61,3,0,diesel,810063.0,423103.48
+car,Tata,Nexon,2019,91634,good,2,0.97,10,0,petrol,1116154.0,345270.67
+car,Tata,Nexon,2020,88581,poor,1,0.56,5,0,diesel,1104909.0,254312.55
+two_wheeler,Yamaha,FZ-S,2020,25961,good,1,0.72,6,0,diesel,124173.0,45589.86
+two_wheeler,Royal Enfield,Classic 350,2024,19329,excellent,4,0.79,2,0,electric,223132.0,140855.69
+car,Maruti Suzuki,Swift,2014,160038,good,1,0.79,13,0,cng,769769.0,97625.66
+other,Force,Traveller,2020,55206,fair,1,0.62,5,0,diesel,1645875.0,518493.33
+car,Hyundai,i20,2020,75913,fair,3,0.77,6,0,diesel,941822.0,277610.37
+two_wheeler,Yamaha,FZ-S,2015,85294,good,1,1.0,15,0,petrol,137496.0,16200.0
+two_wheeler,Honda,Activa,2021,30229,good,1,0.99,7,0,diesel,91478.0,41640.41
+two_wheeler,Bajaj,Pulsar 150,2017,84751,excellent,2,0.83,10,0,cng,117154.0,17371.47
+car,Tata,Nexon,2021,49576,excellent,1,1.0,7,1,cng,1160909.0,473920.15
+two_wheeler,Royal Enfield,Classic 350,2014,68767,good,2,0.82,14,1,electric,217360.0,25800.0
+commercial,Tata,Ace Gold,2020,124049,fair,1,0.56,5,0,diesel,597393.0,141464.71
+two_wheeler,Bajaj,Pulsar 150,2024,20823,excellent,2,0.94,3,0,electric,126461.0,95879.31
+car,Honda,City,2023,51766,excellent,2,0.78,3,0,diesel,1437165.0,906828.05
+two_wheeler,Honda,Activa,2017,43104,excellent,2,0.83,10,1,diesel,86922.0,17236.62
+car,Tata,Nexon,2017,120568,good,2,0.62,8,1,petrol,1080495.0,154589.55
+two_wheeler,Bajaj,Pulsar 150,2020,43141,fair,3,0.37,3,0,petrol,129428.0,26700.65
+two_wheeler,Royal Enfield,Classic 350,2024,14664,excellent,4,0.87,2,1,petrol,228033.0,117719.3
+two_wheeler,Bajaj,Pulsar 150,2021,57710,good,1,0.46,3,0,diesel,124026.0,42756.19
+two_wheeler,Yamaha,FZ-S,2014,116680,good,1,0.57,10,0,petrol,134199.0,16200.0
+two_wheeler,Royal Enfield,Classic 350,2015,116242,fair,2,0.79,12,0,petrol,209732.0,25800.0
+car,Maruti Suzuki,Swift,2020,102764,good,1,0.84,7,1,petrol,730804.0,219309.2
+two_wheeler,Bajaj,Pulsar 150,2023,28838,poor,2,0.73,3,0,petrol,129920.0,45379.95
+car,Toyota,Innova Crysta,2016,156207,good,1,0.87,12,1,petrol,2337126.0,298346.54
+car,Honda,City,2018,121899,fair,2,0.93,10,0,cng,1396922.0,282383.96
+car,Honda,City,2025,15219,excellent,1,0.91,1,0,petrol,1436501.0,1394275.53
+commercial,Mahindra,Bolero Pik-Up,2024,86660,excellent,2,0.67,2,0,cng,1043532.0,751634.38
+car,Tata,Nexon,2014,207958,poor,2,0.58,10,0,petrol,1052490.0,134400.0
+two_wheeler,Bajaj,Pulsar 150,2024,23565,good,1,0.51,1,0,petrol,124740.0,78159.38
+two_wheeler,TVS,Apache RTR,2015,101999,poor,1,0.62,10,0,electric,143702.0,16800.0
+two_wheeler,Bajaj,Pulsar 150,2023,18206,good,2,0.71,3,0,petrol,121568.0,75215.03
+car,Honda,City,2016,169190,excellent,1,0.85,12,0,petrol,1434116.0,250985.46
+two_wheeler,Honda,Activa,2020,37878,excellent,1,0.78,7,0,petrol,84870.0,32811.39
+car,Toyota,Innova Crysta,2023,39347,poor,2,0.83,3,1,electric,2286745.0,777504.92
+car,Toyota,Innova Crysta,2015,177922,good,1,0.93,14,0,diesel,2106352.0,294732.06
+two_wheeler,Bajaj,Pulsar 150,2017,64372,excellent,1,0.64,8,0,diesel,115654.0,21599.92
+car,Hyundai,i20,2014,126032,good,3,0.76,13,0,diesel,909510.0,125741.25
+car,Toyota,Innova Crysta,2021,90852,good,1,0.66,5,1,cng,2530990.0,893938.24
+commercial,Tata,Ace Gold,2018,240018,good,1,0.69,8,0,petrol,604161.0,105187.54
+car,Honda,City,2014,156272,fair,1,0.72,12,0,cng,1505474.0,170400.0
+car,Tata,Nexon,2024,29832,good,2,0.47,1,1,diesel,1179665.0,578188.96
+car,Hyundai,i20,2025,15753,fair,2,0.45,1,0,diesel,835638.0,526780.08
+two_wheeler,TVS,Apache RTR,2020,31348,excellent,1,0.63,5,0,petrol,139679.0,58588.85
+two_wheeler,Royal Enfield,Classic 350,2016,99448,excellent,1,0.69,10,0,diesel,205975.0,25800.0
+car,Toyota,Innova Crysta,2016,130897,fair,2,0.94,13,0,cng,2259312.0,365458.96
+car,Hyundai,i20,2014,213194,poor,1,0.64,11,0,petrol,862571.0,110400.0
+car,Honda,City,2025,12986,good,1,0.51,1,0,diesel,1446048.0,1176699.23
+other,Generic EV,Utility Cart,2018,98908,good,1,,11,0,diesel,448395.0,91308.99
+car,Tata,Nexon,2024,29164,fair,2,0.88,2,1,petrol,1131900.0,503501.74
+car,Maruti Suzuki,Swift,2016,95389,fair,2,0.64,9,0,petrol,745715.0,131911.14
+car,Tata,Nexon,2021,86288,good,2,0.74,5,0,electric,1091032.0,411888.0
+two_wheeler,Royal Enfield,Classic 350,2014,92122,excellent,1,,17,1,petrol,220608.0,25800.0
+commercial,Mahindra,Bolero Pik-Up,2019,285376,excellent,1,0.7,7,0,diesel,914614.0,201756.77
+car,Tata,Nexon,2022,63572,good,2,0.53,3,1,electric,1057568.0,404229.71
+other,Generic EV,Utility Cart,2021,58633,good,1,0.76,5,0,diesel,443475.0,151885.21
+two_wheeler,Bajaj,Pulsar 150,2017,76363,fair,1,0.82,10,0,petrol,114961.0,15258.13
+commercial,Tata,Ace Gold,2015,341990,excellent,3,0.8,12,0,petrol,601850.0,74400.0
+car,Maruti Suzuki,Swift,2017,161894,fair,2,0.86,11,0,petrol,722976.0,100631.14
+car,Maruti Suzuki,Swift,2024,26133,good,1,0.82,2,1,petrol,789548.0,460516.83
+car,Maruti Suzuki,Swift,2019,69300,good,3,0.79,8,0,petrol,795355.0,260200.73
+car,Hyundai,i20,2016,114983,good,2,0.62,9,0,petrol,977970.0,190991.26
+car,Toyota,Innova Crysta,2016,154208,good,2,0.84,12,1,petrol,2196262.0,307097.41
+car,Toyota,Innova Crysta,2015,154468,good,2,0.63,10,1,petrol,2056339.0,270000.0
+two_wheeler,Honda,Activa,2015,95286,fair,1,0.75,12,1,cng,89421.0,10560.0
+two_wheeler,Yamaha,FZ-S,2015,80241,good,2,0.74,11,0,petrol,130670.0,16200.0
+two_wheeler,Royal Enfield,Classic 350,2015,57402,good,1,0.68,10,0,petrol,220764.0,28480.26
+car,Toyota,Innova Crysta,2022,47236,excellent,1,0.99,6,0,diesel,2341136.0,1514600.25
+two_wheeler,Honda,Activa,2023,30722,poor,1,0.77,3,0,petrol,84494.0,27348.35
+car,Honda,City,2019,118765,good,2,0.72,7,0,petrol,1379182.0,395975.01
+car,Honda,City,2021,53985,good,2,0.75,5,0,petrol,1305035.0,614421.55
+car,Maruti Suzuki,Swift,2018,123049,excellent,1,0.8,9,0,,751242.0,215030.05
+commercial,Mahindra,Bolero Pik-Up,2018,234252,excellent,1,0.61,7,0,petrol,1021699.0,238884.49
+car,Hyundai,i20,2017,117581,good,1,,10,0,cng,1066002.0,281513.97
+car,Honda,City,2018,100858,fair,2,0.54,6,0,petrol,1386154.0,319270.2
+car,Tata,Nexon,2016,104974,fair,1,0.91,13,0,petrol,1111313.0,167829.75
+two_wheeler,Royal Enfield,Classic 350,2022,40034,good,3,0.71,4,1,petrol,209426.0,68593.12
+two_wheeler,Royal Enfield,Classic 350,2020,62981,good,2,0.63,5,0,petrol,223428.0,45017.09
+car,Hyundai,i20,2015,137732,good,1,0.8,12,0,petrol,927779.0,142512.58
+car,Toyota,Innova Crysta,2022,73622,fair,1,0.31,2,0,electric,2429687.0,892231.24
+two_wheeler,Honda,Activa,2022,33727,good,1,0.78,4,0,petrol,95722.0,41135.78
+two_wheeler,Yamaha,FZ-S,2019,69874,good,1,0.9,9,0,petrol,130134.0,30736.65
+car,Tata,Nexon,2014,168739,excellent,1,0.92,15,0,cng,1102207.0,144507.65
+car,Maruti Suzuki,Swift,2024,32448,good,1,0.64,2,1,petrol,864262.0,460183.87
+car,Hyundai,i20,2025,17429,excellent,1,0.59,1,1,electric,890630.0,746213.27
+commercial,Ashok Leyland,Dost,2019,307462,good,2,0.47,5,1,petrol,850051.0,110718.52
+car,Maruti Suzuki,Swift,2019,132677,good,1,0.8,8,0,diesel,726755.0,201759.0
+two_wheeler,Yamaha,FZ-S,2017,59361,good,1,0.68,9,0,diesel,143937.0,27399.52
+two_wheeler,Royal Enfield,Classic 350,2025,8964,poor,1,1.0,1,0,diesel,195665.0,111293.4
+car,Honda,City,2017,122569,good,2,0.45,6,0,petrol,1480938.0,249729.7
+car,Maruti Suzuki,Swift,2016,159798,fair,1,0.74,10,0,diesel,785560.0,101994.47
+commercial,Tata,Ace Gold,2015,243660,good,3,0.83,13,0,petrol,665521.0,74400.0
+car,Tata,Nexon,2019,105004,excellent,4,0.85,8,0,diesel,1136592.0,286522.26
+car,Toyota,Innova Crysta,2014,128839,poor,1,0.68,11,0,petrol,2220861.0,270000.0
+car,Hyundai,i20,2024,20043,excellent,2,0.86,2,0,diesel,910009.0,807021.01
+two_wheeler,TVS,Apache RTR,2014,127671,fair,2,1.0,17,0,electric,153489.0,16800.0
+commercial,Mahindra,Bolero Pik-Up,2015,304403,excellent,1,0.72,11,0,petrol,987842.0,132936.44
+car,Maruti Suzuki,Swift,2022,43693,good,2,0.94,5,0,diesel,798848.0,428834.6
+car,Maruti Suzuki,Swift,2019,86717,good,1,0.59,6,0,diesel,861078.0,283171.07
+car,Tata,Nexon,2015,105707,fair,1,0.84,13,0,diesel,1120705.0,195907.0
+car,Maruti Suzuki,Swift,2014,148727,good,1,0.87,15,1,petrol,855925.0,103452.68
+car,Hyundai,i20,2020,112517,good,2,0.7,6,0,diesel,916864.0,238043.39
+car,Maruti Suzuki,Swift,2022,38188,fair,1,0.45,3,1,petrol,764437.0,250052.22
+two_wheeler,Yamaha,FZ-S,2023,31884,poor,3,0.88,4,0,petrol,127849.0,42752.43
+two_wheeler,Royal Enfield,Classic 350,2015,84204,fair,1,0.98,15,1,petrol,210284.0,25800.0
+two_wheeler,Yamaha,FZ-S,2014,62729,excellent,1,0.75,13,0,petrol,137436.0,20858.97
+car,Toyota,Innova Crysta,2015,152856,good,2,0.72,11,0,petrol,2266454.0,315990.87
+car,Honda,City,2016,145265,good,1,0.88,12,0,petrol,1415472.0,267074.15
+commercial,Mahindra,Bolero Pik-Up,2023,105808,poor,1,0.89,4,0,diesel,1022353.0,391316.53
+two_wheeler,Royal Enfield,Classic 350,2016,72549,fair,3,0.97,14,1,petrol,226567.0,25800.0
+car,Toyota,Innova Crysta,2022,39976,excellent,3,0.47,3,1,electric,2210049.0,914595.95
+car,Hyundai,i20,2015,169573,good,2,0.87,13,0,petrol,872157.0,110400.0
+two_wheeler,Royal Enfield,Classic 350,2014,89540,fair,1,0.66,11,1,petrol,214036.0,25800.0
+car,Tata,Nexon,2015,147231,excellent,2,0.63,10,1,petrol,1159277.0,162770.57
+two_wheeler,TVS,Apache RTR,2017,54004,good,3,0.72,9,0,diesel,144074.0,25720.69
+two_wheeler,Royal Enfield,Classic 350,2018,66214,good,1,0.61,7,0,electric,221541.0,44870.88
+car,Hyundai,i20,2016,118645,excellent,1,0.72,10,0,petrol,918960.0,225770.33
+car,Tata,Nexon,2018,116876,poor,2,0.8,9,0,diesel,1182702.0,204213.89
+car,Maruti Suzuki,Swift,2017,122614,good,1,0.79,10,0,petrol,826767.0,181495.35
+car,Toyota,Innova Crysta,2018,93647,good,1,0.58,6,1,petrol,2195834.0,470392.59
+car,Honda,City,2018,114182,poor,1,1.0,11,0,petrol,1232378.0,226706.69
+two_wheeler,TVS,Apache RTR,2021,44162,good,1,0.74,5,0,diesel,134477.0,54133.3
+car,Honda,City,2015,145525,fair,1,0.73,11,0,petrol,1610737.0,200286.84
+car,Hyundai,i20,2022,55673,excellent,1,0.64,4,1,diesel,894772.0,439164.56
+car,Honda,City,2020,108082,good,3,0.95,8,1,petrol,1479904.0,369110.62
+car,Toyota,Innova Crysta,2024,24896,poor,1,0.74,2,0,electric,2327548.0,1190825.97
+commercial,Tata,Ace Gold,2019,360356,fair,2,0.9,9,0,electric,580580.0,74400.0
+two_wheeler,Royal Enfield,Classic 350,2020,42491,fair,1,0.99,8,0,petrol,204000.0,60362.21
+car,Hyundai,i20,2016,154487,good,1,,11,0,diesel,928451.0,171385.65
+car,Maruti Suzuki,Swift,2023,33304,excellent,1,0.23,1,0,diesel,818649.0,493678.36
+two_wheeler,Royal Enfield,Classic 350,2020,55696,good,1,1.0,8,0,petrol,218833.0,66608.71
+two_wheeler,Bajaj,Pulsar 150,2024,21687,poor,1,0.67,2,1,diesel,118420.0,44242.89
+two_wheeler,Bajaj,Pulsar 150,2014,93437,poor,3,0.57,10,1,petrol,121698.0,14640.0
+car,Tata,Nexon,2020,63052,good,1,0.65,5,0,petrol,1137347.0,434587.27
+two_wheeler,Royal Enfield,Classic 350,2024,5189,fair,1,0.86,2,0,electric,216625.0,147789.05
+car,Hyundai,i20,2014,125889,good,1,,14,0,petrol,968822.0,166347.63
+two_wheeler,Bajaj,Pulsar 150,2017,101112,fair,2,1.0,13,0,diesel,120972.0,14640.0
+car,Tata,Nexon,2019,84429,fair,2,0.59,6,0,cng,1024239.0,254431.64
+two_wheeler,Bajaj,Pulsar 150,2018,62025,fair,2,0.46,5,0,petrol,122130.0,17181.23
+car,Toyota,Innova Crysta,2024,31910,excellent,1,0.78,2,0,petrol,2360776.0,1844582.35
+car,Honda,City,2025,15763,excellent,3,0.9,1,0,diesel,1434604.0,1149474.66
+car,Hyundai,i20,2018,69801,good,1,0.92,10,1,petrol,946503.0,277920.44
+car,Honda,City,2022,60731,good,1,0.59,3,0,cng,1456940.0,776104.06
+two_wheeler,Honda,Activa,2015,72741,excellent,1,0.65,10,0,petrol,85591.0,12022.39
+car,Hyundai,i20,2022,51220,fair,2,0.8,4,0,petrol,887704.0,397945.99
+car,Hyundai,i20,2022,52782,good,1,0.59,3,0,diesel,948698.0,524494.48
+car,Toyota,Innova Crysta,2021,73511,good,1,0.85,6,0,petrol,2244742.0,915824.1
+two_wheeler,Bajaj,Pulsar 150,2021,46447,good,2,0.56,4,1,electric,116685.0,32225.25
+car,Maruti Suzuki,Swift,2020,99217,good,1,0.68,6,0,electric,770995.0,296975.49
+car,Toyota,Innova Crysta,2016,139770,excellent,2,0.98,14,1,diesel,2348181.0,391166.05
+two_wheeler,Honda,Activa,2025,8628,excellent,4,0.71,1,0,electric,89927.0,68630.57
+commercial,Mahindra,Bolero Pik-Up,2024,74515,good,1,0.54,2,0,petrol,940249.0,548633.16
+car,Maruti Suzuki,Swift,2019,59913,good,2,0.85,8,1,electric,813180.0,270966.21
+two_wheeler,Honda,Activa,2022,35772,good,2,0.64,4,0,petrol,90645.0,43718.14
+commercial,Mahindra,Bolero Pik-Up,2020,161417,fair,1,0.61,5,0,petrol,1024786.0,239193.95
+car,Hyundai,i20,2019,60280,fair,2,0.85,8,0,petrol,885233.0,249832.35
+commercial,Mahindra,Bolero Pik-Up,2017,319730,good,1,,7,0,petrol,907579.0,122523.52
+two_wheeler,Bajaj,Pulsar 150,2016,67288,good,1,0.68,10,0,petrol,130368.0,20494.46
+two_wheeler,Honda,Activa,2020,50915,fair,1,0.84,7,0,diesel,84575.0,22293.23
+commercial,Mahindra,Bolero Pik-Up,2021,137953,good,1,0.89,6,0,electric,998662.0,404931.79
+car,Maruti Suzuki,Swift,2016,56458,fair,1,0.79,11,1,diesel,791917.0,162621.64
+car,Honda,City,2020,61462,excellent,1,0.68,6,1,petrol,1350704.0,561039.0
+two_wheeler,Bajaj,Pulsar 150,2020,75040,good,3,0.64,5,0,diesel,122555.0,22144.52
+commercial,Ashok Leyland,Dost,2019,250366,good,1,0.73,7,0,diesel,879957.0,190921.34
+commercial,Tata,Ace Gold,2015,257363,poor,1,0.74,11,0,petrol,642352.0,74400.0
+two_wheeler,Yamaha,FZ-S,2019,85210,fair,2,0.34,3,0,petrol,132947.0,18615.55
+car,Tata,Nexon,2017,128791,excellent,1,0.48,6,1,petrol,1078294.0,215037.11
+car,Tata,Nexon,2020,75987,excellent,1,0.8,7,0,petrol,1119642.0,483602.37
+two_wheeler,Bajaj,Pulsar 150,2017,61637,excellent,2,0.93,12,0,electric,119100.0,23148.6
+car,Honda,City,2016,154746,fair,1,0.82,11,0,petrol,1423393.0,226839.22
+two_wheeler,Honda,Activa,2021,25360,good,1,0.63,4,0,electric,84296.0,33142.64
+two_wheeler,Royal Enfield,Classic 350,2022,28574,good,3,0.57,3,0,cng,207665.0,96101.01
+car,Maruti Suzuki,Swift,2014,160135,fair,2,0.89,15,0,petrol,853346.0,93857.45
+two_wheeler,Bajaj,Pulsar 150,2017,60534,poor,2,0.79,10,0,petrol,123246.0,14640.0
+car,Maruti Suzuki,Swift,2025,17699,good,1,0.77,1,0,petrol,764697.0,738394.25
+car,Toyota,Innova Crysta,2018,167788,good,3,0.69,8,0,electric,2232186.0,399242.91
+car,Hyundai,i20,2021,36767,fair,3,0.99,7,0,petrol,876328.0,314217.77
+commercial,Ashok Leyland,Dost,2022,101070,fair,4,0.57,3,0,petrol,811367.0,250005.79
+two_wheeler,Yamaha,FZ-S,2022,37830,fair,2,0.78,4,0,petrol,130436.0,45304.29
+other,Generic EV,Utility Cart,2021,77581,good,2,0.92,6,0,petrol,418790.0,152867.93
+two_wheeler,Bajaj,Pulsar 150,2016,77993,good,2,,14,0,petrol,113211.0,14640.0
+car,Maruti Suzuki,Swift,2021,55740,good,2,0.74,5,0,diesel,788249.0,343794.64
+car,Maruti Suzuki,Swift,2020,89313,good,1,0.2,2,1,diesel,748209.0,228989.14
+two_wheeler,Royal Enfield,Classic 350,2023,37642,poor,4,0.91,4,0,petrol,224176.0,57393.46
+car,Toyota,Innova Crysta,2022,40563,fair,1,0.84,5,0,petrol,1938042.0,947672.83
+commercial,Mahindra,Bolero Pik-Up,2025,46539,fair,1,0.95,1,0,diesel,1014862.0,724053.31
+car,Honda,City,2025,11408,good,1,0.89,1,1,petrol,1539480.0,1267886.62
+two_wheeler,Yamaha,FZ-S,2022,28449,excellent,1,0.75,4,0,petrol,136614.0,73532.41
+car,Toyota,Innova Crysta,2022,47743,fair,2,0.61,3,1,petrol,2511389.0,812126.17
+two_wheeler,TVS,Apache RTR,2025,7498,excellent,1,1.0,1,0,petrol,127563.0,135863.48
+two_wheeler,Yamaha,FZ-S,2018,70663,excellent,1,0.74,8,1,petrol,133427.0,24993.91
+commercial,Ashok Leyland,Dost,2023,134494,poor,1,0.7,3,0,diesel,857838.0,261951.19
+commercial,Ashok Leyland,Dost,2018,191878,excellent,1,0.63,7,0,petrol,811740.0,178053.3
+car,Maruti Suzuki,Swift,2025,20522,excellent,3,0.72,1,1,electric,738065.0,543636.03
+commercial,Tata,Ace Gold,2016,203047,good,1,0.6,8,0,diesel,617033.0,81694.11
+car,Maruti Suzuki,Swift,2025,10558,fair,1,0.66,1,1,cng,752216.0,439218.94
+two_wheeler,Honda,Activa,2023,35975,poor,2,0.57,2,1,petrol,90379.0,21748.52
+car,Hyundai,i20,2023,36161,good,2,0.64,3,0,electric,980951.0,538058.05
+car,Tata,Nexon,2018,120510,good,4,0.9,10,0,electric,1041790.0,235280.95
+two_wheeler,Royal Enfield,Classic 350,2016,102161,good,1,0.61,9,0,diesel,227243.0,25800.0
+two_wheeler,Bajaj,Pulsar 150,2018,64792,fair,2,0.75,8,0,diesel,125266.0,21149.12
+two_wheeler,Honda,Activa,2016,94070,good,1,0.97,14,0,petrol,89521.0,10560.0
+two_wheeler,TVS,Apache RTR,2015,102542,good,2,0.69,11,0,petrol,141471.0,16800.0
+commercial,Ashok Leyland,Dost,2014,515615,excellent,3,0.63,11,0,petrol,810565.0,100800.0
+car,Toyota,Innova Crysta,2016,115684,excellent,1,0.85,12,0,electric,2238960.0,562400.98
+car,Maruti Suzuki,Swift,2016,110172,fair,1,0.92,13,0,petrol,754360.0,132956.47
+car,Tata,Nexon,2022,63263,good,3,0.6,3,0,,1113482.0,497611.22
+commercial,Tata,Ace Gold,2016,406074,good,2,0.8,11,1,electric,638415.0,74400.0
+car,Hyundai,i20,2015,218573,excellent,2,0.99,15,0,diesel,945497.0,110400.0
+car,Toyota,Innova Crysta,2015,93623,fair,2,0.76,12,0,petrol,2325931.0,368340.48
+car,Toyota,Innova Crysta,2024,33103,good,1,,2,0,diesel,2307960.0,1462712.99
+car,Toyota,Innova Crysta,2021,68710,excellent,1,0.89,6,0,petrol,2172868.0,1130499.14
+other,Force,Traveller,2023,38672,good,3,0.81,3,0,electric,1660388.0,882975.73
+two_wheeler,Royal Enfield,Classic 350,2023,26113,good,1,0.34,1,0,petrol,219340.0,117052.83
+car,Hyundai,i20,2020,89306,good,1,0.45,4,0,petrol,870985.0,331565.65
+commercial,Ashok Leyland,Dost,2018,226197,good,1,0.57,6,0,petrol,841727.0,142098.32
+car,Maruti Suzuki,Swift,2025,16709,good,1,0.75,1,0,electric,802970.0,691932.94
+commercial,Mahindra,Bolero Pik-Up,2023,104381,fair,1,0.81,3,0,petrol,958377.0,456278.25
+two_wheeler,Honda,Activa,2017,70966,fair,1,0.98,12,0,petrol,93663.0,14258.31
+two_wheeler,Yamaha,FZ-S,2014,121654,poor,2,0.89,15,0,petrol,132538.0,16200.0
+car,Maruti Suzuki,Swift,2018,123676,fair,1,0.76,9,0,petrol,817678.0,172911.29
+two_wheeler,Bajaj,Pulsar 150,2015,81775,excellent,1,0.81,12,0,diesel,114076.0,14640.0
+two_wheeler,Royal Enfield,Classic 350,2022,37537,fair,1,0.36,2,0,diesel,215805.0,89074.69
+car,Hyundai,i20,2014,136546,excellent,2,0.6,10,0,petrol,935020.0,146263.91
+two_wheeler,Royal Enfield,Classic 350,2016,89933,good,2,0.91,13,0,petrol,219327.0,25800.0
+two_wheeler,Bajaj,Pulsar 150,2016,72995,good,2,0.93,13,1,cng,135405.0,14640.0
+two_wheeler,TVS,Apache RTR,2021,25946,excellent,1,0.81,6,0,diesel,135642.0,66660.11
+two_wheeler,Royal Enfield,Classic 350,2024,19451,good,1,0.67,2,1,petrol,233583.0,137968.98
+car,Hyundai,i20,2020,109830,good,1,0.88,7,0,petrol,916621.0,315304.53
+two_wheeler,Royal Enfield,Classic 350,2025,11478,excellent,1,0.67,1,0,petrol,216589.0,178630.09
+two_wheeler,Royal Enfield,Classic 350,2019,62317,good,1,0.83,8,0,petrol,211016.0,48920.0
+two_wheeler,TVS,Apache RTR,2016,75453,good,1,0.89,12,0,petrol,144090.0,19473.05
+commercial,Ashok Leyland,Dost,2017,341491,good,1,0.96,12,0,petrol,838269.0,122992.47
+commercial,Mahindra,Bolero Pik-Up,2016,319636,excellent,1,0.95,13,0,diesel,959459.0,126439.42
+two_wheeler,Bajaj,Pulsar 150,2016,77426,excellent,1,0.81,11,0,petrol,118891.0,18190.31
+two_wheeler,TVS,Apache RTR,2022,47253,good,2,0.39,2,0,petrol,145132.0,54767.22
+two_wheeler,TVS,Apache RTR,2022,36282,excellent,1,0.7,4,1,petrol,146296.0,57365.21
+car,Honda,City,2015,105576,good,3,0.78,12,0,diesel,1320800.0,193189.76
+two_wheeler,TVS,Apache RTR,2017,89749,excellent,2,0.34,4,1,petrol,131919.0,16800.0
+car,Maruti Suzuki,Swift,2019,91763,poor,2,0.72,7,0,diesel,815137.0,178159.08
+car,Toyota,Innova Crysta,2025,8616,good,1,0.97,1,1,petrol,2134154.0,1568609.47
+car,Tata,Nexon,2022,56818,good,2,0.56,3,0,petrol,1134637.0,499370.78
+other,Generic EV,Utility Cart,2014,171549,good,1,0.54,9,1,diesel,466140.0,54000.0
+car,Toyota,Innova Crysta,2021,57717,good,4,0.92,6,0,petrol,2199001.0,855024.06
+two_wheeler,Honda,Activa,2023,30741,fair,1,0.67,3,0,petrol,92937.0,42380.84
+two_wheeler,Honda,Activa,2020,48841,excellent,1,0.74,6,0,cng,86103.0,30110.45
+car,Honda,City,2018,85038,excellent,2,0.62,7,0,cng,1298574.0,402765.5
+car,Tata,Nexon,2021,54219,good,1,0.56,4,0,petrol,1117111.0,549194.46
+two_wheeler,Honda,Activa,2017,58753,fair,2,0.63,8,0,petrol,87625.0,12369.53
+two_wheeler,Bajaj,Pulsar 150,2024,23557,fair,1,0.91,3,0,petrol,122790.0,75263.78
+commercial,Ashok Leyland,Dost,2022,161901,good,2,0.91,5,0,petrol,810982.0,312469.06
+car,Honda,City,2021,60086,poor,1,0.64,4,0,electric,1382028.0,445453.64
+car,Honda,City,2018,113463,poor,1,0.65,7,0,petrol,1329030.0,236508.95
+car,Tata,Nexon,2022,63484,poor,1,0.95,5,0,petrol,1143085.0,416789.21
+car,Honda,City,2014,126681,good,1,0.94,16,0,petrol,1374349.0,211294.22
+car,Hyundai,i20,2014,160188,good,1,,14,0,petrol,872821.0,116208.12
+commercial,Ashok Leyland,Dost,2022,155712,good,1,0.71,4,1,diesel,816788.0,280313.95
+car,Hyundai,i20,2019,135988,good,2,0.82,8,0,petrol,884592.0,216116.16
+other,Force,Traveller,2019,96299,poor,1,0.72,7,0,diesel,1671179.0,291501.61
+two_wheeler,Honda,Activa,2024,21051,excellent,1,0.9,3,1,diesel,85185.0,50178.55
+two_wheeler,Honda,Activa,2025,11533,fair,4,1.0,1,0,petrol,83450.0,53243.6
+car,Toyota,Innova Crysta,2025,17153,fair,1,0.89,1,0,diesel,2310571.0,1670404.68
+car,Tata,Nexon,2021,59593,good,2,0.7,5,0,electric,1088612.0,404332.06
+car,Hyundai,i20,2025,13814,fair,1,0.6,1,1,petrol,970934.0,576789.97
+car,Hyundai,i20,2021,68662,excellent,1,0.64,4,0,petrol,807973.0,436903.1
+car,Tata,Nexon,2021,85153,good,2,,7,0,petrol,1106206.0,473848.73
+commercial,Ashok Leyland,Dost,2022,132638,fair,1,0.79,4,0,cng,845167.0,310323.9
+two_wheeler,TVS,Apache RTR,2020,35888,excellent,1,0.71,6,1,petrol,140411.0,46747.39
+two_wheeler,Honda,Activa,2022,33084,good,2,0.64,4,0,petrol,89531.0,42660.96
+car,Tata,Nexon,2022,64672,good,1,0.65,4,0,electric,1112610.0,619938.98
+car,Honda,City,2016,93846,poor,2,,14,0,petrol,1377244.0,185425.49
+other,Force,Traveller,2018,111821,fair,2,0.55,6,0,petrol,1495725.0,213905.13
+two_wheeler,Honda,Activa,2018,94046,good,2,0.68,8,0,diesel,94903.0,10626.76
+car,Tata,Nexon,2024,32499,good,3,0.87,2,0,cng,1130882.0,775626.09
+other,Force,Traveller,2014,154119,excellent,2,0.43,7,0,diesel,1618180.0,198000.0
+commercial,Ashok Leyland,Dost,2018,203916,fair,2,0.82,9,0,petrol,883500.0,143505.77
+car,Honda,City,2019,67223,good,1,0.86,8,0,diesel,1353270.0,491840.99
+two_wheeler,Honda,Activa,2019,57406,fair,1,0.96,9,0,petrol,88487.0,17471.98
+car,Toyota,Innova Crysta,2020,75750,poor,1,0.54,5,0,cng,2198555.0,565766.05
+car,Hyundai,i20,2020,114735,good,3,0.95,8,0,petrol,913047.0,274534.24
+car,Honda,City,2014,111842,good,1,0.66,11,0,diesel,1420845.0,263545.89
+car,Toyota,Innova Crysta,2018,66917,fair,1,0.45,5,0,petrol,2431476.0,582522.62
+two_wheeler,Royal Enfield,Classic 350,2022,37618,poor,1,0.41,2,0,electric,205469.0,60472.62
+two_wheeler,Royal Enfield,Classic 350,2022,36846,fair,2,0.74,4,0,electric,213133.0,80688.31
+commercial,Ashok Leyland,Dost,2024,60199,good,2,0.99,3,0,petrol,757977.0,503897.81
+two_wheeler,Royal Enfield,Classic 350,2017,86250,good,1,0.54,7,0,diesel,204568.0,28134.22
+car,Honda,City,2024,28860,excellent,1,0.53,1,0,petrol,1431903.0,1226739.31
+car,Maruti Suzuki,Swift,2019,70060,good,1,1.0,10,0,diesel,838268.0,312195.69
+car,Maruti Suzuki,Swift,2016,158495,good,1,0.75,10,0,diesel,768300.0,126808.32
+car,Toyota,Innova Crysta,2014,194112,excellent,2,0.54,9,1,diesel,2217917.0,270000.0
+car,Hyundai,i20,2018,126157,fair,2,0.87,10,0,petrol,858976.0,163314.99
+car,Hyundai,i20,2016,137112,fair,1,1.0,14,0,cng,884537.0,124840.71
+commercial,Ashok Leyland,Dost,2020,170678,good,1,1.0,8,1,petrol,848011.0,225018.23
+commercial,Ashok Leyland,Dost,2017,275026,fair,3,0.52,7,0,petrol,940806.0,100800.0
+two_wheeler,Bajaj,Pulsar 150,2015,83000,good,1,0.61,9,0,diesel,124418.0,14640.0
+commercial,Mahindra,Bolero Pik-Up,2022,136089,good,1,0.91,5,0,diesel,1068390.0,462203.37
+car,Toyota,Innova Crysta,2022,64919,good,1,0.88,5,0,petrol,2326005.0,1251306.2
+two_wheeler,Yamaha,FZ-S,2024,19174,poor,2,0.69,2,1,petrol,131792.0,46861.29
+two_wheeler,Honda,Activa,2024,7347,fair,3,0.92,3,0,diesel,91752.0,51884.74
+car,Toyota,Innova Crysta,2019,70991,good,1,1.0,10,0,electric,2230361.0,952586.95
+two_wheeler,Honda,Activa,2015,42417,poor,1,0.99,15,0,petrol,94331.0,10920.84
+other,Generic EV,Utility Cart,2018,101032,excellent,3,0.52,6,0,petrol,463595.0,105969.93
+two_wheeler,TVS,Apache RTR,2017,21864,poor,2,0.57,7,1,petrol,143074.0,19786.14
+other,Force,Traveller,2024,23606,good,2,0.97,3,0,diesel,1608852.0,1085447.93
+car,Toyota,Innova Crysta,2015,178004,excellent,1,0.73,11,0,diesel,2300738.0,358261.68
+other,Force,Traveller,2014,176759,poor,2,0.85,14,0,petrol,1582783.0,198000.0
+car,Tata,Nexon,2025,15203,fair,1,0.64,1,0,petrol,1069276.0,788570.85
+car,Toyota,Innova Crysta,2014,188096,excellent,1,1.0,17,0,petrol,2151558.0,270000.0
+two_wheeler,Honda,Activa,2021,37368,good,3,0.61,4,0,petrol,91012.0,29839.23
+two_wheeler,TVS,Apache RTR,2019,36459,excellent,4,0.54,5,0,petrol,133782.0,34444.28
+car,Toyota,Innova Crysta,2022,58567,poor,1,0.5,3,0,diesel,2217597.0,713770.77
+two_wheeler,Royal Enfield,Classic 350,2025,11952,good,1,0.53,1,0,petrol,230991.0,167792.36
+commercial,Ashok Leyland,Dost,2019,258122,good,2,0.91,9,0,petrol,894317.0,183841.37
+car,Tata,Nexon,2025,13363,good,2,0.86,1,0,cng,1139546.0,836856.56
+car,Honda,City,2023,42380,good,1,0.61,3,0,diesel,1491659.0,878258.4
+car,Hyundai,i20,2020,75647,excellent,1,0.63,5,0,petrol,911761.0,355432.15
+car,Hyundai,i20,2022,58042,fair,1,0.47,3,0,petrol,874045.0,324006.73
+two_wheeler,Yamaha,FZ-S,2022,29957,poor,2,0.63,4,0,diesel,135374.0,40494.04
+two_wheeler,Bajaj,Pulsar 150,2020,26839,excellent,2,0.74,6,0,diesel,136778.0,52482.35
+two_wheeler,Yamaha,FZ-S,2024,18102,good,3,0.98,3,0,cng,129541.0,86628.45
+car,Toyota,Innova Crysta,2014,117673,good,3,0.78,13,0,petrol,2173718.0,326289.63
+car,Maruti Suzuki,Swift,2022,57183,poor,1,0.7,4,0,petrol,843156.0,268939.02
+two_wheeler,Bajaj,Pulsar 150,2016,45349,good,2,0.56,8,0,petrol,122729.0,22190.35
+two_wheeler,Honda,Activa,2018,62797,good,4,0.98,11,0,diesel,89312.0,15855.35
+car,Maruti Suzuki,Swift,2021,70284,good,2,0.56,4,0,petrol,772608.0,268217.85
+two_wheeler,Yamaha,FZ-S,2017,87341,poor,4,0.63,8,0,petrol,132928.0,16200.0
+two_wheeler,Yamaha,FZ-S,2023,18507,excellent,3,0.74,3,0,petrol,140974.0,78332.57
+other,Force,Traveller,2024,25231,fair,1,1.0,3,0,petrol,1530871.0,953443.78
+two_wheeler,TVS,Apache RTR,2014,83081,excellent,1,0.71,12,0,petrol,148889.0,16800.0
+car,Hyundai,i20,2019,119248,excellent,1,0.72,7,1,diesel,1010607.0,263996.49
+two_wheeler,Bajaj,Pulsar 150,2019,53356,good,1,0.86,8,0,,116859.0,30707.76
+two_wheeler,Royal Enfield,Classic 350,2014,109543,good,1,0.77,13,0,petrol,197334.0,25800.0
+car,Toyota,Innova Crysta,2017,101393,excellent,4,1.0,13,0,petrol,2371817.0,636803.5
+car,Hyundai,i20,2020,54271,fair,1,0.95,8,0,petrol,892315.0,302299.86
+two_wheeler,TVS,Apache RTR,2017,64513,good,1,0.83,10,0,electric,143146.0,23900.48
+two_wheeler,TVS,Apache RTR,2018,83763,excellent,2,0.89,10,1,diesel,141360.0,19949.79
+car,Hyundai,i20,2023,46328,excellent,1,0.75,3,0,electric,950672.0,625260.91
+car,Maruti Suzuki,Swift,2024,17651,excellent,4,1.0,3,0,diesel,719110.0,492775.96
+car,Hyundai,i20,2025,16257,good,1,0.91,1,0,petrol,850759.0,721177.17
+car,Honda,City,2014,156403,good,1,0.76,13,0,cng,1434811.0,192452.05
+car,Honda,City,2015,123571,good,1,0.81,12,0,petrol,1516619.0,278206.66
+car,Maruti Suzuki,Swift,2017,128254,fair,2,0.48,6,0,petrol,792480.0,137105.85
+two_wheeler,Royal Enfield,Classic 350,2021,41071,excellent,1,0.83,6,0,diesel,218175.0,98055.18
+car,Tata,Nexon,2022,36511,good,1,0.62,3,1,petrol,1137423.0,593175.72
+car,Toyota,Innova Crysta,2014,145892,fair,2,0.69,12,1,petrol,2150653.0,270000.0
+two_wheeler,Royal Enfield,Classic 350,2014,126676,fair,1,0.57,10,0,petrol,209504.0,25800.0
+commercial,Tata,Ace Gold,2014,445076,excellent,1,0.75,13,0,petrol,582526.0,74400.0
+car,Maruti Suzuki,Swift,2019,102003,fair,3,0.69,7,0,diesel,794038.0,169012.72
+car,Maruti Suzuki,Swift,2021,75644,good,1,0.72,5,0,petrol,831110.0,349650.74
+car,Honda,City,2021,36805,good,1,0.89,6,0,cng,1446780.0,808323.15
+two_wheeler,TVS,Apache RTR,2023,19170,excellent,1,0.84,4,0,petrol,146226.0,99245.85
+two_wheeler,Yamaha,FZ-S,2015,41293,fair,4,0.85,13,0,petrol,131606.0,16743.64
+two_wheeler,TVS,Apache RTR,2016,90428,good,1,0.95,13,0,petrol,148720.0,16800.0
+two_wheeler,Honda,Activa,2020,49988,poor,4,0.48,4,0,electric,82039.0,11794.45
+two_wheeler,TVS,Apache RTR,2015,27644,excellent,1,0.8,12,0,electric,135292.0,30384.98
+car,Honda,City,2017,121771,good,1,0.84,11,0,,1476680.0,329508.04
+two_wheeler,Royal Enfield,Classic 350,2023,28768,poor,1,0.89,4,0,electric,222126.0,87956.75
+car,Maruti Suzuki,Swift,2025,17148,good,1,0.41,1,0,petrol,795610.0,643418.01
+car,Maruti Suzuki,Swift,2015,125731,excellent,2,0.76,12,0,electric,735384.0,139563.85
+car,Maruti Suzuki,Swift,2014,124716,good,1,0.59,10,0,petrol,783771.0,107479.34
+two_wheeler,Honda,Activa,2015,68517,good,3,1.0,15,0,petrol,85242.0,10985.61
+car,Hyundai,i20,2014,119106,poor,1,0.61,10,0,diesel,925562.0,110400.0
+other,Generic EV,Utility Cart,2021,70528,good,2,0.59,4,1,petrol,465664.0,152209.8
+car,Tata,Nexon,2023,45322,good,1,0.91,4,1,petrol,1189000.0,565717.13
+two_wheeler,TVS,Apache RTR,2016,96768,good,2,0.96,13,0,petrol,135645.0,16800.0
+car,Honda,City,2017,88086,good,1,0.59,7,0,petrol,1446950.0,348676.2
+car,Honda,City,2014,98277,good,1,0.9,15,0,petrol,1281723.0,241787.67
+car,Honda,City,2022,63927,fair,1,,4,1,petrol,1536166.0,579983.81
+two_wheeler,Honda,Activa,2017,54564,fair,1,0.98,12,0,petrol,94321.0,16934.38
+car,Toyota,Innova Crysta,2024,29015,good,1,0.24,1,1,diesel,2278816.0,1223722.36
+commercial,Mahindra,Bolero Pik-Up,2021,165469,good,2,0.77,5,0,diesel,986839.0,336415.52
+car,Honda,City,2015,183413,poor,1,0.57,9,0,electric,1362656.0,170400.0
+two_wheeler,Bajaj,Pulsar 150,2016,84498,fair,2,1.0,14,0,diesel,127508.0,14640.0
+car,Tata,Nexon,2024,29902,fair,3,1.0,3,0,diesel,1067368.0,594030.89
+car,Tata,Nexon,2015,136281,good,4,0.58,9,1,electric,1109047.0,134400.0
+commercial,Ashok Leyland,Dost,2014,437034,good,1,0.9,15,1,petrol,898898.0,100800.0
+two_wheeler,Bajaj,Pulsar 150,2024,24378,good,2,0.9,3,0,diesel,117406.0,77630.9
+two_wheeler,Bajaj,Pulsar 150,2025,12268,excellent,2,0.7,1,0,petrol,128277.0,118706.65
+car,Maruti Suzuki,Swift,2023,39862,good,2,0.82,3,0,petrol,729765.0,399377.2
+car,Maruti Suzuki,Swift,2024,31341,poor,3,0.9,3,0,petrol,737398.0,266095.73
+two_wheeler,Honda,Activa,2015,111239,good,1,0.63,10,1,cng,87636.0,10560.0
+commercial,Mahindra,Bolero Pik-Up,2015,220993,good,1,0.58,9,0,diesel,1026219.0,136588.39
+car,Honda,City,2024,20596,poor,4,0.64,2,0,diesel,1437240.0,502706.57
+commercial,Tata,Ace Gold,2021,157811,fair,2,0.9,6,0,petrol,654764.0,213280.32
+car,Tata,Nexon,2016,130925,good,1,0.59,8,0,diesel,1064829.0,187476.35
+commercial,Ashok Leyland,Dost,2018,310823,good,1,0.87,10,0,petrol,856005.0,129699.7
+two_wheeler,Bajaj,Pulsar 150,2018,44255,fair,2,0.8,9,0,petrol,117787.0,22427.56
+car,Toyota,Innova Crysta,2020,83051,good,1,0.61,5,0,petrol,2489598.0,892597.11
+car,Tata,Nexon,2018,126347,fair,2,0.77,9,0,diesel,1096147.0,220254.82
+car,Honda,City,2025,14519,excellent,1,0.79,1,0,diesel,1461269.0,1523125.65
+car,Hyundai,i20,2017,116137,good,2,0.95,12,0,petrol,888499.0,199879.77
+two_wheeler,Royal Enfield,Classic 350,2022,33533,good,1,0.84,5,0,electric,226158.0,108830.16
+car,Maruti Suzuki,Swift,2023,36886,excellent,1,0.76,3,0,petrol,725720.0,516601.29
+car,Honda,City,2023,44762,poor,2,1.0,4,0,diesel,1393795.0,535322.57
+car,Hyundai,i20,2016,85959,fair,1,0.51,7,0,electric,946929.0,181694.63
+two_wheeler,TVS,Apache RTR,2019,41866,fair,3,0.8,8,0,petrol,136977.0,31655.48
+two_wheeler,Honda,Activa,2020,50581,good,1,0.78,7,1,petrol,83725.0,22066.73
+two_wheeler,Royal Enfield,Classic 350,2020,55553,fair,2,0.67,6,1,petrol,227371.0,39957.01
+car,Honda,City,2017,158606,good,1,0.84,11,0,diesel,1442382.0,283476.99
+car,Tata,Nexon,2021,95202,fair,4,0.72,5,0,petrol,1043638.0,310762.39
+car,Tata,Nexon,2020,55181,fair,2,0.52,4,0,petrol,1157980.0,383142.39
+other,Force,Traveller,2018,98663,good,2,0.54,6,0,petrol,1662621.0,306318.12
+car,Hyundai,i20,2024,25186,fair,1,0.99,3,0,diesel,976754.0,624885.06
+car,Maruti Suzuki,Swift,2021,71390,good,3,0.73,5,0,,773635.0,329158.69
+car,Toyota,Innova Crysta,2017,50114,fair,3,0.5,6,1,diesel,2266361.0,405300.62
+car,Toyota,Innova Crysta,2016,130485,good,3,0.96,13,0,diesel,2212257.0,380479.82
+car,Maruti Suzuki,Swift,2021,58422,excellent,1,0.63,4,0,diesel,789668.0,408325.44
+two_wheeler,Royal Enfield,Classic 350,2014,92113,good,4,1.0,17,0,diesel,217114.0,25800.0
+car,Maruti Suzuki,Swift,2024,22729,excellent,4,0.77,2,0,,781867.0,602002.63
+two_wheeler,Yamaha,FZ-S,2024,15391,good,1,0.71,2,0,petrol,137710.0,104416.69
+commercial,Ashok Leyland,Dost,2015,325351,good,2,0.66,10,0,petrol,858455.0,100800.0
+car,Tata,Nexon,2024,24531,good,1,0.43,1,0,petrol,1193178.0,864460.23
+car,Honda,City,2014,213450,excellent,2,0.73,12,0,petrol,1465645.0,170400.0
+car,Hyundai,i20,2023,37126,excellent,1,0.92,4,1,diesel,869809.0,443293.95
+car,Maruti Suzuki,Swift,2022,58759,good,3,0.83,5,0,diesel,778511.0,353406.0
+car,Hyundai,i20,2018,123988,excellent,3,0.76,9,0,electric,944902.0,218541.67
+commercial,Mahindra,Bolero Pik-Up,2015,401453,good,1,0.7,11,1,petrol,986482.0,117600.0
+car,Toyota,Innova Crysta,2020,80609,excellent,3,0.69,6,1,petrol,2184089.0,576887.85
+two_wheeler,TVS,Apache RTR,2016,96331,excellent,2,0.88,12,0,petrol,133871.0,16800.0
+car,Toyota,Innova Crysta,2015,122908,fair,1,0.66,10,1,diesel,2257336.0,276797.03
+car,Maruti Suzuki,Swift,2018,111091,good,1,0.61,7,1,petrol,819617.0,165037.44
+two_wheeler,Royal Enfield,Classic 350,2023,27264,excellent,1,0.76,3,0,diesel,224164.0,140337.38
+car,Honda,City,2020,77324,good,2,,7,0,,1314172.0,466953.62
+car,Honda,City,2014,241978,excellent,1,0.5,8,0,petrol,1438601.0,170400.0
+car,Maruti Suzuki,Swift,2021,62052,poor,1,1.0,7,1,petrol,866481.0,257478.38
+other,Generic EV,Utility Cart,2021,60025,good,1,0.94,7,1,electric,430815.0,150361.42
+car,Toyota,Innova Crysta,2016,130955,fair,1,0.76,11,0,petrol,2221153.0,368109.04
+commercial,Mahindra,Bolero Pik-Up,2017,229918,good,2,0.94,12,0,petrol,974869.0,166659.04
+car,Tata,Nexon,2023,61639,poor,1,0.68,3,0,petrol,1171061.0,441789.99
+two_wheeler,Honda,Activa,2025,11047,good,1,0.72,1,0,petrol,84118.0,68490.41
+car,Honda,City,2014,249662,poor,4,0.78,13,0,petrol,1380830.0,170400.0
+commercial,Ashok Leyland,Dost,2015,375543,fair,3,1.0,15,0,,786273.0,100800.0
+car,Tata,Nexon,2023,52335,good,1,1.0,4,0,cng,1122874.0,709642.32
+commercial,Mahindra,Bolero Pik-Up,2018,328270,excellent,2,,10,0,petrol,1023516.0,164269.58
+car,Hyundai,i20,2024,28503,excellent,2,0.63,2,0,diesel,836424.0,612100.65
+two_wheeler,Bajaj,Pulsar 150,2025,10235,good,1,0.67,1,0,petrol,127057.0,105568.74
+two_wheeler,Bajaj,Pulsar 150,2020,59151,good,1,0.85,7,0,electric,117646.0,35350.3
+commercial,Tata,Ace Gold,2017,320187,poor,1,0.81,10,1,petrol,608336.0,74400.0
+two_wheeler,Yamaha,FZ-S,2017,55955,fair,1,1.0,13,0,petrol,132747.0,26451.83
+car,Maruti Suzuki,Swift,2017,86649,good,2,0.82,10,0,petrol,793171.0,199498.61
+car,Honda,City,2014,144796,fair,1,,14,1,petrol,1428973.0,170400.0
+two_wheeler,Honda,Activa,2019,46202,excellent,1,0.95,9,0,diesel,81416.0,24780.55
+two_wheeler,Yamaha,FZ-S,2023,20755,excellent,3,0.54,2,0,petrol,138101.0,77268.13
+two_wheeler,TVS,Apache RTR,2020,43257,fair,1,0.56,5,0,petrol,145592.0,42210.42
+car,Hyundai,i20,2023,24109,fair,1,0.76,3,0,diesel,986477.0,522842.74
+car,Tata,Nexon,2014,154695,excellent,1,0.53,9,0,petrol,1155463.0,176250.42
+other,Generic EV,Utility Cart,2019,96857,fair,2,0.74,7,0,diesel,440702.0,86600.87
+car,Maruti Suzuki,Swift,2020,89569,fair,1,0.52,4,0,diesel,806313.0,237525.43
+two_wheeler,Bajaj,Pulsar 150,2017,91937,fair,2,0.7,9,0,petrol,124797.0,14640.0
+car,Hyundai,i20,2018,101297,good,3,0.61,7,0,electric,878200.0,217277.33
+two_wheeler,Royal Enfield,Classic 350,2025,13900,fair,1,1.0,1,0,petrol,216752.0,159742.08
+two_wheeler,TVS,Apache RTR,2021,25226,excellent,1,0.68,5,0,petrol,144114.0,64961.14
+car,Maruti Suzuki,Swift,2015,165211,good,2,0.58,9,1,,739878.0,93600.0
+car,Honda,City,2015,154784,fair,1,0.66,10,0,diesel,1359395.0,170400.0
+two_wheeler,Yamaha,FZ-S,2023,27483,good,1,1.0,4,1,diesel,136931.0,64248.76
+car,Honda,City,2025,16864,excellent,3,1.0,1,0,petrol,1340129.0,1071905.67
+car,Toyota,Innova Crysta,2017,190362,poor,2,0.88,11,0,diesel,2411381.0,270000.0
+car,Tata,Nexon,2022,67602,fair,1,0.89,5,0,cng,1110948.0,532497.38
+commercial,Tata,Ace Gold,2020,161353,good,2,1.0,8,1,cng,598221.0,132320.71
+car,Tata,Nexon,2014,202344,excellent,1,0.32,5,0,,1074588.0,134400.0
+two_wheeler,Honda,Activa,2022,25466,fair,3,0.92,5,0,diesel,93418.0,35068.46
+two_wheeler,TVS,Apache RTR,2024,15435,poor,2,0.76,2,0,petrol,146758.0,67703.8
+commercial,Mahindra,Bolero Pik-Up,2014,424021,poor,1,0.94,16,0,petrol,994630.0,117600.0
+car,Maruti Suzuki,Swift,2023,30834,excellent,1,0.87,4,0,electric,778524.0,578604.02
+car,Toyota,Innova Crysta,2017,153089,good,4,0.96,12,1,petrol,2087125.0,275546.97
+commercial,Tata,Ace Gold,2025,44552,fair,1,0.48,1,0,diesel,618408.0,471245.55
+car,Tata,Nexon,2019,62315,good,1,0.97,10,0,diesel,1183842.0,445440.98
+two_wheeler,TVS,Apache RTR,2015,104268,fair,3,0.78,12,0,diesel,128440.0,16800.0
+car,Hyundai,i20,2014,190790,fair,1,0.84,14,0,diesel,876251.0,110400.0
+car,Honda,City,2015,196782,fair,1,0.87,13,0,diesel,1431736.0,170400.0
+two_wheeler,Royal Enfield,Classic 350,2018,64550,poor,2,0.75,8,0,petrol,205263.0,27105.92
+two_wheeler,Honda,Activa,2020,66375,excellent,1,0.94,8,0,petrol,85193.0,25356.5
+two_wheeler,Yamaha,FZ-S,2014,92499,good,3,0.46,8,0,diesel,131087.0,16200.0
+commercial,Mahindra,Bolero Pik-Up,2015,413098,excellent,3,0.78,12,0,petrol,939536.0,117600.0
+two_wheeler,Yamaha,FZ-S,2024,18793,good,1,0.59,2,0,petrol,127349.0,84906.63
+car,Toyota,Innova Crysta,2019,85955,excellent,2,0.79,8,0,cng,2216689.0,725877.9
+car,Honda,City,2022,74351,fair,2,0.63,4,0,diesel,1570517.0,628743.09
+car,Hyundai,i20,2025,12354,excellent,2,0.73,1,0,petrol,950538.0,881343.05
+commercial,Tata,Ace Gold,2023,63584,fair,1,0.91,4,0,diesel,635157.0,295551.21
+two_wheeler,Royal Enfield,Classic 350,2025,11048,fair,1,0.63,1,0,diesel,222034.0,163144.62
+two_wheeler,TVS,Apache RTR,2014,108074,good,2,1.0,17,0,petrol,132383.0,16800.0
+car,Toyota,Innova Crysta,2025,17694,good,1,1.0,1,1,diesel,2357563.0,1731683.41
+commercial,Mahindra,Bolero Pik-Up,2024,87433,fair,1,0.89,2,1,diesel,952025.0,414025.9
+car,Tata,Nexon,2024,32527,good,1,0.7,2,0,petrol,1138632.0,796561.8
+commercial,Ashok Leyland,Dost,2025,36833,poor,1,0.66,1,0,electric,854905.0,454697.07
+car,Toyota,Innova Crysta,2017,128016,fair,1,0.65,8,0,diesel,2098555.0,384256.97
+other,Generic EV,Utility Cart,2019,75458,good,2,0.94,9,0,diesel,455547.0,134624.06
+two_wheeler,Honda,Activa,2025,10387,fair,3,0.88,1,0,petrol,86965.0,57754.5
+car,Maruti Suzuki,Swift,2024,28294,excellent,3,0.66,2,0,petrol,807168.0,601790.99
+two_wheeler,Yamaha,FZ-S,2017,91665,poor,1,0.51,6,0,petrol,137900.0,16200.0
+car,Honda,City,2019,100335,fair,3,0.55,5,0,petrol,1339557.0,286493.5
+commercial,Mahindra,Bolero Pik-Up,2019,236755,good,1,0.61,6,0,petrol,927232.0,184121.12
+two_wheeler,TVS,Apache RTR,2024,21563,good,1,0.33,1,0,petrol,137901.0,79817.72
+car,Hyundai,i20,2016,147761,good,3,0.64,9,0,diesel,899312.0,134487.92
+car,Hyundai,i20,2020,73856,good,1,0.51,4,0,petrol,835305.0,332940.75
+car,Toyota,Innova Crysta,2017,133411,good,1,0.73,9,0,petrol,2110674.0,399674.83
+two_wheeler,TVS,Apache RTR,2022,32224,good,2,0.3,2,0,petrol,128672.0,51516.44
+two_wheeler,Honda,Activa,2024,19695,fair,1,0.67,2,0,diesel,82584.0,54501.4
+two_wheeler,TVS,Apache RTR,2022,35485,fair,2,0.85,5,0,petrol,140697.0,50505.63
+commercial,Ashok Leyland,Dost,2024,51626,fair,1,1.0,3,0,petrol,871265.0,491780.18
+two_wheeler,Yamaha,FZ-S,2015,64833,fair,1,0.8,12,1,electric,130881.0,16200.0
+car,Maruti Suzuki,Swift,2019,111052,fair,1,0.41,4,0,,798263.0,202780.84
+two_wheeler,Honda,Activa,2020,51210,fair,2,0.96,8,0,diesel,89540.0,21575.02
+car,Toyota,Innova Crysta,2018,87303,good,3,0.72,8,0,petrol,2189417.0,536255.79
+car,Maruti Suzuki,Swift,2016,147021,fair,1,0.36,5,1,petrol,752245.0,93600.0
+car,Honda,City,2023,31142,fair,3,0.33,1,0,petrol,1473508.0,659406.18
+two_wheeler,Bajaj,Pulsar 150,2016,59023,fair,3,0.82,11,0,petrol,115539.0,15364.73
+two_wheeler,TVS,Apache RTR,2019,87345,excellent,1,0.7,7,1,diesel,146572.0,21772.52
+car,Hyundai,i20,2025,11942,good,1,0.92,1,0,electric,962775.0,886529.24
+car,Maruti Suzuki,Swift,2015,122264,good,3,0.83,13,0,petrol,796573.0,137035.94
+two_wheeler,TVS,Apache RTR,2024,20416,good,2,0.81,2,0,cng,136603.0,85548.07
+other,Generic EV,Utility Cart,2017,115943,good,1,0.68,9,0,petrol,468531.0,78427.72
+car,Toyota,Innova Crysta,2021,91445,good,1,0.87,6,1,diesel,2181040.0,741284.24
+commercial,Ashok Leyland,Dost,2014,458381,excellent,1,0.68,11,0,petrol,812413.0,100800.0
+car,Hyundai,i20,2023,49236,fair,1,0.83,3,1,diesel,867154.0,356466.64
+two_wheeler,TVS,Apache RTR,2014,132204,good,4,0.59,10,0,cng,137024.0,16800.0
+two_wheeler,Honda,Activa,2015,72632,excellent,1,0.52,8,1,petrol,85683.0,10560.0
+car,Maruti Suzuki,Swift,2015,159671,good,1,0.7,11,0,diesel,851307.0,118230.31
+car,Hyundai,i20,2024,17701,good,3,1.0,3,0,petrol,885610.0,671070.32
+car,Maruti Suzuki,Swift,2019,72954,good,1,0.64,6,0,petrol,705221.0,225719.49
+two_wheeler,Honda,Activa,2014,84579,fair,1,1.0,17,0,petrol,86954.0,10560.0
+car,Hyundai,i20,2022,60131,poor,1,,4,0,petrol,868708.0,307859.14
+car,Toyota,Innova Crysta,2024,32480,poor,1,0.88,2,0,diesel,2099104.0,1061001.1
+car,Honda,City,2020,74771,fair,1,0.93,8,0,petrol,1418449.0,438580.86
+two_wheeler,Royal Enfield,Classic 350,2019,53305,good,1,0.69,7,0,cng,223570.0,59120.77
+car,Maruti Suzuki,Swift,2017,123919,excellent,2,0.83,10,0,petrol,757729.0,167394.84
+two_wheeler,TVS,Apache RTR,2019,66783,fair,1,0.71,7,0,petrol,151622.0,26746.87
+two_wheeler,Royal Enfield,Classic 350,2015,89425,fair,1,1.0,15,0,diesel,198707.0,25800.0
+commercial,Tata,Ace Gold,2021,135209,good,2,0.96,7,0,petrol,616180.0,253605.68
+two_wheeler,TVS,Apache RTR,2025,13220,good,3,0.67,1,0,petrol,139654.0,102524.35
+commercial,Mahindra,Bolero Pik-Up,2022,120186,fair,4,0.81,5,0,petrol,1014002.0,309755.61
+car,Tata,Nexon,2019,113954,good,2,0.83,8,0,diesel,1116719.0,329743.44
+commercial,Tata,Ace Gold,2019,197174,good,1,0.66,6,0,cng,666359.0,148405.15
+car,Toyota,Innova Crysta,2019,90448,fair,1,0.86,8,0,electric,2450898.0,691003.71
+car,Tata,Nexon,2018,99610,excellent,3,0.86,10,0,petrol,1111686.0,349147.73
+commercial,Mahindra,Bolero Pik-Up,2014,526542,fair,1,0.47,8,0,petrol,909929.0,117600.0
+two_wheeler,Bajaj,Pulsar 150,2020,40940,good,1,0.8,7,0,petrol,118939.0,41480.08
+two_wheeler,Bajaj,Pulsar 150,2022,34060,poor,1,,3,0,diesel,127262.0,38604.57
+two_wheeler,Honda,Activa,2023,35347,good,1,0.73,3,1,diesel,79434.0,33654.85
+two_wheeler,Royal Enfield,Classic 350,2018,84616,fair,2,1.0,11,0,petrol,228920.0,26931.34
+two_wheeler,Yamaha,FZ-S,2019,48547,good,1,0.77,8,0,electric,125069.0,36781.67
+two_wheeler,Yamaha,FZ-S,2017,83515,good,1,0.81,10,0,petrol,132448.0,18656.09
+car,Hyundai,i20,2015,110044,good,1,0.58,9,0,diesel,955860.0,193254.09
+car,Tata,Nexon,2022,49737,fair,1,0.98,5,0,diesel,1185585.0,528824.34
+car,Tata,Nexon,2019,100178,excellent,4,1.0,10,0,petrol,1106841.0,363086.28
+other,Force,Traveller,2023,37888,good,3,0.72,3,0,petrol,1636622.0,863865.02
+commercial,Ashok Leyland,Dost,2021,124900,poor,1,0.73,5,0,petrol,928178.0,220432.42
+car,Tata,Nexon,2024,35216,good,1,0.7,2,0,petrol,1134929.0,769753.28
+commercial,Mahindra,Bolero Pik-Up,2025,47201,poor,1,,1,0,petrol,904252.0,467004.64
+commercial,Mahindra,Bolero Pik-Up,2020,224531,poor,2,0.81,7,0,petrol,938119.0,147049.79
+commercial,Mahindra,Bolero Pik-Up,2022,91940,good,1,0.75,4,0,petrol,1044631.0,501054.22
+other,Force,Traveller,2020,75319,good,2,0.79,7,0,electric,1769587.0,449963.05
+two_wheeler,Bajaj,Pulsar 150,2016,41067,good,1,0.7,10,0,petrol,133146.0,27249.59
+two_wheeler,Bajaj,Pulsar 150,2023,23478,fair,2,0.83,3,0,petrol,122613.0,54293.71
+commercial,Tata,Ace Gold,2022,181772,good,1,0.7,4,0,cng,593049.0,243329.42
+two_wheeler,Yamaha,FZ-S,2017,83460,good,1,0.84,11,0,petrol,133968.0,17377.5
+two_wheeler,Royal Enfield,Classic 350,2024,14303,excellent,2,0.73,2,0,petrol,218178.0,135541.06
+two_wheeler,Honda,Activa,2019,69825,fair,1,0.21,2,1,diesel,89879.0,10719.84
+commercial,Ashok Leyland,Dost,2021,144086,excellent,2,0.65,5,0,petrol,865850.0,330543.73
+other,Force,Traveller,2025,13456,excellent,1,0.77,1,1,petrol,1659166.0,1343506.39
+car,Tata,Nexon,2022,45887,poor,2,0.42,2,0,petrol,1210649.0,366140.15
+car,Honda,City,2016,168593,good,1,0.69,10,0,petrol,1355444.0,184427.47
+car,Honda,City,2014,171551,poor,1,1.0,17,0,petrol,1455672.0,170400.0
+two_wheeler,Bajaj,Pulsar 150,2017,64110,poor,1,,10,0,diesel,123303.0,14640.0
+commercial,Ashok Leyland,Dost,2024,57931,excellent,2,0.95,3,0,petrol,798318.0,575490.97
+car,Maruti Suzuki,Swift,2022,53431,fair,3,0.57,3,0,petrol,886906.0,342731.95
+car,Toyota,Innova Crysta,2021,53725,excellent,1,0.91,6,1,cng,2255502.0,1124079.33
+car,Tata,Nexon,2019,125440,excellent,2,0.8,8,1,petrol,1150491.0,276151.85
+car,Maruti Suzuki,Swift,2022,58828,good,1,0.84,5,0,petrol,790701.0,377955.86
+two_wheeler,TVS,Apache RTR,2017,75752,excellent,2,0.93,12,0,diesel,140553.0,23546.09
+car,Hyundai,i20,2025,18436,good,3,0.74,1,0,petrol,956757.0,693800.64
+two_wheeler,Bajaj,Pulsar 150,2015,64588,good,1,1.0,15,0,petrol,122585.0,18076.37
+other,Generic EV,Utility Cart,2016,136089,excellent,3,0.51,7,0,petrol,437472.0,54000.0
+commercial,Mahindra,Bolero Pik-Up,2019,200220,excellent,1,0.83,8,0,petrol,924996.0,252037.04
+car,Tata,Nexon,2021,85157,excellent,2,0.53,4,1,,1115230.0,362084.72
+car,Tata,Nexon,2015,179660,fair,1,0.65,10,1,cng,1139962.0,134400.0
+car,Maruti Suzuki,Swift,2015,171002,fair,2,0.48,7,0,diesel,798572.0,93600.0
+two_wheeler,Bajaj,Pulsar 150,2021,35569,good,1,0.79,6,0,diesel,121234.0,49315.66
+car,Tata,Nexon,2020,76337,fair,1,0.83,7,0,petrol,1223484.0,387024.61
+two_wheeler,TVS,Apache RTR,2014,94123,fair,3,1.0,17,0,petrol,131977.0,16800.0
+car,Hyundai,i20,2025,11620,good,2,0.71,1,1,petrol,989016.0,637330.36
+two_wheeler,Honda,Activa,2016,53601,excellent,1,0.72,10,0,diesel,92148.0,17194.23
+two_wheeler,Royal Enfield,Classic 350,2023,24145,good,1,0.71,3,0,petrol,216937.0,133336.82
+commercial,Tata,Ace Gold,2020,165514,good,2,0.54,5,1,petrol,617207.0,140312.9
+two_wheeler,Royal Enfield,Classic 350,2023,26275,good,1,0.84,4,0,petrol,223282.0,129934.26
+two_wheeler,Royal Enfield,Classic 350,2015,70688,good,1,0.95,15,0,diesel,226827.0,31752.14
+two_wheeler,Royal Enfield,Classic 350,2025,7811,poor,1,1.0,1,0,cng,227696.0,130030.85
+two_wheeler,TVS,Apache RTR,2025,8885,fair,1,0.64,1,0,electric,154823.0,101680.67
+car,Hyundai,i20,2023,50718,good,1,0.93,4,1,electric,972432.0,461703.68
+car,Honda,City,2022,36100,excellent,3,0.84,5,0,electric,1399111.0,797885.24
+two_wheeler,Yamaha,FZ-S,2020,57953,good,1,0.96,8,0,petrol,134348.0,37646.24
+two_wheeler,Bajaj,Pulsar 150,2014,112677,fair,1,0.21,4,0,petrol,125538.0,14640.0
+car,Maruti Suzuki,Swift,2025,16546,good,2,0.8,1,0,diesel,760570.0,605283.86
+two_wheeler,TVS,Apache RTR,2017,81936,good,2,0.66,8,0,petrol,144521.0,19136.01
+car,Toyota,Innova Crysta,2017,111041,excellent,1,1.0,13,0,petrol,2363849.0,698499.99
+car,Hyundai,i20,2016,105551,good,2,1.0,14,0,petrol,946511.0,181106.27
+car,Toyota,Innova Crysta,2020,57337,fair,1,0.48,4,1,,2222374.0,608103.12
+car,Maruti Suzuki,Swift,2020,71426,fair,1,0.63,5,1,petrol,742560.0,222220.26
+two_wheeler,Honda,Activa,2021,38230,excellent,1,0.79,6,0,petrol,85923.0,35157.64
+car,Maruti Suzuki,Swift,2023,37130,fair,1,0.85,4,0,diesel,750024.0,412090.47
+car,Honda,City,2023,49876,fair,2,0.66,3,0,petrol,1461828.0,658540.54
+car,Tata,Nexon,2021,96470,fair,2,1.0,7,1,diesel,1156659.0,337144.2
+car,Maruti Suzuki,Swift,2021,71666,good,2,0.35,2,0,petrol,796579.0,275479.58
+two_wheeler,Bajaj,Pulsar 150,2023,24307,excellent,1,0.73,3,0,petrol,103106.0,57469.17
+car,Honda,City,2021,54113,poor,1,0.89,6,0,petrol,1401978.0,403378.76
+two_wheeler,Honda,Activa,2023,29418,fair,1,0.73,3,0,petrol,92519.0,46316.18
+car,Tata,Nexon,2016,99878,excellent,1,0.8,11,0,petrol,1149052.0,278038.05
+car,Hyundai,i20,2025,12525,fair,4,1.0,1,0,petrol,949373.0,620791.3
+two_wheeler,Honda,Activa,2016,51852,fair,2,0.85,12,0,diesel,94669.0,14724.5
+two_wheeler,Bajaj,Pulsar 150,2017,56790,good,1,0.85,11,1,petrol,123165.0,20491.03
+car,Maruti Suzuki,Swift,2015,129828,good,1,0.9,14,0,cng,729093.0,149445.05
+commercial,Ashok Leyland,Dost,2023,96711,fair,1,0.68,3,0,petrol,799768.0,395397.31
+commercial,Mahindra,Bolero Pik-Up,2016,298809,fair,2,,14,1,petrol,1055087.0,117600.0
+commercial,Tata,Ace Gold,2024,53372,good,3,0.75,2,0,petrol,603658.0,364047.42
+car,Hyundai,i20,2017,96673,excellent,1,0.57,7,0,electric,908395.0,241549.41
+two_wheeler,Royal Enfield,Classic 350,2023,29519,excellent,2,0.77,3,0,diesel,218328.0,129660.09
+two_wheeler,Bajaj,Pulsar 150,2025,9315,good,2,0.72,1,0,diesel,104928.0,78409.21
+commercial,Ashok Leyland,Dost,2016,303042,poor,2,0.67,9,1,diesel,841690.0,100800.0
+commercial,Ashok Leyland,Dost,2015,360149,good,1,0.61,9,0,diesel,813304.0,100800.0
+car,Hyundai,i20,2023,40796,good,1,0.62,3,0,diesel,857643.0,529331.73
+car,Toyota,Innova Crysta,2019,126632,excellent,1,1.0,10,0,cng,2245705.0,677558.01
+two_wheeler,Bajaj,Pulsar 150,2021,28371,good,1,,6,0,petrol,117768.0,54451.68
+car,Maruti Suzuki,Swift,2016,102002,excellent,1,0.57,8,0,diesel,811762.0,194846.9
+car,Hyundai,i20,2015,165857,fair,1,0.69,11,0,petrol,871422.0,110400.0
+car,Tata,Nexon,2023,45354,fair,1,0.63,3,1,petrol,1049151.0,474884.26
+car,Toyota,Innova Crysta,2025,22143,excellent,2,0.83,1,0,petrol,2184661.0,1863320.51
+commercial,Ashok Leyland,Dost,2021,170268,fair,1,0.61,4,1,cng,842705.0,194685.37
+car,Hyundai,i20,2014,101186,good,1,0.67,11,0,petrol,939184.0,155042.42
+two_wheeler,TVS,Apache RTR,2021,37661,fair,1,0.78,5,0,petrol,153846.0,47730.51
+car,Honda,City,2015,116740,fair,1,0.71,11,0,petrol,1448655.0,224289.01
+other,Generic EV,Utility Cart,2022,30031,fair,4,0.96,5,0,electric,459017.0,169506.55
+two_wheeler,TVS,Apache RTR,2022,26834,fair,1,0.71,4,0,diesel,144308.0,63877.96
+car,Hyundai,i20,2018,116290,fair,3,0.64,7,0,petrol,869892.0,158744.1
+car,Tata,Nexon,2014,135813,excellent,1,1.0,17,1,petrol,1196860.0,173286.31
+car,Hyundai,i20,2017,118149,good,1,0.67,8,0,petrol,853511.0,201071.05
+commercial,Ashok Leyland,Dost,2018,315441,fair,1,0.42,5,1,petrol,905754.0,100800.0
+two_wheeler,Bajaj,Pulsar 150,2021,45333,good,1,0.58,4,0,diesel,110814.0,38616.55
+two_wheeler,Royal Enfield,Classic 350,2017,47092,good,1,0.97,12,0,petrol,218379.0,48955.8
+commercial,Ashok Leyland,Dost,2022,130744,good,1,0.72,4,1,diesel,840427.0,344768.61
+two_wheeler,Royal Enfield,Classic 350,2014,102089,good,1,0.85,14,0,petrol,228607.0,25800.0
+two_wheeler,Royal Enfield,Classic 350,2018,72432,fair,1,0.47,5,0,diesel,214339.0,29168.02
+car,Hyundai,i20,2019,67715,excellent,1,0.64,6,0,petrol,910978.0,356529.99
+two_wheeler,Bajaj,Pulsar 150,2018,67360,good,1,0.85,10,0,petrol,110210.0,22805.79
+car,Hyundai,i20,2015,174138,excellent,1,0.81,12,1,petrol,951598.0,118921.18
+car,Honda,City,2024,32126,fair,1,0.71,2,0,,1435844.0,836989.52
+car,Tata,Nexon,2022,66301,good,2,0.67,4,0,diesel,1113119.0,529872.05
+car,Hyundai,i20,2014,124574,good,1,0.83,14,0,electric,938016.0,157593.85
+commercial,Ashok Leyland,Dost,2016,265817,excellent,1,0.62,9,0,diesel,831353.0,131631.61
+commercial,Ashok Leyland,Dost,2014,303109,good,2,0.91,15,0,petrol,948286.0,100800.0
+car,Tata,Nexon,2017,148378,good,4,0.95,12,1,petrol,1090615.0,160986.28
+two_wheeler,Bajaj,Pulsar 150,2015,91480,excellent,1,0.98,15,0,petrol,119582.0,14828.15
+two_wheeler,Bajaj,Pulsar 150,2022,15075,good,4,0.73,4,0,petrol,120250.0,50162.53
+commercial,Tata,Ace Gold,2014,528541,fair,1,0.83,14,0,diesel,630403.0,74400.0
+car,Toyota,Innova Crysta,2014,158138,good,1,0.65,11,0,diesel,2404816.0,296269.57
+car,Tata,Nexon,2023,42182,good,3,0.62,3,0,cng,1084033.0,560261.52
+car,Maruti Suzuki,Swift,2023,57366,poor,1,0.62,3,0,diesel,763195.0,249894.97
+two_wheeler,Bajaj,Pulsar 150,2015,71882,fair,1,1.0,15,0,petrol,124173.0,14640.0
+two_wheeler,TVS,Apache RTR,2017,36850,good,2,1.0,13,0,petrol,140571.0,34400.23
+car,Honda,City,2015,167114,excellent,3,0.86,13,1,petrol,1356653.0,170400.0
+car,Honda,City,2020,80520,fair,2,0.72,6,0,cng,1279428.0,417175.02
+commercial,Ashok Leyland,Dost,2022,139769,poor,1,0.61,3,0,petrol,881925.0,253763.06
+two_wheeler,Honda,Activa,2018,76394,good,1,0.88,10,0,diesel,90071.0,15692.41
+car,Toyota,Innova Crysta,2022,67055,fair,3,0.8,4,1,petrol,2006345.0,666133.12
+commercial,Mahindra,Bolero Pik-Up,2016,391287,good,2,0.84,12,0,petrol,943193.0,117600.0
+two_wheeler,TVS,Apache RTR,2022,41319,excellent,3,0.83,5,0,diesel,129856.0,50553.62
+car,Toyota,Innova Crysta,2025,18485,good,1,0.85,1,1,petrol,2324082.0,1695968.18
+commercial,Ashok Leyland,Dost,2018,323819,good,1,0.82,9,0,petrol,766236.0,111000.61
+two_wheeler,Bajaj,Pulsar 150,2024,13400,good,3,0.69,2,0,petrol,133521.0,78774.28
+commercial,Mahindra,Bolero Pik-Up,2021,213023,good,1,0.91,6,0,cng,976971.0,337547.01
+two_wheeler,TVS,Apache RTR,2015,87170,excellent,2,0.71,11,1,cng,142869.0,16800.0
+commercial,Mahindra,Bolero Pik-Up,2017,294708,excellent,1,0.84,11,0,cng,1013283.0,156556.84
+two_wheeler,Bajaj,Pulsar 150,2025,10606,fair,2,0.43,1,0,petrol,113471.0,67585.37
+commercial,Ashok Leyland,Dost,2023,87899,good,1,0.7,3,0,,863029.0,490674.36
+car,Tata,Nexon,2019,68086,good,1,0.84,8,0,diesel,1123034.0,387680.89
+commercial,Mahindra,Bolero Pik-Up,2024,79539,poor,1,0.74,2,0,petrol,896716.0,418179.18
+car,Honda,City,2021,84782,good,3,0.64,4,0,diesel,1452805.0,537494.6
+car,Hyundai,i20,2023,41943,good,1,0.82,3,0,petrol,911817.0,613855.94
+commercial,Ashok Leyland,Dost,2018,174473,poor,1,0.4,4,0,petrol,871563.0,112345.37
+other,Generic EV,Utility Cart,2021,57028,excellent,2,0.92,6,0,electric,447800.0,203489.91
+car,Toyota,Innova Crysta,2019,140363,excellent,1,0.76,7,0,cng,2322234.0,686813.67
+car,Hyundai,i20,2016,110169,excellent,1,0.8,11,0,petrol,941029.0,205490.0
+two_wheeler,Bajaj,Pulsar 150,2017,63246,fair,2,0.76,10,0,petrol,127672.0,19154.52
+car,Hyundai,i20,2024,30616,good,1,0.91,3,1,petrol,937429.0,545330.74
+two_wheeler,Yamaha,FZ-S,2023,28141,fair,1,0.94,4,0,petrol,131452.0,67984.95
+car,Tata,Nexon,2019,90358,poor,1,1.0,10,0,electric,1111100.0,243569.68
+two_wheeler,Yamaha,FZ-S,2016,62183,excellent,1,0.84,12,0,cng,149779.0,26848.64
+two_wheeler,Bajaj,Pulsar 150,2021,55032,good,2,0.45,3,0,petrol,133591.0,35000.18
+two_wheeler,Yamaha,FZ-S,2024,14703,good,4,0.77,2,0,petrol,139964.0,73809.26
+car,Honda,City,2014,130637,excellent,1,1.0,17,1,petrol,1403242.0,177369.2
+car,Toyota,Innova Crysta,2018,120397,excellent,1,0.72,8,0,petrol,2382234.0,623496.45
+two_wheeler,Honda,Activa,2020,47751,good,2,0.7,6,0,petrol,91555.0,28403.03
+commercial,Ashok Leyland,Dost,2020,247707,good,1,0.42,4,0,,878421.0,217308.58
+car,Tata,Nexon,2016,196454,good,1,0.72,10,0,petrol,1090708.0,134400.0
+two_wheeler,TVS,Apache RTR,2016,97904,fair,1,0.93,13,0,petrol,135600.0,16800.0
+other,Generic EV,Utility Cart,2018,140802,fair,1,0.91,10,1,petrol,458358.0,63835.05
+two_wheeler,Honda,Activa,2016,42962,fair,2,0.77,11,0,diesel,92822.0,15113.17
+commercial,Tata,Ace Gold,2021,181077,good,1,0.74,5,0,petrol,672702.0,232170.67
+car,Honda,City,2022,43735,good,3,0.54,3,1,diesel,1399498.0,494396.39
+car,Hyundai,i20,2021,70003,good,1,0.7,5,0,petrol,854436.0,348466.78
+other,Generic EV,Utility Cart,2014,96460,fair,1,0.76,13,0,,441861.0,54000.0
+commercial,Mahindra,Bolero Pik-Up,2017,203877,good,1,0.79,10,0,diesel,970135.0,154674.33
+other,Generic EV,Utility Cart,2020,48604,good,1,0.6,5,0,,433143.0,169508.54
+two_wheeler,Royal Enfield,Classic 350,2014,76348,excellent,1,0.73,12,0,petrol,221813.0,26420.36
+other,Generic EV,Utility Cart,2015,133435,good,1,0.78,12,0,petrol,446698.0,56076.21
+car,Maruti Suzuki,Swift,2025,15649,good,2,0.83,1,0,petrol,745022.0,526807.82
+car,Toyota,Innova Crysta,2019,86320,excellent,1,0.77,8,0,petrol,2280997.0,840460.71
+two_wheeler,Yamaha,FZ-S,2020,43708,good,1,0.63,5,0,cng,125612.0,42313.52
+two_wheeler,Yamaha,FZ-S,2024,18330,good,3,0.84,2,0,cng,121946.0,72258.67
+commercial,Tata,Ace Gold,2018,357281,excellent,1,0.81,9,0,petrol,562765.0,80406.28
+car,Tata,Nexon,2017,116913,fair,1,0.53,7,1,petrol,1216262.0,198972.82
+commercial,Ashok Leyland,Dost,2014,306881,excellent,2,0.68,11,0,diesel,813016.0,100800.0
+other,Generic EV,Utility Cart,2023,35495,excellent,2,1.0,4,1,petrol,465946.0,236307.26
+commercial,Tata,Ace Gold,2018,238168,excellent,1,0.64,7,0,petrol,592631.0,133332.83
+two_wheeler,TVS,Apache RTR,2025,11735,excellent,2,1.0,1,1,petrol,147617.0,102787.97
+car,Maruti Suzuki,Swift,2017,132355,fair,1,0.51,6,0,diesel,749164.0,136474.92
+car,Toyota,Innova Crysta,2019,77656,poor,2,0.81,8,0,,2175190.0,440130.93
+commercial,Ashok Leyland,Dost,2022,135355,good,3,0.46,3,1,petrol,830920.0,266591.83
+car,Maruti Suzuki,Swift,2019,70660,good,1,0.89,9,0,petrol,777306.0,300302.21
+car,Maruti Suzuki,Swift,2024,21376,good,1,0.48,1,0,electric,717339.0,483249.0
+car,Maruti Suzuki,Swift,2015,193378,good,1,0.41,6,0,electric,813918.0,93600.0
+car,Maruti Suzuki,Swift,2019,76751,good,2,0.94,9,1,electric,756042.0,260048.99
+car,Hyundai,i20,2025,16223,fair,1,0.69,1,0,petrol,925667.0,653109.05
+car,Tata,Nexon,2018,81124,good,1,0.62,7,0,diesel,1047569.0,306042.45
+commercial,Mahindra,Bolero Pik-Up,2022,168458,good,1,0.84,5,1,petrol,948850.0,324668.62
+two_wheeler,Royal Enfield,Classic 350,2014,73702,poor,2,1.0,17,0,petrol,216522.0,25800.0
+two_wheeler,TVS,Apache RTR,2016,86167,good,1,0.74,10,0,diesel,125759.0,16800.0
+two_wheeler,Bajaj,Pulsar 150,2023,17166,good,2,0.6,3,0,petrol,120707.0,64535.58
+two_wheeler,Bajaj,Pulsar 150,2020,41525,good,1,0.66,6,1,petrol,119781.0,31651.74
+other,Generic EV,Utility Cart,2025,13038,good,1,0.84,1,0,diesel,436303.0,384265.25
+other,Force,Traveller,2016,98870,fair,1,0.36,5,0,cng,1703227.0,239467.74
+two_wheeler,Bajaj,Pulsar 150,2017,81901,good,1,0.76,10,0,petrol,126576.0,18264.23
+car,Hyundai,i20,2022,64465,good,2,0.67,4,0,diesel,945378.0,477609.2
+car,Toyota,Innova Crysta,2024,25894,good,3,0.77,2,0,petrol,2259153.0,1460640.29
+two_wheeler,Bajaj,Pulsar 150,2024,14698,fair,3,1.0,3,0,diesel,124751.0,64616.25
+two_wheeler,Honda,Activa,2023,26799,good,1,0.77,3,0,diesel,82295.0,50262.08
+car,Hyundai,i20,2023,43248,poor,1,0.64,3,0,petrol,935680.0,410003.32
+car,Honda,City,2017,129802,good,1,0.43,5,0,diesel,1375632.0,268000.58
+car,Toyota,Innova Crysta,2015,142424,fair,1,0.9,14,0,petrol,2168392.0,295753.54
+car,Toyota,Innova Crysta,2023,45208,fair,1,0.68,3,0,electric,2504747.0,1138847.84
+car,Toyota,Innova Crysta,2018,122767,good,1,0.88,10,0,petrol,2093731.0,529801.55
+car,Toyota,Innova Crysta,2017,115654,fair,1,0.8,10,0,diesel,2183041.0,391740.92
+car,Maruti Suzuki,Swift,2016,170221,fair,1,0.8,11,0,diesel,777191.0,109638.86
+two_wheeler,TVS,Apache RTR,2024,25377,fair,2,0.68,2,0,diesel,134625.0,64151.73
+car,Maruti Suzuki,Swift,2022,41404,fair,1,0.7,4,0,cng,772392.0,388604.82
+car,Hyundai,i20,2019,146344,fair,1,0.9,9,0,petrol,976704.0,195879.55
+car,Honda,City,2017,105290,good,2,0.88,11,0,diesel,1479361.0,380109.9
+car,Maruti Suzuki,Swift,2024,28396,excellent,1,0.81,2,0,petrol,761443.0,676850.94
+car,Maruti Suzuki,Swift,2018,91920,good,1,0.49,5,0,diesel,734322.0,217272.22
+car,Honda,City,2020,84616,good,1,1.0,8,0,petrol,1392829.0,507675.74
+two_wheeler,Royal Enfield,Classic 350,2016,63991,fair,2,0.48,7,0,electric,223097.0,27228.63
+two_wheeler,Yamaha,FZ-S,2024,17292,good,3,0.82,2,0,diesel,138803.0,88328.3
+commercial,Tata,Ace Gold,2015,380018,fair,1,0.28,4,0,petrol,631055.0,74400.0
+commercial,Tata,Ace Gold,2024,68965,fair,1,,1,0,cng,637384.0,321696.18
+two_wheeler,Bajaj,Pulsar 150,2024,19379,fair,1,0.53,1,0,petrol,122829.0,64958.73
+car,Tata,Nexon,2021,72132,good,1,0.83,6,0,petrol,1154466.0,505939.65
+car,Maruti Suzuki,Swift,2015,271974,fair,1,0.96,15,0,diesel,798293.0,93600.0
+car,Toyota,Innova Crysta,2022,53359,fair,1,0.67,4,0,petrol,2228367.0,1020567.74
+car,Toyota,Innova Crysta,2025,12925,poor,1,0.7,1,0,petrol,2407892.0,1246484.58
+car,Maruti Suzuki,Swift,2016,134148,good,1,0.93,13,0,diesel,778511.0,137014.19
+commercial,Tata,Ace Gold,2019,234308,good,1,0.58,6,0,petrol,605617.0,144163.26
+car,Toyota,Innova Crysta,2017,105640,excellent,1,0.75,9,0,petrol,2137382.0,623318.89
+car,Hyundai,i20,2020,68153,fair,2,0.66,6,0,cng,994372.0,321259.51
+car,Hyundai,i20,2019,110527,good,3,0.29,3,0,petrol,928404.0,229192.08
+two_wheeler,Yamaha,FZ-S,2019,70420,fair,1,0.95,9,0,petrol,134784.0,25246.74
+car,Hyundai,i20,2021,78136,good,3,0.45,3,1,petrol,907670.0,228794.59
+two_wheeler,Royal Enfield,Classic 350,2016,100573,excellent,1,1.0,14,0,cng,234200.0,25800.0
+car,Hyundai,i20,2015,184050,good,2,0.87,13,0,petrol,948513.0,110400.0
+car,Honda,City,2022,54299,excellent,1,0.96,5,0,,1404161.0,833577.33
+commercial,Ashok Leyland,Dost,2022,103576,good,1,0.92,5,0,petrol,865104.0,429601.96
+car,Toyota,Innova Crysta,2016,136326,excellent,1,0.68,10,0,petrol,2208838.0,402516.42
+two_wheeler,Royal Enfield,Classic 350,2018,63565,good,1,0.82,9,0,electric,207055.0,46091.43
+commercial,Ashok Leyland,Dost,2024,87661,fair,1,0.68,2,1,petrol,900996.0,349584.48
+car,Tata,Nexon,2025,18204,good,3,0.72,1,1,diesel,1095407.0,617394.27
