@@ -15,7 +15,7 @@ export function MatchingProvider({ children }) {
     coordinates: [77.6245, 12.9352],
     locationLabel: '',
     maxDistanceKm: 25,
-    maxBudget: '',
+    maxBudget: undefined,
     weights: { ...DEFAULT_MATCH_WEIGHTS },
     useAiRerank: false,
     issueDescription: '',
