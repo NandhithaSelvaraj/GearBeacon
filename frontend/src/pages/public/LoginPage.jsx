@@ -26,7 +26,7 @@ export function LoginPage() {
     ? searchParams.get('role')
     : ROLES.CUSTOMER;
 
-  const { login, loginWithTokens, enterDemoMode } = useAuth();
+  const { login, loginWithTokens } = useAuth();
   const toast = useToast();
   const navigate = useNavigate();
 
@@ -39,7 +39,6 @@ export function LoginPage() {
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
-  const allowDemoPreview = import.meta.env.VITE_ALLOW_DEMO_PREVIEW !== 'false';
 
   const handlePasswordLogin = async (e) => {
     e.preventDefault();
@@ -277,17 +276,6 @@ export function LoginPage() {
                 Verify &amp; Sign In
               </button>
             </form>
-          )}
-
-          {allowDemoPreview && (
-            <div className="mt-6" style={{ borderTop: '1px solid var(--color-border)', paddingTop: '1rem' }}>
-              <div className="text-xs text-muted mb-2 flex items-center gap-1">
-                <Eye size={14} /> Inspect UI with isolated sample data (no live backend required):
-              </div>
-              <button type="button" className="btn btn-gold btn-sm btn-block" onClick={handleDemo}>
-                <Sparkles size={15} /> Open Demo Preview ({ROLE_TABS.find((r) => r.value === role)?.label})
-              </button>
-            </div>
           )}
         </div>
       </div>
