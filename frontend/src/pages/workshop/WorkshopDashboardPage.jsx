@@ -94,10 +94,10 @@ export function WorkshopDashboardPage() {
       )}
 
       <div className="grid grid-4 mb-6">
-        <StatCard label="Active Bookings" value={dashboard?.activeBookings ?? 0} meta={`${dashboard?.todayBookings ?? 0} scheduled today`} icon={CalendarCheck} accent="purple" />
+        <StatCard label="Active Bookings" value={dashboard?.bookings?.active ?? dashboard?.activeBookings ?? 0} meta={`${dashboard?.bookings?.today ?? dashboard?.todayBookings ?? 0} scheduled today`} icon={CalendarCheck} accent="purple" />
         <StatCard label="Capacity Utilization" value={`${dashboard?.capacityUtilizationPercent ?? 0}%`} meta="Today's bay load" icon={Gauge} accent="gold" iconVariant="gold" />
-        <StatCard label="Mechanics Available" value={`${dashboard?.availableMechanics ?? 0} / ${dashboard?.totalMechanics ?? 0}`} meta="Workshop crew" icon={Users} accent="info" iconVariant="info" />
-        <StatCard label="Revenue This Month" value={formatCurrency(dashboard?.revenueThisMonth ?? 0)} meta={`${dashboard?.completedBookings ?? 0} completed jobs`} icon={IndianRupee} accent="success" iconVariant="success" />
+        <StatCard label="Mechanics Available" value={`${dashboard?.mechanics?.available ?? dashboard?.availableMechanics ?? 0} / ${dashboard?.mechanics?.total ?? dashboard?.totalMechanics ?? 0}`} meta="Workshop crew" icon={Users} accent="info" iconVariant="info" />
+        <StatCard label="Revenue This Month" value={formatCurrency(dashboard?.revenue?.totalRevenue ?? dashboard?.revenueThisMonth ?? 0)} meta={`${dashboard?.bookings?.completed ?? dashboard?.completedBookings ?? 0} completed jobs`} icon={IndianRupee} accent="success" iconVariant="success" />
       </div>
 
       <div className="grid grid-2">

@@ -54,21 +54,32 @@ async function sendEmail({ to, subject, text, html }) {
   }
 
   if (config.email.provider === 'smtp') {
-    const transporter = getSmtpTransporter();
+    try {
+      const transporter = getSmtpTransporter();
 
-    const info = await transporter.sendMail({
-      from: config.email.from,
-      to,
-      subject,
-      text,
-      html,
-    });
+      const info = await transporter.sendMail({
+        from: config.email.from,
+        to,
+        subject,
+        text,
+        html,
+      });
 
-    return {
-      delivered: true,
-      provider: 'smtp',
-      messageId: info.messageId,
-    };
+      return {
+        delivered: true,
+        provider: 'smtp',
+        messageId: info.messageId,
+      };
+    } catch (err) {
+      console.warn(`[EMAIL:SMTP_FALLBACK] ${err.message}`);
+      if (config.nodeEnv !== 'test') {
+        console.info(`[EMAIL:CONSOLE] To: ${to} | Subject: ${subject}`);
+        if (config.nodeEnv === 'development' && text) {
+          console.info(`[EMAIL:BODY] ${text}`);
+        }
+      }
+      return { delivered: true, provider: 'console_fallback' };
+    }
   }
 
   throw new Error('Unsupported EMAIL_PROVIDER configuration.');

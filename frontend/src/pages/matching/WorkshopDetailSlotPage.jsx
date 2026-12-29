@@ -7,6 +7,7 @@ import { LoadingState, ErrorState } from '../../components/StateBlock';
 import { useMatching } from '../../context/MatchingContext';
 import { useToast } from '../../context/ToastContext';
 import { matchingService } from '../../services/matchingService';
+import { customerService } from '../../services/customerService';
 import { SERVICE_PREFERENCES } from '../../constants/enums';
 import { formatCurrency, formatDate } from '../../utils/formatters';
 import { getErrorMessage } from '../../utils/validation';
@@ -19,6 +20,8 @@ export function WorkshopDetailSlotPage() {
   const [workshop, setWorkshop] = useState(null);
   const [slots, setSlots] = useState([]);
   const [selectedSlotId, setSelectedSlotId] = useState('');
+  const [selectedVehicleId, setSelectedVehicleId] = useState(searchCriteria.vehicleId || '');
+  const [vehicles, setVehicles] = useState([]);
   const [slotCheck, setSlotCheck] = useState(null);
   const [servicePreference, setServicePreference] = useState(searchCriteria.servicePreference || 'walk_in');
   const [confirmedBooking, setConfirmedBooking] = useState(null);
@@ -30,12 +33,26 @@ export function WorkshopDetailSlotPage() {
     setLoading(true);
     setError('');
     try {
-      const [wRes, sRes] = await Promise.all([
+      const [wRes, sRes, vRes] = await Promise.all([
         matchingService.getWorkshopDetail(workshopId),
         matchingService.getWorkshopSlots(workshopId, { vehicleCategory: searchCriteria.vehicleCategory }),
+        customerService.getVehicles().catch(() => ({ data: [] })),
       ]);
-      setWorkshop(wRes.data);
-      setSlots(sRes.data?.slots || []);
+      const vList = Array.isArray(vRes.data) ? vRes.data : [];
+      setVehicles(vList);
+      if (!searchCriteria.vehicleId && vList.length > 0) {
+        setSelectedVehicleId((prev) => prev || vList[0]._id);
+      }
+      const wRaw = wRes.data || {};
+      const ws = wRaw.workshop && typeof wRaw.workshop === 'object' ? wRaw.workshop : wRaw;
+      setWorkshop({
+        ...ws,
+        services: wRaw.services || ws.services || [],
+        packages: wRaw.packages || ws.packages || [],
+      });
+      const today = new Date().toISOString().slice(0, 10);
+      const rawSlots = Array.isArray(sRes.data) ? sRes.data : (sRes.data?.slots || []);
+      setSlots(rawSlots.filter((s) => !s.date || s.date >= today));
     } catch (err) {
       setError(getErrorMessage(err));
     } finally {
@@ -52,7 +69,12 @@ export function WorkshopDetailSlotPage() {
     setSlotCheck(null);
     try {
       const res = await matchingService.checkSlotAvailability(slot._id);
-      setSlotCheck(res.data);
+      const d = res.data || {};
+      setSlotCheck({
+        ...d,
+        available: d.available ?? d.isAvailable ?? false,
+        remainingSlots: d.remainingSlots ?? d.slotRemaining ?? 0,
+      });
     } catch (err) {
       toast.error(getErrorMessage(err));
     }
@@ -67,9 +89,22 @@ export function WorkshopDetailSlotPage() {
     try {
       // Recheck availability right before booking confirmation to prevent overbooking
       const recheck = await matchingService.checkSlotAvailability(selectedSlotId);
-      if (!recheck.data?.available) {
+      const rd = recheck.data || {};
+      const isAvail = rd.available ?? rd.isAvailable ?? false;
+      if (!isAvail) {
         toast.error('This slot just filled up. Please choose another slot.');
-        setSlotCheck(recheck.data);
+        setSlotCheck({
+          ...rd,
+          available: false,
+          remainingSlots: rd.remainingSlots ?? rd.slotRemaining ?? 0,
+        });
+        setSubmitting(false);
+        return;
+      }
+
+      const effectiveVehicleId = selectedVehicleId || searchCriteria.vehicleId;
+      if (!effectiveVehicleId) {
+        toast.error('Please select a vehicle.');
         setSubmitting(false);
         return;
       }
@@ -78,9 +113,10 @@ export function WorkshopDetailSlotPage() {
       const res = await matchingService.createBooking({
         workshopId,
         slotId: selectedSlotId,
-        vehicleId: searchCriteria.vehicleId || undefined,
-        vehicleCategory: searchCriteria.vehicleCategory,
-        requestedServiceCategories: searchCriteria.requestedServiceCategories,
+        vehicleId: effectiveVehicleId,
+        serviceIds: searchCriteria.serviceIds?.length
+          ? searchCriteria.serviceIds
+          : (workshop.services?.[0]?._id ? [workshop.services[0]._id] : undefined),
         servicePreference,
         scheduledDate: slotObj?.date || searchCriteria.preferredDate,
         scheduledSlot: slotObj ? `${slotObj.startTime} - ${slotObj.endTime}` : undefined,
@@ -182,6 +218,23 @@ export function WorkshopDetailSlotPage() {
             </div>
           </div>
           <div className="card-body flex-col gap-4">
+            {!searchCriteria.vehicleId && (
+              <div className="form-group">
+                <label className="form-label">Select Vehicle</label>
+                <select
+                  className="form-select"
+                  value={selectedVehicleId}
+                  onChange={(e) => setSelectedVehicleId(e.target.value)}
+                >
+                  <option value="">-- Choose a vehicle --</option>
+                  {vehicles.map((v) => (
+                    <option key={v._id} value={v._id}>
+                      {v.make} {v.model} ({v.registrationNumber})
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
             <div className="form-group">
               <label className="form-label">Service Mode Preference</label>
               <select className="form-control" value={servicePreference} onChange={(e) => setServicePreference(e.target.value)}>

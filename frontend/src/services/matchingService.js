@@ -10,6 +10,23 @@ import {
 const demoOk = (data, meta = null) =>
   Promise.resolve({ data, meta, message: 'Sample preview data', isDemo: true });
 
+function normalizeMatchItem(item) {
+  if (!item || typeof item !== 'object') return item;
+  const ws = item.workshop && typeof item.workshop === 'object' ? item.workshop : {};
+  return {
+    ...ws,
+    ...item,
+    _id: item._id || ws._id,
+    workshopName: item.workshopName || item.businessName || ws.businessName,
+    businessName: item.businessName || ws.businessName,
+    address: item.address || ws.address,
+    ratingAverage: item.ratingAverage ?? ws.ratingAverage,
+    estimatedPrice: item.estimatedPrice ?? item.estimatedTotalPrice ?? 0,
+    matchScore: item.matchScore ?? item.totalScore,
+    remainingCapacity: item.remainingCapacity ?? item.capacity?.availableCapacity,
+  };
+}
+
 export const matchingService = {
   getCatalogServices: () =>
     isDemoModeActive() ? demoOk(DEMO_CATALOG_SERVICES) : requestEnvelope(api.get('/matching/services/catalog')),
@@ -45,7 +62,13 @@ export const matchingService = {
         alternatives: matches.slice(2),
       });
     }
-    return requestEnvelope(api.post('/matching/workshops/discover', payload));
+    return requestEnvelope(api.post('/matching/workshops/discover', payload)).then((res) => {
+      if (res?.data) {
+        if (Array.isArray(res.data.matches)) res.data.matches = res.data.matches.map(normalizeMatchItem);
+        if (Array.isArray(res.data.alternatives)) res.data.alternatives = res.data.alternatives.map(normalizeMatchItem);
+      }
+      return res;
+    });
   },
 
   compareWorkshops: (payload) => {
@@ -54,7 +77,12 @@ export const matchingService = {
       const selected = DEMO_WORKSHOPS.filter((w) => ids.includes(w._id));
       return demoOk({ workshops: selected });
     }
-    return requestEnvelope(api.post('/matching/workshops/compare', payload));
+    return requestEnvelope(api.post('/matching/workshops/compare', payload)).then((res) => {
+      if (res?.data && Array.isArray(res.data.workshops)) {
+        res.data.workshops = res.data.workshops.map(normalizeMatchItem);
+      }
+      return res;
+    });
   },
 
   getWorkshopDetail: (id) =>
