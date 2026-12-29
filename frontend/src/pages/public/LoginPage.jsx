@@ -124,6 +124,13 @@ export function LoginPage() {
             Select your portal role to sign in with password or email OTP. Customer, Workshop Admin,
             and Overall Admin sessions are strictly isolated.
           </p>
+          <div className="mt-5" style={{ borderRadius: 'var(--radius-lg)', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.15)', maxWidth: 420 }}>
+            <img
+              src="/images/service-bay.jpg"
+              alt="GearBeacon certified vehicle service bay"
+              style={{ width: '100%', height: 180, objectFit: 'cover', display: 'block' }}
+            />
+          </div>
         </div>
         <div className="text-xs" style={{ color: 'var(--color-purple-200)' }}>
           Need a new account? <Link to="/register" style={{ color: 'var(--color-gold-300)' }}>Register here</Link>

@@ -67,7 +67,7 @@ export function LandingPage() {
               <Link to="/register" className="btn btn-gold btn-lg">
                 Create Account <ArrowRight size={18} />
               </Link>
-              <Link to="/login" className="btn btn-outline btn-lg" style={{ color: '#fff', borderColor: 'rgba(255,255,255,0.3)' }}>
+              <Link to="/login" className="btn btn-outline btn-lg" style={{ color: '#000', borderColor: 'rgba(0,0,0,0.2)' }}>
                 Sign In to Portal
               </Link>
             </div>
@@ -91,6 +91,49 @@ export function LandingPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="landing-section" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <div className="section-heading">
+            <h2>Precision Workshop &amp; Diagnostics</h2>
+            <p>Verified service bays equipped for routine maintenance, EV diagnostics, and full inspections.</p>
+          </div>
+          <div className="grid grid-3">
+            {[
+              {
+                src: '/images/service-bay.jpg',
+                alt: 'Modern vehicle service bay with hydraulic lift',
+                title: 'Full-Service Bays',
+                desc: 'Hydraulic lifts and OEM-grade tooling for cars, SUVs, and commercial fleets.',
+              },
+              {
+                src: '/images/ev-diagnostics.jpg',
+                alt: 'Electric vehicle battery and thermal diagnostics',
+                title: 'EV & Hybrid Diagnostics',
+                desc: 'High-voltage battery health, thermal checks, and certified EV service.',
+              },
+              {
+                src: '/images/mechanic-inspection.jpg',
+                alt: 'Certified mechanic performing digital vehicle inspection',
+                title: 'Digital Inspections',
+                desc: 'Transparent multi-point inspections with real-time status updates.',
+              },
+            ].map((img) => (
+              <div key={img.title} className="card card-hover" style={{ overflow: 'hidden' }}>
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  style={{ width: '100%', height: 190, objectFit: 'cover', display: 'block' }}
+                />
+                <div className="card-body">
+                  <h3>{img.title}</h3>
+                  <p className="text-sm text-muted mt-1">{img.desc}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
