@@ -34,7 +34,35 @@ export function AdminDashboardPage() {
   if (loading) return <LoadingState message="Loading platform metrics..." />;
   if (error) return <ErrorState message={error} onRetry={load} />;
 
-  const monthly = analytics?.monthlyBookings || [];
+  const wsMap = Array.isArray(analytics?.workshopsByApproval)
+    ? analytics.workshopsByApproval.reduce((acc, item) => {
+        if (item?._id) acc[item._id] = item.count ?? 0;
+        return acc;
+      }, {})
+    : (analytics?.workshopsByApproval || {});
+
+  const bookingsByStatus = Array.isArray(analytics?.bookingsByStatus) ? analytics.bookingsByStatus : [];
+  const totalBookings =
+    analytics?.totalBookings ?? bookingsByStatus.reduce((sum, b) => sum + (b.count || 0), 0);
+  const gmv =
+    analytics?.gmv ??
+    (bookingsByStatus.length > 0
+      ? bookingsByStatus.reduce((sum, b) => sum + (b.gmv || 0), 0)
+      : (analytics?.revenue?.totalPaid ?? 0));
+
+  const vehiclesByCategory = Array.isArray(analytics?.vehiclesByCategory) ? analytics.vehiclesByCategory : [];
+  const totalVehicles =
+    analytics?.totalVehicles ?? vehiclesByCategory.reduce((sum, v) => sum + (v.count || 0), 0);
+
+  const totalCustomers = analytics?.totalCustomers ?? analytics?.customersTotal ?? 0;
+  const openComplaints = analytics?.openComplaints ?? analytics?.openComplaintsCount ?? 0;
+  const pendingClaims = analytics?.pendingClaims ?? analytics?.pendingClaimsCount ?? 0;
+
+  const monthly =
+    analytics?.monthlyBookings?.length > 0
+      ? analytics.monthlyBookings
+      : bookingsByStatus.map((b) => ({ label: b._id || 'unknown', count: b.count || 0 }));
+
   const bookingsChart = {
     labels: monthly.map((m) => m.label),
     datasets: [
@@ -49,7 +77,12 @@ export function AdminDashboardPage() {
     ],
   };
 
-  const catDist = analytics?.categoryDistribution || {};
+  const catDist =
+    analytics?.categoryDistribution ||
+    vehiclesByCategory.reduce((acc, v) => {
+      if (v?._id) acc[v._id] = v.count ?? 0;
+      return acc;
+    }, {});
   const catChart = {
     labels: Object.keys(catDist),
     datasets: [
@@ -60,8 +93,6 @@ export function AdminDashboardPage() {
       },
     ],
   };
-
-  const wsMap = analytics?.workshopsByApproval || {};
 
   return (
     <div>
@@ -79,10 +110,10 @@ export function AdminDashboardPage() {
       />
 
       <div className="grid grid-4 mb-6">
-        <StatCard label="Total Customers" value={analytics?.totalCustomers ?? 0} meta={`${analytics?.totalVehicles ?? 0} vehicles`} icon={Users} accent="purple" />
+        <StatCard label="Total Customers" value={totalCustomers} meta={`${totalVehicles} vehicles`} icon={Users} accent="purple" />
         <StatCard label="Approved Workshops" value={wsMap.approved ?? 0} meta={`${wsMap.pending ?? 0} pending review`} icon={Building2} accent="gold" iconVariant="gold" />
-        <StatCard label="Total Bookings" value={analytics?.totalBookings ?? 0} meta={`${analytics?.openComplaints ?? 0} open complaints`} icon={CalendarCheck} accent="info" iconVariant="info" />
-        <StatCard label="Platform GMV" value={formatCurrency(analytics?.gmv ?? 0)} meta={`${analytics?.pendingClaims ?? 0} pending claims`} icon={IndianRupee} accent="success" iconVariant="success" />
+        <StatCard label="Total Bookings" value={totalBookings} meta={`${openComplaints} open complaints`} icon={CalendarCheck} accent="info" iconVariant="info" />
+        <StatCard label="Platform GMV" value={formatCurrency(gmv)} meta={`${pendingClaims} pending claims`} icon={IndianRupee} accent="success" iconVariant="success" />
       </div>
 
       <div className="grid grid-2">

@@ -258,8 +258,8 @@ export function PortalLayout({ portalRole = 'customer' }) {
                 </div>
               </div>
             </div>
-            <button type="button" className="btn btn-outline btn-sm btn-block mt-3" onClick={handleLogout} style={{ color: '#000', borderColor: 'rgba(0,0,0,0.2)' }}>
-              <LogOut size={15} /> Sign Out
+            <button type="button" className="btn btn-outline btn-sm btn-block mt-3" onClick={handleLogout} style={{ color: '#000000', backgroundColor: '#ffffff', borderColor: 'rgba(0,0,0,0.2)' }}>
+              <LogOut size={15} /> <span>Sign Out</span>
             </button>
           </div>
         </aside>
