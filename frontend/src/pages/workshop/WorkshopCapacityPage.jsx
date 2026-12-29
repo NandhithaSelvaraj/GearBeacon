@@ -129,11 +129,40 @@ export function WorkshopCapacityPage() {
 
       {aiError && <div className="mb-4"><AiUnavailableBanner message={aiError} /></div>}
       {aiPrediction && (
-        <div className="alert alert-purple mb-4">
-          <Sparkles size={17} />
-          <span className="text-sm">
-            <strong>AI Forecast:</strong> {JSON.stringify(aiPrediction)}
-          </span>
+        <div className="card mb-4">
+          <div className="card-header">
+            <div className="flex items-center gap-2">
+              <Sparkles size={17} className="text-purple" />
+              <div className="card-title">AI Demand Forecast</div>
+            </div>
+            <span className="text-xs text-muted">Prototype forecast based on synthetic data</span>
+          </div>
+          <div className="card-body">
+            <div className="table-wrap">
+              <table className="table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Day</th>
+                    <th>Predicted Bookings</th>
+                    <th>Utilization %</th>
+                    <th>Demand Level</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {(aiPrediction.forecasts || []).map((f) => (
+                    <tr key={f.date}>
+                      <td>{f.date}</td>
+                      <td>{f.day_name}</td>
+                      <td>{f.predicted_bookings}</td>
+                      <td>{f.predicted_utilization_pct}%</td>
+                      <td><StatusBadge status={f.demand_level} /></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       )}
 
