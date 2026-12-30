@@ -55,9 +55,13 @@ export function RoadsideAssistancePage() {
       toast.error('Vehicle, location address, and contact phone are required.');
       return;
     }
+    if (!form.location) {
+  toast.error('Please click "Use my current location".');
+  return;
+}
     setSubmitting(true);
     try {
-      const res = await customerService.createRoadside(form);
+      const res = await customerService.createRoadside({ ...form, description: form.notes });
       setRequests((prev) => [res.data, ...prev]);
       toast.success('Roadside assistance request submitted.');
       setModalOpen(false);
@@ -120,7 +124,7 @@ export function RoadsideAssistancePage() {
               <div className="card-body flex-col gap-2 text-sm">
                 <div><strong>Vehicle:</strong> {r.vehicle ? `${r.vehicle.make} ${r.vehicle.model} (${r.vehicle.registrationNumber})` : '—'}</div>
                 <div><strong>Location:</strong> {r.addressText}</div>
-                <div><strong>Assigned Workshop:</strong> {r.workshop?.businessName || 'Awaiting dispatch'}</div>
+                <div><strong>Assigned Workshop:</strong> {r.assignedWorkshop?.businessName || 'Awaiting dispatch'}</div>
                 <div className="flex flex-wrap gap-4 text-xs text-muted mt-1">
                   <span>ETA: {r.estimatedArrivalMinutes ? `${r.estimatedArrivalMinutes} mins` : 'Pending'}</span>
                   <span>Est. Cost: {r.estimatedCost ? formatCurrency(r.estimatedCost) : 'TBD'}</span>
@@ -173,6 +177,38 @@ export function RoadsideAssistancePage() {
             <div className="form-group full">
               <label className="form-label">Current Location / Landmark <span className="required">*</span></label>
               <input className="form-control" value={form.addressText} onChange={(e) => setForm({ ...form, addressText: e.target.value })} placeholder="Outer Ring Road, Bellandur Flyover" required />
+              <button
+  type="button"
+  className="btn btn-outline btn-sm"
+  onClick={() =>
+    navigator.geolocation.getCurrentPosition(
+      async (pos) => {
+        const { latitude, longitude } = pos.coords;
+        setForm((f) => ({
+          ...f,
+          location: { type: 'Point', coordinates: [longitude, latitude] },
+        }));
+        try {
+          const res = await fetch(
+            `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${latitude}&lon=${longitude}`
+          );
+          const data = await res.json();
+          const a = data.address || {};
+          const addressText = [a.road, a.suburb, a.city || a.town || a.village]
+            .filter(Boolean)
+            .join(', ');
+          setForm((f) => ({ ...f, addressText: addressText || f.addressText }));
+          toast.success('Current location captured.');
+        } catch {
+          toast.error('Address not found. Please type it.');
+        }
+      },
+      () => toast.error('Please allow location access.')
+    )
+  }
+>
+  Use my current location
+</button>
             </div>
             <div className="form-group full">
               <label className="form-label">Additional Notes</label>
