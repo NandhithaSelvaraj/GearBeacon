@@ -445,13 +445,28 @@ const hasCoords =
         return;
       }
       navigator.geolocation.getCurrentPosition(
-        (pos) => {
+        async (pos) => {
           setWorkshopForm((prev) => ({
             ...prev,
             latitude: String(Number(pos.coords.latitude.toFixed(6))),
             longitude: String(Number(pos.coords.longitude.toFixed(6))),
           }));
           toast.success('Current location captured.');
+         try {
+  const res = await fetch(
+    `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${pos.coords.latitude}&lon=${pos.coords.longitude}`
+  );
+  const data = await res.json();
+  const a = data.address || {};
+  setWorkshopForm((prev) => ({
+    ...prev,
+    line1: prev.line1 || a.suburb || a.road || '',
+    city: a.city || a.town || a.village || prev.city,
+    state: a.state || prev.state,
+  }));
+} catch {
+  toast.error('Address not found. Please type it.');
+}
         },
         () => {
           toast.error('Unable to capture current location. You can still register with PIN code.');
@@ -462,11 +477,7 @@ const hasCoords =
   >
     Use my current location
   </button>
-  {workshopForm.latitude && workshopForm.longitude && (
-    <div className="text-sm text-muted mt-1">
-      Current location captured in background.
-    </div>
-  )}
+  
 </div>
               <div className="form-group">
                 <label className="form-label">Supported Vehicle Categories</label>
