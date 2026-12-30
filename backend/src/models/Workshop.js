@@ -55,15 +55,17 @@ const workshopSchema = new mongoose.Schema(
       type: { type: String, enum: ['Point'], default: 'Point' },
       coordinates: {
         type: [Number],
-        required: true,
+        default: undefined,
         validate: {
           validator: (coords) =>
-            Array.isArray(coords) &&
-            coords.length === 2 &&
-            coords[0] >= -180 &&
-            coords[0] <= 180 &&
-            coords[1] >= -90 &&
-            coords[1] <= 90,
+            coords === undefined ||
+            coords === null ||
+            (Array.isArray(coords) &&
+              coords.length === 2 &&
+              coords[0] >= -180 &&
+              coords[0] <= 180 &&
+              coords[1] >= -90 &&
+              coords[1] <= 90),
           message: 'Coordinates must be [longitude, latitude] within valid ranges.',
         },
       },

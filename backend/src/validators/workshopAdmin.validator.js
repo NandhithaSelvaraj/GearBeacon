@@ -25,7 +25,7 @@ const updateWorkshopProfileSchema = z
     logoUrl: z.string().url(),
     galleryUrls: z.array(z.string().url()),
     address: addressSchema.omit({ label: true, location: true }),
-    location: geoPointSchema,
+    location: geoPointSchema.optional(),
     supportedVehicleCategories: z.array(z.enum(VEHICLE_CATEGORIES)).min(1),
     supportedBrands: z.array(z.string().trim()),
     serviceModes: z.array(z.enum(SERVICE_PREFERENCES)).min(1),

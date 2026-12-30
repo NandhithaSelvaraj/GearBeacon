@@ -126,6 +126,7 @@ async function discoverAndMatchWorkshops({
   preferredDate,
   servicePreference = 'walk_in',
   coordinates = null,
+  pincode = null,
   maxDistanceKm = config.matching.defaultRadiusKm,
   maxBudget = null,
   weights: customWeights = {},
@@ -153,6 +154,9 @@ async function discoverAndMatchWorkshops({
         $maxDistance: maxDistanceKm * 1000,
       },
     };
+  } else if (pincode && /^\d{6}$/.test(String(pincode).trim())) {
+    const prefix3 = String(pincode).trim().slice(0, 3);
+    workshopQuery['address.postalCode'] = new RegExp(`^${prefix3}`);
   }
 
   const workshops = await Workshop.find(workshopQuery).limit(100);
@@ -487,6 +491,15 @@ async function discoverAndMatchWorkshops({
     }
   }
 
+  if (!coordinates && pincode && /^\d{6}$/.test(String(pincode).trim())) {
+    const exactPin = String(pincode).trim();
+    scored.sort((a, b) => {
+      const aExact = a.workshop?.address?.postalCode === exactPin ? 0 : 1;
+      const bExact = b.workshop?.address?.postalCode === exactPin ? 0 : 1;
+      return aExact - bExact;
+    });
+  }
+
   const primaryMatches = scored.filter((item) => item.isBookable && item.isCompatible).slice(0, limit);
   const alternatives = scored
     .filter((item) => !primaryMatches.includes(item))
@@ -521,6 +534,7 @@ async function createCustomerRequestAndMatch({ customerId, payload }) {
     preferredDate: payload.preferredDate,
     servicePreference: payload.servicePreference || 'walk_in',
     coordinates: payload.coordinates || null,
+    pincode: payload.pincode || null,
     maxDistanceKm: payload.maxDistanceKm || config.matching.defaultRadiusKm,
     maxBudget: payload.maxBudget || null,
     weights: payload.weights || {},

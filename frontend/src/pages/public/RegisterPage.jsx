@@ -108,28 +108,19 @@ if (workshopForm.state.trim().length < 2) {
   return setErrorMsg('Enter a valid state.');
 }
 
-if (workshopForm.postalCode.trim().length < 3) {
-  return setErrorMsg('Enter a valid postal PIN code.');
+if (!/^\d{6}$/.test(workshopForm.postalCode.trim())) {
+  return setErrorMsg('Enter a valid 6-digit postal PIN code.');
 }
 
-const latitude = Number(workshopForm.latitude);
-const longitude = Number(workshopForm.longitude);
+const hasCoords =
+  workshopForm.latitude !== '' &&
+  workshopForm.longitude !== '' &&
+  Number.isFinite(Number(workshopForm.latitude)) &&
+  Number.isFinite(Number(workshopForm.longitude));
 
-if (
-  !workshopForm.latitude.trim() ||
-  !workshopForm.longitude.trim() ||
-  !Number.isFinite(latitude) ||
-  !Number.isFinite(longitude) ||
-  latitude < -90 ||
-  latitude > 90 ||
-  longitude < -180 ||
-  longitude > 180
-) {
-  return setErrorMsg('Enter valid workshop coordinates.');
-}
       setSubmitting(true);
       try {
-        await authService.registerWorkshop({
+        const workshopPayload = {
           businessName: workshopForm.businessName.trim(),
           ownerName: workshopForm.ownerName.trim(),
           email: workshopForm.email.trim(),
@@ -143,14 +134,17 @@ if (
             state: workshopForm.state.trim(),
             postalCode: workshopForm.postalCode.trim(),
           },
-          location: {
+        };
+        if (hasCoords) {
+          workshopPayload.location = {
             type: 'Point',
             coordinates: [
-            Number(workshopForm.longitude),
-            Number(workshopForm.latitude),
+              Number(workshopForm.longitude),
+              Number(workshopForm.latitude),
             ],
-          },
-        });
+          };
+        }
+        await authService.registerWorkshop(workshopPayload);
         toast.success('Workshop registration submitted! Verify your email OTP to continue.');
         setStep('otp');
       } catch (err) {
@@ -425,44 +419,54 @@ if (
 <div className="form-group">
   <label className="form-label">Postal PIN Code *</label>
   <input
+    type="text"
+    inputMode="numeric"
+    maxLength={6}
     className="form-control"
     value={workshopForm.postalCode}
     onChange={(e) =>
-      setWorkshopForm({ ...workshopForm, postalCode: e.target.value })
+      setWorkshopForm({
+        ...workshopForm,
+        postalCode: e.target.value.replace(/\D/g, '').slice(0, 6),
+      })
     }
-    placeholder="PIN code"
+    placeholder="6-digit PIN code"
     required
   />
 </div>
 
 <div className="form-group">
-  <label className="form-label">Latitude *</label>
-  <input
-    type="number"
-    step="any"
-    className="form-control"
-    value={workshopForm.latitude}
-    onChange={(e) =>
-      setWorkshopForm({ ...workshopForm, latitude: e.target.value })
-    }
-    placeholder="Workshop latitude"
-    required
-  />
-</div>
-
-<div className="form-group">
-  <label className="form-label">Longitude *</label>
-  <input
-    type="number"
-    step="any"
-    className="form-control"
-    value={workshopForm.longitude}
-    onChange={(e) =>
-      setWorkshopForm({ ...workshopForm, longitude: e.target.value })
-    }
-    placeholder="Workshop longitude"
-    required
-  />
+  <button
+    type="button"
+    className="btn btn-outline btn-sm"
+    onClick={() => {
+      if (!navigator?.geolocation) {
+        toast.error('Geolocation is not supported by your browser.');
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          setWorkshopForm((prev) => ({
+            ...prev,
+            latitude: String(Number(pos.coords.latitude.toFixed(6))),
+            longitude: String(Number(pos.coords.longitude.toFixed(6))),
+          }));
+          toast.success('Current location captured.');
+        },
+        () => {
+          toast.error('Unable to capture current location. You can still register with PIN code.');
+        },
+        { enableHighAccuracy: true, timeout: 10000 }
+      );
+    }}
+  >
+    Use my current location
+  </button>
+  {workshopForm.latitude && workshopForm.longitude && (
+    <div className="text-sm text-muted mt-1">
+      Current location captured in background.
+    </div>
+  )}
 </div>
               <div className="form-group">
                 <label className="form-label">Supported Vehicle Categories</label>

@@ -84,7 +84,7 @@ export function BookServicePage() {
   const handleDetectLocation = () => {
     setLocationError('');
     if (!navigator?.geolocation) {
-      const msg = 'Geolocation is not supported by your browser. Enter latitude and longitude manually.';
+      const msg = 'Geolocation is not supported by your browser. Please enter a 6-digit pincode.';
       setLocationError(msg);
       toast.error(msg);
       return;
@@ -99,16 +99,16 @@ export function BookServicePage() {
           coordinates: [lng, lat],
           locationLabel: p.locationLabel || 'Current GPS Location',
         }));
-        toast.success('Location coordinates updated from browser GPS.');
+        toast.success('Current location captured.');
         setLocating(false);
       },
       (geoErr) => {
         const msg =
           geoErr.code === 1
-            ? 'Location permission denied. Allow browser location access or enter coordinates manually.'
+            ? 'Location permission denied. Allow browser location access or enter a 6-digit pincode.'
             : geoErr.code === 2
-            ? 'Unable to determine current position. Enter coordinates manually.'
-            : 'Location request timed out. Please try again or enter coordinates manually.';
+            ? 'Unable to determine current position. Enter a 6-digit pincode.'
+            : 'Location request timed out. Please try again or enter a 6-digit pincode.';
         setLocationError(msg);
         toast.error(msg);
         setLocating(false);
@@ -119,25 +119,36 @@ export function BookServicePage() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const pincode = (searchCriteria.pincode || '').trim();
     const [lng, lat] = searchCriteria.coordinates || [];
-    if (
-      lng === '' ||
-      lat === '' ||
-      Number.isNaN(Number(lng)) ||
-      Number.isNaN(Number(lat)) ||
-      Number(lat) < -90 ||
-      Number(lat) > 90 ||
-      Number(lng) < -180 ||
-      Number(lng) > 180
-    ) {
-      toast.error('Please enter valid Latitude (-90 to 90) and Longitude (-180 to 180) coordinates.');
+    const hasCoords =
+      lng !== '' &&
+      lat !== '' &&
+      lng !== undefined &&
+      lat !== undefined &&
+      !Number.isNaN(Number(lng)) &&
+      !Number.isNaN(Number(lat)) &&
+      Number(lat) >= -90 &&
+      Number(lat) <= 90 &&
+      Number(lng) >= -180 &&
+      Number(lng) <= 180;
+
+    if (pincode && !/^\d{6}$/.test(pincode)) {
+      toast.error('Please enter a valid 6-digit pincode.');
       return;
     }
+
+    if (!pincode && !hasCoords) {
+      toast.error('Please enter a 6-digit pincode or click "Use my current location".');
+      return;
+    }
+
     setSubmitting(true);
     try {
       const payload = {
         ...searchCriteria,
-        coordinates: [Number(lng), Number(lat)],
+        pincode: pincode || undefined,
+        coordinates: hasCoords ? [Number(lng), Number(lat)] : undefined,
         maxDistanceKm: Number(searchCriteria.maxDistanceKm || 25),
         maxBudget: searchCriteria.maxBudget ? Number(searchCriteria.maxBudget) : undefined,
       };
@@ -283,53 +294,32 @@ export function BookServicePage() {
                   onClick={handleDetectLocation}
                   disabled={locating}
                 >
-                  <Crosshair size={14} /> {locating ? 'Detecting...' : 'Use Current Location'}
+                  <Crosshair size={14} /> {locating ? 'Detecting...' : 'Use my current location'}
                 </button>
               </div>
-              <div className="form-grid">
-                <div className="form-group">
-                  <label className="form-label">Latitude</label>
-                  <input
-                    type="number"
-                    step="any"
-                    min="-90"
-                    max="90"
-                    className="form-control"
-                    value={searchCriteria.coordinates?.[1] ?? ''}
-                    onChange={(e) => {
-                      setLocationError('');
-                      const val = e.target.value;
-                      setSearchCriteria((p) => ({
-                        ...p,
-                        coordinates: [p.coordinates?.[0] ?? '', val === '' ? '' : Number(val)],
-                      }));
-                    }}
-                    placeholder="e.g. 12.9352"
-                    required
-                  />
-                </div>
-                <div className="form-group">
-                  <label className="form-label">Longitude</label>
-                  <input
-                    type="number"
-                    step="any"
-                    min="-180"
-                    max="180"
-                    className="form-control"
-                    value={searchCriteria.coordinates?.[0] ?? ''}
-                    onChange={(e) => {
-                      setLocationError('');
-                      const val = e.target.value;
-                      setSearchCriteria((p) => ({
-                        ...p,
-                        coordinates: [val === '' ? '' : Number(val), p.coordinates?.[1] ?? ''],
-                      }));
-                    }}
-                    placeholder="e.g. 77.6245"
-                    required
-                  />
-                </div>
+              <div className="form-group">
+                <label className="form-label">Pincode</label>
+                <input
+                  type="text"
+                  inputMode="numeric"
+                  maxLength={6}
+                  className="form-control"
+                  value={searchCriteria.pincode || ''}
+                  onChange={(e) => {
+                    setLocationError('');
+                    const digits = e.target.value.replace(/\D/g, '').slice(0, 6);
+                    setSearchCriteria((p) => ({ ...p, pincode: digits }));
+                  }}
+                  placeholder="Enter 6-digit pincode (e.g. 560034)"
+                />
               </div>
+              {searchCriteria.coordinates?.length === 2 &&
+                searchCriteria.coordinates[0] !== '' &&
+                searchCriteria.coordinates[1] !== '' && (
+                  <div className="text-sm text-muted mt-1">
+                    Current location captured in background.
+                  </div>
+                )}
               <input
                 className="form-control mt-2"
                 value={searchCriteria.locationLabel || ''}

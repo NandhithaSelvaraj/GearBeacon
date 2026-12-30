@@ -48,7 +48,7 @@ const registerWorkshopSchema = z.object({
   gstNumber: z.string().trim().max(40).optional(),
   description: z.string().trim().max(1500).optional(),
   address: addressSchema.omit({ label: true, location: true }),
-  location: geoPointSchema,
+  location: geoPointSchema.optional(),
   supportedVehicleCategories: z.array(z.enum(VEHICLE_CATEGORIES)).min(1),
   supportedBrands: z.array(z.string().trim().max(60)).optional(),
   serviceModes: z.array(z.enum(SERVICE_PREFERENCES)).min(1).optional(),
